@@ -30,8 +30,9 @@ import random
 # ─────────────────────────────────────────────
 # Django Setup
 # ─────────────────────────────────────────────
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "bookstore.settings")
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, BASE_DIR)
 django.setup()
 
 from books.models import Book  # change 'books' to your actual Django app name
@@ -51,12 +52,43 @@ logger = logging.getLogger(__name__)
 
 
 # ─────────────────────────────────────────────
+# Create Tables if Missing
+# ─────────────────────────────────────────────
+def create_tables_if_missing():
+    """
+    Creates the books_book table if it doesn't exist.
+    Uses Django ORM to ensure compatibility.
+    """
+    from django.db import connection
+    
+    table_name = "books_book"
+    
+    # Check if table exists
+    with connection.cursor() as cursor:
+        cursor.execute("""
+            SELECT COUNT(*) FROM information_schema.TABLES 
+            WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = %s
+        """, [table_name])
+        
+        table_exists = cursor.fetchone()[0] > 0
+    
+    if not table_exists:
+        logger.info(f"Table '{table_name}' not found. Creating...")
+        from django.core.management import call_command
+        call_command('migrate', interactive=False, verbosity=0)
+        logger.info(f"Table '{table_name}' created successfully.")
+    else:
+        logger.info(f"Table '{table_name}' already exists.")
+
+
+# ─────────────────────────────────────────────
 # Google Books API Configuration
 # ─────────────────────────────────────────────
 BASE_API_URL = "https://www.googleapis.com/books/v1/volumes"
 SEARCH_QUERIES = ["python", "python programming", "python tutorial", "python book"]
-MAX_RESULTS_PER_QUERY = 40
-TOTAL_BOOKS_TARGET = 100  # Target to fetch more books
+PAGE_SIZE = 40
+MAX_PAGES_PER_QUERY = 4
+TOTAL_BOOKS_TARGET = 200  # Target unique books to fetch
 
 
 # ─────────────────────────────────────────────
@@ -69,44 +101,46 @@ def fetch_books_from_api():
     """
     all_books = []
 
-    for query in SEARCH_QUERIES:
+    for query_index, query in enumerate(SEARCH_QUERIES):
         logger.info(f"Fetching books for query: '{query}'")
 
-        # Add delay between different queries
-        if SEARCH_QUERIES.index(query) > 0:
-            logger.info(f"Waiting 2 seconds before next query...")
+        if query_index > 0:
+            logger.info("Waiting 2 seconds before next query...")
             time.sleep(2)
 
-        # Fetch multiple pages for each query
-        for start_index in range(0, MAX_RESULTS_PER_QUERY, 40):  # Google Books API returns max 40 per request
+        for page in range(MAX_PAGES_PER_QUERY):
+            start_index = page * PAGE_SIZE
             try:
-                api_url = f"{BASE_API_URL}?q={query}&startIndex={start_index}&maxResults=40"
-                logger.info(f"Fetching page with startIndex: {start_index}")
+                params = {
+                    "q": query,
+                    "startIndex": start_index,
+                    "maxResults": PAGE_SIZE,
+                }
+                logger.info(f"Fetching page {page + 1} for query '{query}'")
 
-                response = requests.get(api_url, timeout=10)
+                response = requests.get(BASE_API_URL, params=params, timeout=15)
                 response.raise_for_status()
 
                 raw_data = response.json()
                 items = raw_data.get("items", [])
+                total_items = raw_data.get("totalItems", 0)
 
-                if not items:
-                    logger.info(f"No more items for query '{query}' at startIndex {start_index}")
+                if total_items == 0 or not items:
+                    logger.info(f"No items returned for query '{query}' at page {page + 1}")
                     break
 
-                logger.info(f"Fetched {len(items)} books for query '{query}' (page {start_index//40 + 1})")
+                logger.info(f"Fetched {len(items)} books for query '{query}' (page {page + 1})")
 
                 for item in items:
                     info = item.get("volumeInfo", {})
                     sale_info = item.get("saleInfo", {})
 
-                    title = info.get("title", "Unknown Title")
+                    title = info.get("title", "Unknown Title").strip()
                     authors = ", ".join(info.get("authors", ["Unknown Author"]))
                     stock = random.randint(5, 100)
 
-                    # Try to get real price from API, else assign a simulated price
                     retail_price = sale_info.get("retailPrice", {})
-                    price = retail_price.get("amount", None)
-
+                    price = retail_price.get("amount")
                     if price is None:
                         price = round(random.uniform(199.0, 999.0), 2)
 
@@ -114,49 +148,43 @@ def fetch_books_from_api():
                         "title": title,
                         "author": authors,
                         "price": price,
-                        "stock": stock
+                        "stock": stock,
                     }
-
                     all_books.append(book_data)
 
-                # Stop if we have enough books
                 if len(all_books) >= TOTAL_BOOKS_TARGET:
                     break
 
-                # Add delay between requests to avoid rate limiting
                 time.sleep(1)
 
             except requests.exceptions.ConnectionError:
                 logger.error(f"No internet connection for query '{query}'")
-                continue
+                break
             except requests.exceptions.Timeout:
                 logger.error(f"Request timed out for query '{query}'")
                 continue
             except requests.exceptions.HTTPError as e:
-                logger.error(f"HTTP error for query '{query}': {e}")
-                # Add longer delay if we get rate limited
-                if response.status_code == 503:
-                    logger.info("Service unavailable, waiting longer before retry...")
+                status_code = getattr(e.response, 'status_code', None)
+                logger.error(f"HTTP error for query '{query}' page {page + 1}: {e}")
+                if status_code == 503:
+                    logger.info("Service unavailable. Waiting 5 seconds before retry...")
                     time.sleep(5)
                 continue
             except Exception as e:
-                logger.error(f"Unexpected error for query '{query}': {e}")
+                logger.error(f"Unexpected error for query '{query}' page {page + 1}: {e}")
                 continue
 
-        # Stop if we have enough books
         if len(all_books) >= TOTAL_BOOKS_TARGET:
             break
 
-    # Remove duplicates based on title
-    unique_books = []
-    seen_titles = set()
+    unique_books = {}
     for book in all_books:
-        if book["title"].lower() not in seen_titles:
-            unique_books.append(book)
-            seen_titles.add(book["title"].lower())
+        key = (book["title"].lower(), book["author"].lower())
+        unique_books[key] = book
 
-    logger.info(f"Total unique books fetched: {len(unique_books)}")
-    return unique_books
+    final_books = list(unique_books.values())
+    logger.info(f"Total unique books fetched: {len(final_books)}")
+    return final_books
 
 
 # ─────────────────────────────────────────────
@@ -179,9 +207,9 @@ def update_books_in_db(books):
     for book in books:
         try:
             obj, was_created = Book.objects.update_or_create(
-                title=book["title"],         # lookup field
+                title=book["title"],
+                author=book["author"],
                 defaults={
-                    "author": book["author"],
                     "price": book["price"],
                     "stock": book["stock"],
                 }
@@ -208,6 +236,9 @@ def run_job():
     Main job that runs on schedule:
     Fetch from Google Books API → Update Django DB
     """
+    # Ensure tables exist
+    create_tables_if_missing()
+    
     logger.info("=" * 55)
     logger.info(f"Job started at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     logger.info("=" * 55)

@@ -172,3 +172,1459 @@
 2026-04-07 17:15:18,442 [INFO] [CREATED] 'Machine Learning and Deep Learning Using Python and TensorFlow' by Venkata Reddy Konasani, Shailendra Kadre | Price: Rs 12082.74
 2026-04-07 17:15:18,444 [INFO] Job finished.
 
+2026-04-07 17:18:26,311 [INFO] =======================================================
+2026-04-07 17:18:26,311 [INFO] Job started at: 2026-04-07 17:18:26
+2026-04-07 17:18:26,311 [INFO] =======================================================
+2026-04-07 17:18:26,311 [INFO] Fetching books from Google Books API...
+2026-04-07 17:18:27,761 [INFO] Total books fetched: 20
+2026-04-07 17:18:27,969 [INFO] Job finished.
+
+2026-04-07 17:22:09,831 [INFO] =======================================================
+2026-04-07 17:22:09,832 [INFO] Job started at: 2026-04-07 17:22:09
+2026-04-07 17:22:09,832 [INFO] =======================================================
+2026-04-07 17:22:09,832 [INFO] Fetching books for query: 'python'
+2026-04-07 17:22:09,832 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:22:11,168 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:22:12,180 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:22:12,180 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:22:14,195 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:22:15,014 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:22:16,025 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:22:16,025 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:22:18,026 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:22:20,023 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:22:21,038 [INFO] Fetching books for query: 'python book'
+2026-04-07 17:22:21,038 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:22:23,053 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:22:24,370 [INFO] Fetched 20 books for query 'python book' (page 1)
+2026-04-07 17:22:25,383 [INFO] Total unique books fetched: 62
+2026-04-07 17:22:25,404 [INFO] [UPDATED] 'The Power of Python' | New Price: Rs 486.5
+2026-04-07 17:22:25,404 [INFO] [UPDATED] 'Mastering Python Programming in Hindi' | New Price: Rs 99
+2026-04-07 17:22:25,416 [INFO] [UPDATED] 'Programming in Python 3' | New Price: Rs 441.39
+2026-04-07 17:22:25,418 [INFO] [UPDATED] 'Python Programming: Basic to Advanced' | New Price: Rs 4237.8
+2026-04-07 17:22:25,418 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 289.1
+2026-04-07 17:22:25,418 [INFO] [UPDATED] 'Python Programming Unleashed in Hindi' | New Price: Rs 99
+2026-04-07 17:22:25,435 [INFO] [UPDATED] 'Taming PYTHON By Programming' | New Price: Rs 276.71
+2026-04-07 17:22:25,437 [INFO] [UPDATED] '1000 Python Interview Questions and Answers' | New Price: Rs 144.55
+2026-04-07 17:22:25,442 [INFO] [UPDATED] 'Python with Machine Learning' | New Price: Rs 516.25
+2026-04-07 17:22:25,451 [INFO] [UPDATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' | New Price: Rs 329.57
+2026-04-07 17:22:25,456 [INFO] [UPDATED] 'A Book about the Film Monty Python's The Meaning of Life' | New Price: Rs 5683
+2026-04-07 17:22:25,458 [INFO] [UPDATED] 'Complete Python Programming' | New Price: Rs 289.1
+2026-04-07 17:22:25,465 [INFO] [UPDATED] 'A Book about the Film Monty Python's Life of Brian' | New Price: Rs 2749
+2026-04-07 17:22:25,468 [INFO] [UPDATED] 'Python for Data Analysis' | New Price: Rs 471.46
+2026-04-07 17:22:25,468 [INFO] [UPDATED] 'Monty Python's Flying Circus' | New Price: Rs 8262
+2026-04-07 17:22:25,476 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 813.44
+2026-04-07 17:22:25,486 [INFO] [UPDATED] 'Core Python Programming' | New Price: Rs 892.05
+2026-04-07 17:22:25,492 [INFO] [UPDATED] 'Expert Python Programming' | New Price: Rs 689.21
+2026-04-07 17:22:25,492 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 204.16
+2026-04-07 17:22:25,503 [INFO] [UPDATED] 'Python Programming Patterns' | New Price: Rs 740.8
+2026-04-07 17:22:25,503 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 639.68
+2026-04-07 17:22:25,509 [INFO] [UPDATED] 'Python Programming (Basic to Advance Programs with Solution)' | New Price: Rs 56
+2026-04-07 17:22:25,518 [INFO] [UPDATED] 'Python Programming Techniques' | New Price: Rs 823.39
+2026-04-07 17:22:25,519 [INFO] [UPDATED] 'Python Programming for Machine Learning' | New Price: Rs 425
+2026-04-07 17:22:25,525 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 246.97
+2026-04-07 17:22:25,533 [INFO] [UPDATED] 'Introduction to Python Programming' | New Price: Rs 797.75
+2026-04-07 17:22:25,537 [INFO] [UPDATED] 'Introduction to Python Programming for Business and Social Science Applications' | New Price: Rs 8726.42
+2026-04-07 17:22:25,537 [INFO] [UPDATED] 'Python Programming Recipes for IoT Applications' | New Price: Rs 10926.8
+2026-04-07 17:22:25,537 [INFO] [UPDATED] 'Basic And Advance : Python Programming' | New Price: Rs 300.55
+2026-04-07 17:22:25,551 [INFO] [UPDATED] 'Mathematics and Python Programming' | New Price: Rs 969.12
+2026-04-07 17:22:25,553 [INFO] [UPDATED] 'Python Programming Guide. Exploring Computer Programming' | New Price: Rs 3971.43
+2026-04-07 17:22:25,557 [INFO] [UPDATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' | New Price: Rs 361.51
+2026-04-07 17:22:25,566 [INFO] [UPDATED] 'Learning Python' | New Price: Rs 854.09
+2026-04-07 17:22:25,568 [INFO] [UPDATED] 'Python Programming for Arduino' | New Price: Rs 2899.25
+2026-04-07 17:22:25,572 [INFO] [UPDATED] 'Coding' | New Price: Rs 799.56
+2026-04-07 17:22:25,578 [INFO] [UPDATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' | New Price: Rs 289
+2026-04-07 17:22:25,584 [INFO] [UPDATED] 'Python Made Easy' | New Price: Rs 244.3
+2026-04-07 17:22:25,584 [INFO] [UPDATED] 'Beginning Programming with Python For Dummies' | New Price: Rs 440.74
+2026-04-07 17:22:25,593 [INFO] [UPDATED] 'The Hitchhiker's Guide to Python' | New Price: Rs 524.09
+2026-04-07 17:22:25,601 [INFO] [UPDATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' | New Price: Rs 7574.42
+2026-04-07 17:22:25,601 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 962.07
+2026-04-07 17:22:25,608 [INFO] [UPDATED] 'PYTHON 36 TUTORIAL' | New Price: Rs 309.63
+2026-04-07 17:22:25,617 [INFO] [UPDATED] 'Learn Python in 1 Day' | New Price: Rs 210.29
+2026-04-07 17:22:25,620 [INFO] [UPDATED] 'Red HatRPM Guide' | New Price: Rs 709.77
+2026-04-07 17:22:25,623 [INFO] [UPDATED] 'Learn Programming Python for Beginners' | New Price: Rs 951.69
+2026-04-07 17:22:25,632 [INFO] [UPDATED] 'Learn to Program Using Python' | New Price: Rs 853.38
+2026-04-07 17:22:25,636 [INFO] [UPDATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' | New Price: Rs 235
+2026-04-07 17:22:25,640 [INFO] [UPDATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' | New Price: Rs 401.97
+2026-04-07 17:22:25,648 [INFO] [UPDATED] 'Python Tutorial 3.11.3' | New Price: Rs 759.79
+2026-04-07 17:22:25,652 [INFO] [UPDATED] 'Natural Language Processing in Action, Second Edition' | New Price: Rs 4643.3
+2026-04-07 17:22:25,655 [INFO] [UPDATED] 'Fluent Python' | New Price: Rs 433.23
+2026-04-07 17:22:25,660 [INFO] [UPDATED] 'Polyglotpython:' | New Price: Rs 2872.82
+2026-04-07 17:22:25,668 [INFO] [UPDATED] 'Hands-on Python' | New Price: Rs 560.07
+2026-04-07 17:22:25,670 [INFO] [UPDATED] 'Python Book For Beginnners' | New Price: Rs 50
+2026-04-07 17:22:25,670 [INFO] [UPDATED] 'Python' | New Price: Rs 210.34
+2026-04-07 17:22:25,681 [INFO] [UPDATED] 'Python Scripting for Computational Science' | New Price: Rs 6726
+2026-04-07 17:22:25,684 [INFO] [UPDATED] 'Essential SQLAlchemy' | New Price: Rs 649.9
+2026-04-07 17:22:25,684 [INFO] [UPDATED] 'Core Python for Everyone by Madhusudan Mothe' | New Price: Rs 312.5
+2026-04-07 17:22:25,684 [INFO] [UPDATED] 'Mastering the Interview: 80 Essential Questions for Software Engineers' | New Price: Rs 29.5
+2026-04-07 17:22:25,700 [INFO] [UPDATED] 'A Python Book' | New Price: Rs 501.46
+2026-04-07 17:22:25,701 [INFO] [UPDATED] 'Notes from a Pigeon Farm' | New Price: Rs 718.2
+2026-04-07 17:22:25,701 [INFO] [UPDATED] 'Monty Python' | New Price: Rs 721.94
+2026-04-07 17:22:25,701 [INFO] 
+Summary -> Created: 0 | Updated: 62 | Total: 62
+2026-04-07 17:22:25,701 [INFO] Job finished.
+
+2026-04-07 17:28:28,936 [INFO] =======================================================
+2026-04-07 17:28:28,936 [INFO] Job started at: 2026-04-07 17:28:28
+2026-04-07 17:28:28,936 [INFO] =======================================================
+2026-04-07 17:28:28,936 [INFO] Fetching books from Google Books API...
+2026-04-07 17:28:29,991 [INFO] Total books fetched: 20
+2026-04-07 17:28:30,175 [INFO] Job finished.
+
+2026-04-07 17:29:02,523 [INFO] =======================================================
+2026-04-07 17:29:02,523 [INFO] Job started at: 2026-04-07 17:29:02
+2026-04-07 17:29:02,523 [INFO] =======================================================
+2026-04-07 17:29:02,523 [INFO] Fetching books for query: 'python'
+2026-04-07 17:29:02,523 [INFO] Fetching page 1 for query 'python'
+2026-04-07 17:29:04,439 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:29:05,454 [INFO] Fetching page 2 for query 'python'
+2026-04-07 17:29:07,022 [INFO] Fetched 20 books for query 'python' (page 2)
+2026-04-07 17:29:08,035 [INFO] Fetching page 3 for query 'python'
+2026-04-07 17:29:09,301 [INFO] Fetched 20 books for query 'python' (page 3)
+2026-04-07 17:29:10,316 [INFO] Fetching page 4 for query 'python'
+2026-04-07 17:29:12,181 [INFO] Fetched 20 books for query 'python' (page 4)
+2026-04-07 17:29:13,181 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:29:13,181 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:29:15,194 [INFO] Fetching page 1 for query 'python programming'
+2026-04-07 17:29:17,646 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:29:18,657 [INFO] Fetching page 2 for query 'python programming'
+2026-04-07 17:29:20,576 [INFO] Fetched 20 books for query 'python programming' (page 2)
+2026-04-07 17:29:21,588 [INFO] Fetching page 3 for query 'python programming'
+2026-04-07 17:29:23,370 [INFO] Fetched 20 books for query 'python programming' (page 3)
+2026-04-07 17:29:24,372 [INFO] Fetching page 4 for query 'python programming'
+2026-04-07 17:29:25,818 [INFO] Fetched 20 books for query 'python programming' (page 4)
+2026-04-07 17:29:26,833 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:29:26,833 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:29:28,848 [INFO] Fetching page 1 for query 'python tutorial'
+2026-04-07 17:29:30,065 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:29:31,078 [INFO] Fetching page 2 for query 'python tutorial'
+2026-04-07 17:29:32,448 [INFO] Fetched 20 books for query 'python tutorial' (page 2)
+2026-04-07 17:29:32,448 [INFO] Total unique books fetched: 189
+2026-04-07 17:29:32,485 [INFO] [UPDATED] 'The Power of Python' | New Price: Rs 471.28
+2026-04-07 17:29:32,487 [INFO] [UPDATED] 'Mastering Python Programming in Hindi' | New Price: Rs 99
+2026-04-07 17:29:32,495 [INFO] [UPDATED] 'Programming in Python 3' | New Price: Rs 874.86
+2026-04-07 17:29:32,499 [INFO] [UPDATED] 'Python Programming: Basic to Advanced' | New Price: Rs 4237.8
+2026-04-07 17:29:32,499 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 289.1
+2026-04-07 17:29:32,513 [INFO] [UPDATED] 'Python Programming Unleashed in Hindi' | New Price: Rs 99
+2026-04-07 17:29:32,513 [INFO] [UPDATED] 'Taming PYTHON By Programming' | New Price: Rs 276.71
+2026-04-07 17:29:32,513 [INFO] [UPDATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' | New Price: Rs 329.57
+2026-04-07 17:29:32,528 [INFO] [UPDATED] '1000 Python Interview Questions and Answers' | New Price: Rs 144.55
+2026-04-07 17:29:32,530 [INFO] [UPDATED] 'Python with Machine Learning' | New Price: Rs 516.25
+2026-04-07 17:29:32,530 [INFO] [UPDATED] 'Complete Python Programming' | New Price: Rs 289.1
+2026-04-07 17:29:32,542 [INFO] [UPDATED] 'A Book about the Film Monty Python's The Meaning of Life' | New Price: Rs 5683
+2026-04-07 17:29:32,545 [INFO] [UPDATED] 'Python for Data Analysis' | New Price: Rs 680.8
+2026-04-07 17:29:32,545 [INFO] [UPDATED] 'Monty Python's Flying Circus' | New Price: Rs 8262
+2026-04-07 17:29:32,545 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 534.65
+2026-04-07 17:29:32,562 [INFO] [UPDATED] 'Core Python Programming' | New Price: Rs 351.4
+2026-04-07 17:29:32,563 [INFO] [UPDATED] 'A Book about the Film Monty Python's Life of Brian' | New Price: Rs 2749
+2026-04-07 17:29:32,563 [INFO] [UPDATED] 'Expert Python Programming' | New Price: Rs 797.43
+2026-04-07 17:29:32,575 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 204.16
+2026-04-07 17:29:32,580 [INFO] [UPDATED] 'Monty Python' | New Price: Rs 700.3
+2026-04-07 17:29:32,580 [INFO] [CREATED] 'The Snakes of Ceylon' by A. F. Abercromby | Price: Rs 636.24
+2026-04-07 17:29:32,580 [INFO] [CREATED] 'Africana' by Duff Macdonald | Price: Rs 866.74
+2026-04-07 17:29:32,595 [INFO] [CREATED] 'The Living Age' by Unknown Author | Price: Rs 862.27
+2026-04-07 17:29:32,595 [INFO] [CREATED] 'Littell's Living Age' by Unknown Author | Price: Rs 461.19
+2026-04-07 17:29:32,595 [INFO] [CREATED] 'The Wide World Magazine' by Unknown Author | Price: Rs 487.03
+2026-04-07 17:29:32,611 [INFO] [CREATED] 'The Century Dictionary' by Unknown Author | Price: Rs 311.47
+2026-04-07 17:29:32,611 [INFO] [CREATED] 'The Collected Scientific Papers of the Late William Alexander Forbes' by Forbes | Price: Rs 658.49
+2026-04-07 17:29:32,621 [INFO] [CREATED] 'The Selborne Magazine and "Nature Notes,"' by Unknown Author | Price: Rs 531.2
+2026-04-07 17:29:32,628 [INFO] [CREATED] 'Nature Notes' by Unknown Author | Price: Rs 870.37
+2026-04-07 17:29:32,630 [INFO] [CREATED] 'Advanced Python 3 Programming Techniques' by Mark Summerfield | Price: Rs 503.56
+2026-04-07 17:29:32,634 [INFO] [CREATED] 'Burma' by Albert Fytche | Price: Rs 533.95
+2026-04-07 17:29:32,634 [INFO] [CREATED] 'List of the Vertebrated Animals Now Or Lately Living in the Gardens of the Zoological Society of London' by Zoological Society of London | Price: Rs 972.66
+2026-04-07 17:29:32,646 [INFO] [CREATED] 'Eastern Uganda, an Ethnological Survey' by Charles William Hobley | Price: Rs 772.67
+2026-04-07 17:29:32,649 [INFO] [CREATED] 'The Century Dictionary and Cyclopedia: Dictionary' by William Dwight Whitney, Benjamin Eli Smith | Price: Rs 826.4
+2026-04-07 17:29:32,649 [INFO] [CREATED] 'Mission Python' by Sheela Preuitt | Price: Rs 279.22
+2026-04-07 17:29:32,661 [INFO] [CREATED] 'The Century Dictionary and Cyclopedia: The Century dictionary ... prepared under the superintendence of William Dwight Whitney' by William Dwight Whitney, Benjamin Eli Smith | Price: Rs 951.92
+2026-04-07 17:29:32,664 [INFO] [CREATED] 'Intelligent Projects Using Python' by Santanu Pattanayak | Price: Rs 283.97
+2026-04-07 17:29:32,664 [INFO] [CREATED] 'Ball Pythons' by John Coborn | Price: Rs 924.41
+2026-04-07 17:29:32,676 [INFO] [CREATED] 'The New Testament of our Lord and Saviour Jesus Christ' by Christopher Wordsworth | Price: Rs 909.99
+2026-04-07 17:29:32,680 [INFO] [CREATED] 'Let Us Python' by Yashavant Kanetkar, Aditya Kanetkar | Price: Rs 549
+2026-04-07 17:29:32,684 [INFO] [CREATED] 'Dr. Dobb's Journal' by Unknown Author | Price: Rs 649.56
+2026-04-07 17:29:32,693 [INFO] [CREATED] 'Lycos Personal Internet Guide' by Mike Miller, Michael Miller | Price: Rs 952.06
+2026-04-07 17:29:32,697 [INFO] [CREATED] 'Contemporary Theatre, Film and Television' by Joshua Kondek | Price: Rs 595.49
+2026-04-07 17:29:32,697 [INFO] [CREATED] 'Python Power: A Practical Guide to Programming Through Hands-On Projects' by Jefferey Rangel | Price: Rs 289
+2026-04-07 17:29:32,697 [INFO] [CREATED] 'Getting Started with Python' by Fabrizio Romano, Benjamin Baka, Dusty Phillips | Price: Rs 554
+2026-04-07 17:29:32,711 [INFO] [UPDATED] 'Python Programming Techniques' | New Price: Rs 888.29
+2026-04-07 17:29:32,711 [INFO] [CREATED] 'Python in a Nutshell' by Alex Martelli | Price: Rs 786.02
+2026-04-07 17:29:32,711 [INFO] [UPDATED] 'Python' | New Price: Rs 245
+2026-04-07 17:29:32,728 [INFO] [CREATED] 'Lean Python' by Paul Gerrard | Price: Rs 529.24
+2026-04-07 17:29:32,728 [INFO] [CREATED] 'The Chemistry and Technology of Novelty Leathers' by Karlheinz Fuchs | Price: Rs 729.33
+2026-04-07 17:29:32,728 [INFO] [CREATED] 'The American Natural History' by William Temple Hornaday | Price: Rs 501.95
+2026-04-07 17:29:32,745 [INFO] [CREATED] 'Beginning Python' by Magnus Lie Hetland | Price: Rs 5463.4
+2026-04-07 17:29:32,745 [INFO] [CREATED] 'Technology of Object-oriented Languages and Systems : TOOLS 23' by Raimund K. Ege, Madhu Singh, Bertrand Meyer | Price: Rs 781.98
+2026-04-07 17:29:32,751 [INFO] [CREATED] 'The Proceedings of the 2002 Summer Computer Simulation Conference' by Jeffrey Wallace | Price: Rs 616.58
+2026-04-07 17:29:32,760 [INFO] [CREATED] 'Pro Python Best Practices' by Kristian Rother | Price: Rs 2360
+2026-04-07 17:29:32,761 [INFO] [CREATED] 'Proceedings of the Zoological Society of London' by Zoological Society of London | Price: Rs 822.71
+2026-04-07 17:29:32,761 [INFO] [CREATED] 'The new Popular encyclopedia. Under the gen. ed. of C. Annandale' by Charles Annandale | Price: Rs 507.62
+2026-04-07 17:29:32,776 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 477.9
+2026-04-07 17:29:32,778 [INFO] [CREATED] 'The Vivarium' by Unknown Author | Price: Rs 282.99
+2026-04-07 17:29:32,786 [INFO] [CREATED] 'Reptiles' by James B. Murphy | Price: Rs 825.75
+2026-04-07 17:29:32,786 [INFO] [UPDATED] 'The New Testament of our Lord and Saviour Jesus Christ' | New Price: Rs 519.68
+2026-04-07 17:29:32,796 [INFO] [CREATED] 'Artificial Intelligence With Python' by Dr. Ishaan Tamhankar, Ms. Krupa Patel & Dr. Sindhu S Pandya | Price: Rs 123.07
+2026-04-07 17:29:32,796 [INFO] [CREATED] 'Occasional Paper' by Unknown Author | Price: Rs 945.08
+2026-04-07 17:29:32,796 [INFO] [CREATED] 'Occasional Publication - Royal Anthropological Institute of Great Britain and Ireland' by Royal Anthropological Institute of Great Britain and Ireland | Price: Rs 453.15
+2026-04-07 17:29:32,811 [INFO] [CREATED] 'Ikom Folk Stories from Southern Nigeria' by Elphinstone Dayrell | Price: Rs 729.2
+2026-04-07 17:29:32,811 [INFO] [CREATED] 'Educamus' by Unknown Author | Price: Rs 596.06
+2026-04-07 17:29:32,811 [INFO] [CREATED] 'Astronomical Data Analysis Software and Systems VIII' by David M. Mehringer, Raymond L. Plante, Douglas A. Roberts | Price: Rs 885.85
+2026-04-07 17:29:32,811 [INFO] [CREATED] 'Description of the Test Specimen of the Rostro-carinate Industry Found Beneath the Norwich Crag' by Elphinstone Dayrell, Sir Edwin Ray Lankester | Price: Rs 306.84
+2026-04-07 17:29:32,828 [INFO] [CREATED] 'The Century Dictionary and Cyclopedia: The Century dictionary, ed. by W.D. Whitney' by Unknown Author | Price: Rs 857.03
+2026-04-07 17:29:32,828 [INFO] [CREATED] 'Longman's Magazine' by Charles James Longman | Price: Rs 973.06
+2026-04-07 17:29:32,828 [INFO] [CREATED] 'Sys Admin' by Unknown Author | Price: Rs 278.41
+2026-04-07 17:29:32,844 [INFO] [CREATED] 'Index-catalogue of Medical and Veterinary Zoology. Supplement 1-' by United States. Bureau of Animal Industry. Zoological Division | Price: Rs 744.52
+2026-04-07 17:29:32,845 [INFO] [CREATED] 'Scientific American' by Unknown Author | Price: Rs 757.17
+2026-04-07 17:29:32,845 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 642.4
+2026-04-07 17:29:32,845 [INFO] [CREATED] 'Proceedings of the Koninklijke Nederlandse Akademie Van Wetenschappen' by Koninklijke Nederlandse Akademie van Wetenschappen. Afdeling Natuurkunde, Koninklijke Akademie van Wetenschappen (Netherlands). Afdeeling Natuurkunde | Price: Rs 430.65
+2026-04-07 17:29:32,861 [INFO] [CREATED] 'The Tank' by Unknown Author | Price: Rs 328.9
+2026-04-07 17:29:32,864 [INFO] [CREATED] 'Hacking RSS and Atom' by Leslie Michael Orchard | Price: Rs 797.99
+2026-04-07 17:29:32,864 [INFO] [CREATED] 'The Hong Kong Naturalist' by Unknown Author | Price: Rs 444.9
+2026-04-07 17:29:32,876 [INFO] [CREATED] 'Proceedings of the Section of Sciences' by Koninklijke Nederlandse Akademie van Wetenschappen. Afdeling Natuurkunde | Price: Rs 526.92
+2026-04-07 17:29:32,880 [INFO] [CREATED] 'Australian Reptiles & Frogs' by Raymond Terrence Hoser, Cathryn Game | Price: Rs 633.28
+2026-04-07 17:29:32,880 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 875.41
+2026-04-07 17:29:32,880 [INFO] [UPDATED] 'Python Programming (Basic to Advance Programs with Solution)' | New Price: Rs 56
+2026-04-07 17:29:32,894 [INFO] [UPDATED] 'Python Programming for Machine Learning' | New Price: Rs 425
+2026-04-07 17:29:32,897 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 589.41
+2026-04-07 17:29:32,897 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 246.97
+2026-04-07 17:29:32,910 [INFO] [UPDATED] 'Introduction to Python Programming' | New Price: Rs 339.16
+2026-04-07 17:29:32,913 [INFO] [UPDATED] 'Introduction to Python Programming for Business and Social Science Applications' | New Price: Rs 8726.42
+2026-04-07 17:29:32,918 [INFO] [UPDATED] 'Python Programming Recipes for IoT Applications' | New Price: Rs 10926.8
+2026-04-07 17:29:32,926 [INFO] [UPDATED] 'Basic And Advance : Python Programming' | New Price: Rs 259.71
+2026-04-07 17:29:32,930 [INFO] [UPDATED] 'Mathematics and Python Programming' | New Price: Rs 642.95
+2026-04-07 17:29:32,930 [INFO] [UPDATED] 'Python Programming Guide. Exploring Computer Programming' | New Price: Rs 3971.43
+2026-04-07 17:29:32,930 [INFO] [UPDATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' | New Price: Rs 823.76
+2026-04-07 17:29:32,945 [INFO] [UPDATED] 'Learning Python' | New Price: Rs 886.03
+2026-04-07 17:29:32,949 [INFO] [UPDATED] 'Python Programming for Arduino' | New Price: Rs 2899.25
+2026-04-07 17:29:32,953 [INFO] [UPDATED] 'Coding' | New Price: Rs 643.57
+2026-04-07 17:29:32,959 [INFO] [CREATED] 'Learn Python Programming Masterclass' by Sure Academy | Price: Rs 219
+2026-04-07 17:29:32,964 [INFO] [CREATED] 'Learn Web Development with Python' by Fabrizio Romano, Gaston C. Hillar, Arun Ravindran | Price: Rs 554
+2026-04-07 17:29:32,969 [INFO] [CREATED] 'Python Programming Simplified in Hindi' by C. Campbell | Price: Rs 99
+2026-04-07 17:29:32,973 [INFO] [CREATED] 'Introduction to Computing and Programming in Python' by Mark Guzdial | Price: Rs 935.06
+2026-04-07 17:29:32,977 [INFO] [CREATED] 'Python Programming for Beginners' by Saurav Sau | Price: Rs 103.84
+2026-04-07 17:29:32,977 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 554.68
+2026-04-07 17:29:32,985 [INFO] [CREATED] 'Learn Python' by Damon Parker | Price: Rs 339.94
+2026-04-07 17:29:32,995 [INFO] [CREATED] 'Core Python Applications Programming' by Wesley J Chun | Price: Rs 713.5
+2026-04-07 17:29:32,999 [INFO] [CREATED] 'Python Programming Projects & Practical for CBSE Class XI & XII' by Vedant Bahel, Reema Thareja  | Price: Rs 285
+2026-04-07 17:29:32,999 [INFO] [CREATED] 'Programming in Python' by Pooja Sharma | Price: Rs 549
+2026-04-07 17:29:33,009 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 657.01
+2026-04-07 17:29:33,011 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 591.48
+2026-04-07 17:29:33,017 [INFO] [CREATED] 'Gray Hat Python' by Justin Seitz | Price: Rs 682.2
+2026-04-07 17:29:33,025 [INFO] [CREATED] 'Problem Solving and Python Programming' by N Dhasarathan, Mrs K Saraswathi, R Reka, S R Boselin Prabhu | Price: Rs 123.9
+2026-04-07 17:29:33,028 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 630.83
+2026-04-07 17:29:33,032 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 410.05
+2026-04-07 17:29:33,041 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 794.52
+2026-04-07 17:29:33,044 [INFO] [CREATED] 'Clean Python' by Sunil Kapil | Price: Rs 3787.8
+2026-04-07 17:29:33,049 [INFO] [CREATED] 'Python Programming in Context' by Julie Anderson, Jon Anderson | Price: Rs 482.26
+2026-04-07 17:29:33,053 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 820.19
+2026-04-07 17:29:33,063 [INFO] [CREATED] 'Qt5 Python GUI Programming Cookbook' by B. M. Harwani | Price: Rs 484.38
+2026-04-07 17:29:33,068 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 549.61
+2026-04-07 17:29:33,072 [INFO] [CREATED] 'Tiny Python Projects' by Ken Youens-Clark | Price: Rs 2758.84
+2026-04-07 17:29:33,078 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 713.12
+2026-04-07 17:29:33,078 [INFO] [CREATED] 'Python Programming in a Day and C Programming Success in a Day and C Programming Professional Made Easy' by Sam Key | Price: Rs 259.79
+2026-04-07 17:29:33,087 [INFO] [UPDATED] 'Core Python Applications Programming' | New Price: Rs 200.71
+2026-04-07 17:29:33,094 [INFO] [CREATED] 'Python for Professionals' by Matt Telles | Price: Rs 549
+2026-04-07 17:29:33,097 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 688.95
+2026-04-07 17:29:33,102 [INFO] [UPDATED] 'Coding' | New Price: Rs 851.36
+2026-04-07 17:29:33,111 [INFO] [CREATED] 'Learn Core PYTHON PROGRAMMING In 100 Hours' by Chennaiah Kate | Price: Rs 788.67
+2026-04-07 17:29:33,111 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 480.25
+2026-04-07 17:29:33,111 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 593.63
+2026-04-07 17:29:33,127 [INFO] [UPDATED] 'Python' | New Price: Rs 981.23
+2026-04-07 17:29:33,129 [INFO] [CREATED] 'Programming and Problem Solving using Python' by Anuradha A. Puntambekar | Price: Rs 797.08
+2026-04-07 17:29:33,129 [INFO] [CREATED] 'Fundamentals of Python Programming' by Dr. Popuri Ramesh Babu , Dr. Prakash Krishna Shinde , Mr. T. Viswanath Kani, Namdeo Dada Kapale | Price: Rs 7133.1
+2026-04-07 17:29:33,142 [INFO] [UPDATED] 'Python' | New Price: Rs 713.08
+2026-04-07 17:29:33,146 [INFO] [CREATED] 'Python Programming in a Day and C++ Programming Professional Made Easy' by Sam Key | Price: Rs 810.11
+2026-04-07 17:29:33,149 [INFO] [CREATED] 'Python Programming in a Day and MYSQL Programming Professional Made Easy' by Sam Key | Price: Rs 443.94
+2026-04-07 17:29:33,158 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 484.88
+2026-04-07 17:29:33,161 [INFO] [CREATED] 'Practical Python Programming for IoT' by Gary Smart | Price: Rs 3656.81
+2026-04-07 17:29:33,161 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 353.19
+2026-04-07 17:29:33,173 [INFO] [CREATED] 'Python Network Programming' by Abhishek Ratan, Eric Chou, Pradeeban Kathiravelu, Dr. M. O. Faruque Sarker | Price: Rs 554
+2026-04-07 17:29:33,177 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 257.34
+2026-04-07 17:29:33,184 [INFO] [CREATED] 'LEARN PYTHON PROGRAMMING FOR BEGINNERS' by Willard D. Sanders | Price: Rs 416.52
+2026-04-07 17:29:33,185 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 248.41
+2026-04-07 17:29:33,194 [INFO] [CREATED] 'Python Programming Language' by Python Programming | Price: Rs 612.45
+2026-04-07 17:29:33,196 [INFO] [CREATED] 'Python Programming and Machine Learning' by John S Code | Price: Rs 317.59
+2026-04-07 17:29:33,201 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 493.91
+2026-04-07 17:29:33,210 [INFO] [CREATED] 'Functional Python Programming' by Steven Lott | Price: Rs 2899.25
+2026-04-07 17:29:33,216 [INFO] [CREATED] 'Python Programming Advanced' by Adam Stewart | Price: Rs 912.04
+2026-04-07 17:29:33,217 [INFO] [CREATED] 'Python Programming, Deep Learning' by Anthony Adams | Price: Rs 376.99
+2026-04-07 17:29:33,224 [INFO] [CREATED] 'Coding in Python' by Robert C. Matthews | Price: Rs 527.86
+2026-04-07 17:29:33,227 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 426.42
+2026-04-07 17:29:33,235 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 864.19
+2026-04-07 17:29:33,240 [INFO] [CREATED] 'Complete Guide for Python Programming' by James Long | Price: Rs 350.6
+2026-04-07 17:29:33,244 [INFO] [UPDATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' | New Price: Rs 289
+2026-04-07 17:29:33,247 [INFO] [UPDATED] 'The Hitchhiker's Guide to Python' | New Price: Rs 315.33
+2026-04-07 17:29:33,254 [INFO] [UPDATED] 'Beginning Programming with Python For Dummies' | New Price: Rs 806.64
+2026-04-07 17:29:33,259 [INFO] [UPDATED] 'Python Made Easy' | New Price: Rs 244.3
+2026-04-07 17:29:33,261 [INFO] [UPDATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' | New Price: Rs 254.25
+2026-04-07 17:29:33,268 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 407.63
+2026-04-07 17:29:33,281 [INFO] [UPDATED] 'PYTHON 36 TUTORIAL' | New Price: Rs 321.26
+2026-04-07 17:29:33,286 [INFO] [UPDATED] 'Learn Python in 1 Day' | New Price: Rs 803.78
+2026-04-07 17:29:33,288 [INFO] [UPDATED] 'Learn Programming Python for Beginners' | New Price: Rs 949.87
+2026-04-07 17:29:33,296 [INFO] [UPDATED] 'Fluent Python' | New Price: Rs 483.22
+2026-04-07 17:29:33,301 [INFO] [UPDATED] 'Learn to Program Using Python' | New Price: Rs 693.2
+2026-04-07 17:29:33,302 [INFO] [UPDATED] 'Red HatRPM Guide' | New Price: Rs 742.24
+2026-04-07 17:29:33,310 [INFO] [UPDATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' | New Price: Rs 235
+2026-04-07 17:29:33,313 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 666.04
+2026-04-07 17:29:33,316 [INFO] [UPDATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' | New Price: Rs 373.91
+2026-04-07 17:29:33,324 [INFO] [UPDATED] 'Python Tutorial 3.11.3' | New Price: Rs 431.86
+2026-04-07 17:29:33,327 [INFO] [UPDATED] 'Natural Language Processing in Action, Second Edition' | New Price: Rs 4643.3
+2026-04-07 17:29:33,331 [INFO] [UPDATED] 'Hands-on Python' | New Price: Rs 580.67
+2026-04-07 17:29:33,335 [INFO] [UPDATED] 'Non-Programmers Tutorial For Python 2 and 3' | New Price: Rs 974.28
+2026-04-07 17:29:33,344 [INFO] [CREATED] 'CompTIA PenTest+ Certification All-in-One Exam Guide, Second Edition (Exam PT0-002)' by Heather Linn, Raymond Nutting | Price: Rs 6712.63
+2026-04-07 17:29:33,349 [INFO] [CREATED] 'Guide to the Gardens of the Zoological Society of London' by London Zoo (London, England) | Price: Rs 987.74
+2026-04-07 17:29:33,349 [INFO] [UPDATED] 'Guide to the Gardens of the Zoological Society of London' | New Price: Rs 883.0
+2026-04-07 17:29:33,359 [INFO] [CREATED] 'GIS Tutorial II' by David W. Allen | Price: Rs 368.82
+2026-04-07 17:29:33,363 [INFO] [CREATED] 'The B. C. Mining Exchange and Investor's Guide and Mining Tit-bits' by Unknown Author | Price: Rs 849.24
+2026-04-07 17:29:33,363 [INFO] [CREATED] 'Gray Hat Hacking: The Ethical Hacker's Handbook, Fifth Edition' by Daniel Regalado, Shon Harris, Allen Harper, Chris Eagle, Jonathan Ness, Branko Spasojevic, Ryan Linn, Stephen Sims | Price: Rs 6041.37
+2026-04-07 17:29:33,376 [INFO] [CREATED] 'The Lesson Commentary on the International Sunday-school Lessons...' by John Heyl Vincent | Price: Rs 336.14
+2026-04-07 17:29:33,385 [INFO] [CREATED] 'Encyclopedia of Genetics, Genomics, Proteomics and Bioinformatics, 8 Volume Set' by Michael J. Dunn, Lynn B. Jorde, Peter F. R. Little, Shankar Subramaniam | Price: Rs 834.61
+2026-04-07 17:29:33,385 [INFO] [CREATED] 'Debian GNU/Linux Bible' by Steve Hunger | Price: Rs 354.15
+2026-04-07 17:29:33,394 [INFO] [CREATED] 'A Practical Guide to Fedora and Red Hat Enterprise Linux' by Mark G. Sobell | Price: Rs 5081.09
+2026-04-07 17:29:33,394 [INFO] [CREATED] 'Python Essential Reference' by David M. Beazley | Price: Rs 691.24
+2026-04-07 17:29:33,394 [INFO] [CREATED] 'A Student's Guide to Python for Physical Modeling' by Jesse M. Kinder, Philip Nelson | Price: Rs 280.75
+2026-04-07 17:29:33,411 [INFO] [CREATED] 'Object lessons in elementary science' by Vincent Thomas Murché | Price: Rs 436.52
+2026-04-07 17:29:33,411 [INFO] [CREATED] 'ACL Proceedings' by ACL | Price: Rs 427.32
+2026-04-07 17:29:33,411 [INFO] [CREATED] 'CERN Courier' by European Organization for Nuclear Research | Price: Rs 485.0
+2026-04-07 17:29:33,426 [INFO] [CREATED] 'Beyond the Basic Stuff with Python' by Al Sweigart | Price: Rs 943.54
+2026-04-07 17:29:33,427 [INFO] [CREATED] 'XIV Brazilian Symposium on Computer Graphics and Image Processing' by Díbio Leandro Borges, Shin-Ting Wu | Price: Rs 479.53
+2026-04-07 17:29:33,427 [INFO] [CREATED] 'Command Language Cookbook for Mainframes, Minicomputers, and PC's' by Hallett German | Price: Rs 741.9
+2026-04-07 17:29:33,427 [INFO] [CREATED] 'The Secret Guide to Computers, 2001' by Russ Walter | Price: Rs 210.06
+2026-04-07 17:29:33,445 [INFO] [CREATED] 'Python Programming with the Java Class Libraries' by Richard Hightower | Price: Rs 997.64
+2026-04-07 17:29:33,445 [INFO] 
+Summary -> Created: 106 | Updated: 83 | Total: 189
+2026-04-07 17:29:33,445 [INFO] Job finished.
+
+2026-04-07 17:31:01,771 [INFO] =======================================================
+2026-04-07 17:31:01,771 [INFO] Job started at: 2026-04-07 17:31:01
+2026-04-07 17:31:01,771 [INFO] =======================================================
+2026-04-07 17:31:01,771 [INFO] Fetching books for query: 'python'
+2026-04-07 17:31:01,771 [INFO] Fetching page 1 for query 'python'
+2026-04-07 17:31:02,661 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:31:03,675 [INFO] Fetching page 2 for query 'python'
+2026-04-07 17:31:05,063 [INFO] Fetched 20 books for query 'python' (page 2)
+2026-04-07 17:31:06,073 [INFO] Fetching page 3 for query 'python'
+2026-04-07 17:31:07,375 [INFO] Fetched 20 books for query 'python' (page 3)
+2026-04-07 17:31:08,388 [INFO] Fetching page 4 for query 'python'
+2026-04-07 17:31:09,638 [INFO] Fetched 20 books for query 'python' (page 4)
+2026-04-07 17:31:10,653 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:31:10,653 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:31:12,668 [INFO] Fetching page 1 for query 'python programming'
+2026-04-07 17:31:15,782 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:31:16,783 [INFO] Fetching page 2 for query 'python programming'
+2026-04-07 17:31:31,733 [INFO] Fetched 20 books for query 'python programming' (page 2)
+2026-04-07 17:31:32,748 [INFO] Fetching page 3 for query 'python programming'
+2026-04-07 17:31:34,497 [INFO] Fetched 20 books for query 'python programming' (page 3)
+2026-04-07 17:31:35,512 [INFO] Fetching page 4 for query 'python programming'
+2026-04-07 17:31:36,745 [INFO] Fetched 20 books for query 'python programming' (page 4)
+2026-04-07 17:31:37,745 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:31:37,745 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:31:39,758 [INFO] Fetching page 1 for query 'python tutorial'
+2026-04-07 17:31:40,657 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:31:41,659 [INFO] Fetching page 2 for query 'python tutorial'
+2026-04-07 17:31:42,565 [INFO] Fetched 20 books for query 'python tutorial' (page 2)
+2026-04-07 17:31:42,565 [INFO] Total unique books fetched: 187
+2026-04-07 17:31:42,589 [INFO] [UPDATED] 'The Power of Python' | New Price: Rs 560.8
+2026-04-07 17:31:42,589 [INFO] [UPDATED] 'Mastering Python Programming in Hindi' | New Price: Rs 99
+2026-04-07 17:31:42,604 [INFO] [UPDATED] 'Programming in Python 3' | New Price: Rs 657.95
+2026-04-07 17:31:42,606 [INFO] [UPDATED] 'Python Programming: Basic to Advanced' | New Price: Rs 4237.8
+2026-04-07 17:31:42,610 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 289.1
+2026-04-07 17:31:42,620 [INFO] [UPDATED] 'Python Programming Unleashed in Hindi' | New Price: Rs 99
+2026-04-07 17:31:42,625 [INFO] [UPDATED] 'Taming PYTHON By Programming' | New Price: Rs 276.71
+2026-04-07 17:31:42,626 [INFO] [UPDATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' | New Price: Rs 329.57
+2026-04-07 17:31:42,636 [INFO] [UPDATED] '1000 Python Interview Questions and Answers' | New Price: Rs 144.55
+2026-04-07 17:31:42,643 [INFO] [UPDATED] 'Python with Machine Learning' | New Price: Rs 516.25
+2026-04-07 17:31:42,646 [INFO] [UPDATED] 'Complete Python Programming' | New Price: Rs 289.1
+2026-04-07 17:31:42,654 [INFO] [UPDATED] 'A Book about the Film Monty Python's The Meaning of Life' | New Price: Rs 5683
+2026-04-07 17:31:42,656 [INFO] [UPDATED] 'Python for Data Analysis' | New Price: Rs 961.89
+2026-04-07 17:31:42,656 [INFO] [UPDATED] 'Monty Python's Flying Circus' | New Price: Rs 8262
+2026-04-07 17:31:42,670 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 541.96
+2026-04-07 17:31:42,675 [INFO] [UPDATED] 'Core Python Programming' | New Price: Rs 790.59
+2026-04-07 17:31:42,683 [INFO] [UPDATED] 'A Book about the Film Monty Python's Life of Brian' | New Price: Rs 2749
+2026-04-07 17:31:42,688 [INFO] [UPDATED] 'Expert Python Programming' | New Price: Rs 642.98
+2026-04-07 17:31:42,689 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 204.16
+2026-04-07 17:31:42,689 [INFO] [UPDATED] 'Monty Python' | New Price: Rs 700.48
+2026-04-07 17:31:42,705 [INFO] [UPDATED] 'The Snakes of Ceylon' | New Price: Rs 873.49
+2026-04-07 17:31:42,708 [INFO] [UPDATED] 'Africana' | New Price: Rs 384.39
+2026-04-07 17:31:42,712 [INFO] [UPDATED] 'The Living Age' | New Price: Rs 585.64
+2026-04-07 17:31:42,722 [INFO] [UPDATED] 'Littell's Living Age' | New Price: Rs 316.49
+2026-04-07 17:31:42,723 [INFO] [CREATED] 'Zoologica' by Unknown Author | Price: Rs 249.49
+2026-04-07 17:31:42,728 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: Dictionary' | New Price: Rs 724.79
+2026-04-07 17:31:42,739 [INFO] [UPDATED] 'The Wide World Magazine' | New Price: Rs 475.56
+2026-04-07 17:31:42,741 [INFO] [UPDATED] 'The Century Dictionary' | New Price: Rs 847.16
+2026-04-07 17:31:42,749 [INFO] [UPDATED] 'The Collected Scientific Papers of the Late William Alexander Forbes' | New Price: Rs 785.73
+2026-04-07 17:31:42,755 [INFO] [CREATED] 'Pagan Races of the Malay Peninsula: Preface. Introduction. pt. 1. Race. pt. 2. Manners and customs. Appendix. Place and personal names' by Walter William Skeat, Charles Otto Blagden | Price: Rs 919.29
+2026-04-07 17:31:42,756 [INFO] [UPDATED] 'The Selborne Magazine and "Nature Notes,"' | New Price: Rs 709.85
+2026-04-07 17:31:42,760 [INFO] [UPDATED] 'Nature Notes' | New Price: Rs 578.0
+2026-04-07 17:31:42,770 [INFO] [UPDATED] 'Burma' | New Price: Rs 594.66
+2026-04-07 17:31:42,774 [INFO] [UPDATED] 'Advanced Python 3 Programming Techniques' | New Price: Rs 840.52
+2026-04-07 17:31:42,776 [INFO] [UPDATED] 'List of the Vertebrated Animals Now Or Lately Living in the Gardens of the Zoological Society of London' | New Price: Rs 565.21
+2026-04-07 17:31:42,781 [INFO] [CREATED] 'Pagan Races of the Malay Peninsula' by Walter William Skeat, Charles Otto Blagden | Price: Rs 507.78
+2026-04-07 17:31:42,789 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: Dictionary' | New Price: Rs 990.95
+2026-04-07 17:31:42,796 [INFO] [UPDATED] 'Mission Python' | New Price: Rs 279.22
+2026-04-07 17:31:42,796 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: The Century dictionary ... prepared under the superintendence of William Dwight Whitney' | New Price: Rs 920.06
+2026-04-07 17:31:42,806 [INFO] [UPDATED] 'Intelligent Projects Using Python' | New Price: Rs 888.27
+2026-04-07 17:31:42,806 [INFO] [UPDATED] 'Dr. Dobb's Journal' | New Price: Rs 748.82
+2026-04-07 17:31:42,806 [INFO] [UPDATED] 'Lycos Personal Internet Guide' | New Price: Rs 595.57
+2026-04-07 17:31:42,822 [INFO] [UPDATED] 'Contemporary Theatre, Film and Television' | New Price: Rs 764.77
+2026-04-07 17:31:42,822 [INFO] [UPDATED] 'Python Power: A Practical Guide to Programming Through Hands-On Projects' | New Price: Rs 289
+2026-04-07 17:31:42,822 [INFO] [UPDATED] 'Getting Started with Python' | New Price: Rs 554
+2026-04-07 17:31:42,837 [INFO] [UPDATED] 'Python Programming Techniques' | New Price: Rs 859.02
+2026-04-07 17:31:42,841 [INFO] [UPDATED] 'Python in a Nutshell' | New Price: Rs 598.7
+2026-04-07 17:31:42,841 [INFO] [UPDATED] 'Python' | New Price: Rs 245
+2026-04-07 17:31:42,841 [INFO] [UPDATED] 'Lean Python' | New Price: Rs 979.68
+2026-04-07 17:31:42,855 [INFO] [UPDATED] 'The Chemistry and Technology of Novelty Leathers' | New Price: Rs 701.41
+2026-04-07 17:31:42,855 [INFO] [UPDATED] 'The American Natural History' | New Price: Rs 888.55
+2026-04-07 17:31:42,855 [INFO] [UPDATED] 'Beginning Python' | New Price: Rs 5463.4
+2026-04-07 17:31:42,870 [INFO] [UPDATED] 'Technology of Object-oriented Languages and Systems : TOOLS 23' | New Price: Rs 206.2
+2026-04-07 17:31:42,875 [INFO] [UPDATED] 'The Proceedings of the 2002 Summer Computer Simulation Conference' | New Price: Rs 347.28
+2026-04-07 17:31:42,877 [INFO] [UPDATED] 'Pro Python Best Practices' | New Price: Rs 2360
+2026-04-07 17:31:42,877 [INFO] [UPDATED] 'Proceedings of the Zoological Society of London' | New Price: Rs 301.93
+2026-04-07 17:31:42,891 [INFO] [UPDATED] 'The new Popular encyclopedia. Under the gen. ed. of C. Annandale' | New Price: Rs 451.36
+2026-04-07 17:31:42,891 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 477.9
+2026-04-07 17:31:42,891 [INFO] [UPDATED] 'The Vivarium' | New Price: Rs 425.05
+2026-04-07 17:31:42,906 [INFO] [UPDATED] 'Reptiles' | New Price: Rs 398.42
+2026-04-07 17:31:42,907 [INFO] [UPDATED] 'Artificial Intelligence With Python' | New Price: Rs 123.07
+2026-04-07 17:31:42,916 [INFO] [CREATED] 'Totemism and Exogamy' by Sir James George Frazer | Price: Rs 777.89
+2026-04-07 17:31:42,922 [INFO] [UPDATED] 'Occasional Paper' | New Price: Rs 985.11
+2026-04-07 17:31:42,925 [INFO] [UPDATED] 'Occasional Publication - Royal Anthropological Institute of Great Britain and Ireland' | New Price: Rs 986.34
+2026-04-07 17:31:42,929 [INFO] [UPDATED] 'Ikom Folk Stories from Southern Nigeria' | New Price: Rs 892.5
+2026-04-07 17:31:42,936 [INFO] [UPDATED] 'Educamus' | New Price: Rs 400.8
+2026-04-07 17:31:42,941 [INFO] [UPDATED] 'Astronomical Data Analysis Software and Systems VIII' | New Price: Rs 961.61
+2026-04-07 17:31:42,943 [INFO] [UPDATED] 'Description of the Test Specimen of the Rostro-carinate Industry Found Beneath the Norwich Crag' | New Price: Rs 843.68
+2026-04-07 17:31:42,943 [INFO] [UPDATED] 'Sys Admin' | New Price: Rs 967.89
+2026-04-07 17:31:42,957 [INFO] [UPDATED] 'Index-catalogue of Medical and Veterinary Zoology. Supplement 1-' | New Price: Rs 231.88
+2026-04-07 17:31:42,964 [INFO] [CREATED] 'Primary Plans' by Unknown Author | Price: Rs 768.98
+2026-04-07 17:31:42,970 [INFO] [UPDATED] 'Scientific American' | New Price: Rs 677.77
+2026-04-07 17:31:42,975 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 399.33
+2026-04-07 17:31:42,979 [INFO] [UPDATED] 'Australian Reptiles & Frogs' | New Price: Rs 932.93
+2026-04-07 17:31:42,983 [INFO] [UPDATED] 'Proceedings of the Koninklijke Nederlandse Akademie Van Wetenschappen' | New Price: Rs 742.7
+2026-04-07 17:31:42,988 [INFO] [UPDATED] 'The Tank' | New Price: Rs 843.19
+2026-04-07 17:31:42,989 [INFO] [UPDATED] 'Hacking RSS and Atom' | New Price: Rs 614.37
+2026-04-07 17:31:42,989 [INFO] [UPDATED] 'The Hong Kong Naturalist' | New Price: Rs 991.43
+2026-04-07 17:31:42,989 [INFO] [UPDATED] 'Proceedings of the Section of Sciences' | New Price: Rs 886.54
+2026-04-07 17:31:43,006 [INFO] [CREATED] 'Computer Programming: Python' by Dr. Ashish Nagila, Mrs. B. Jaya Vijaya, Mr. Gopal M. Sonkavade, L.A. Anto Gracious | Price: Rs 5900
+2026-04-07 17:31:43,006 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 896.67
+2026-04-07 17:31:43,006 [INFO] [UPDATED] 'Python Programming (Basic to Advance Programs with Solution)' | New Price: Rs 56
+2026-04-07 17:31:43,022 [INFO] [UPDATED] 'Python Programming for Machine Learning' | New Price: Rs 425
+2026-04-07 17:31:43,024 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 589.41
+2026-04-07 17:31:43,024 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 246.97
+2026-04-07 17:31:43,037 [INFO] [UPDATED] 'Introduction to Python Programming' | New Price: Rs 379.11
+2026-04-07 17:31:43,039 [INFO] [UPDATED] 'Introduction to Python Programming for Business and Social Science Applications' | New Price: Rs 8726.42
+2026-04-07 17:31:43,039 [INFO] [UPDATED] 'Python Programming Recipes for IoT Applications' | New Price: Rs 10926.8
+2026-04-07 17:31:43,039 [INFO] [UPDATED] 'Basic And Advance : Python Programming' | New Price: Rs 410.77
+2026-04-07 17:31:43,055 [INFO] [UPDATED] 'Mathematics and Python Programming' | New Price: Rs 718.97
+2026-04-07 17:31:43,055 [INFO] [UPDATED] 'Python Programming Guide. Exploring Computer Programming' | New Price: Rs 3971.43
+2026-04-07 17:31:43,055 [INFO] [UPDATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' | New Price: Rs 319.29
+2026-04-07 17:31:43,071 [INFO] [UPDATED] 'Learning Python' | New Price: Rs 897.05
+2026-04-07 17:31:43,072 [INFO] [UPDATED] 'Python Programming for Arduino' | New Price: Rs 2899.25
+2026-04-07 17:31:43,072 [INFO] [UPDATED] 'Coding' | New Price: Rs 454.23
+2026-04-07 17:31:43,072 [INFO] [UPDATED] 'Learn Python Programming Masterclass' | New Price: Rs 219
+2026-04-07 17:31:43,089 [INFO] [UPDATED] 'Learn Web Development with Python' | New Price: Rs 554
+2026-04-07 17:31:43,093 [INFO] [UPDATED] 'Python Programming Simplified in Hindi' | New Price: Rs 99
+2026-04-07 17:31:43,098 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 103.84
+2026-04-07 17:31:43,105 [INFO] [UPDATED] 'Introduction to Computing and Programming in Python' | New Price: Rs 912.33
+2026-04-07 17:31:43,107 [INFO] [UPDATED] 'Learn Python' | New Price: Rs 284.54
+2026-04-07 17:31:43,107 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 941.53
+2026-04-07 17:31:43,122 [INFO] [UPDATED] 'Python Programming Projects & Practical for CBSE Class XI & XII' | New Price: Rs 285
+2026-04-07 17:31:43,122 [INFO] [UPDATED] 'Programming in Python' | New Price: Rs 549
+2026-04-07 17:31:43,122 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 811.45
+2026-04-07 17:31:43,136 [INFO] [UPDATED] 'Core Python Applications Programming' | New Price: Rs 682.68
+2026-04-07 17:31:43,139 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 210.44
+2026-04-07 17:31:43,139 [INFO] [UPDATED] 'Gray Hat Python' | New Price: Rs 244.04
+2026-04-07 17:31:43,139 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 123.9
+2026-04-07 17:31:43,155 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 420.06
+2026-04-07 17:31:43,155 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 410.05
+2026-04-07 17:31:43,155 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 354.66
+2026-04-07 17:31:43,170 [INFO] [UPDATED] 'Clean Python' | New Price: Rs 3787.8
+2026-04-07 17:31:43,173 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 825.57
+2026-04-07 17:31:43,173 [INFO] [UPDATED] 'Python Programming in Context' | New Price: Rs 639.85
+2026-04-07 17:31:43,173 [INFO] [UPDATED] 'Qt5 Python GUI Programming Cookbook' | New Price: Rs 484.38
+2026-04-07 17:31:43,189 [INFO] [CREATED] 'Raspberry Pi Projects for the Evil Genius' by Donald Norris | Price: Rs 3121.18
+2026-04-07 17:31:43,190 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 751.82
+2026-04-07 17:31:43,190 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 571.6
+2026-04-07 17:31:43,205 [INFO] [UPDATED] 'Tiny Python Projects' | New Price: Rs 2758.84
+2026-04-07 17:31:43,205 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 660.91
+2026-04-07 17:31:43,205 [INFO] [UPDATED] 'Python Programming in a Day and C Programming Success in a Day and C Programming Professional Made Easy' | New Price: Rs 845.4
+2026-04-07 17:31:43,222 [INFO] [UPDATED] 'Core Python Applications Programming' | New Price: Rs 377.65
+2026-04-07 17:31:43,224 [INFO] [UPDATED] 'Python for Professionals' | New Price: Rs 549
+2026-04-07 17:31:43,224 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 963.62
+2026-04-07 17:31:43,238 [INFO] [UPDATED] 'Machine Learning and Deep Learning Using Python and TensorFlow' | New Price: Rs 12082.74
+2026-04-07 17:31:43,240 [INFO] [UPDATED] 'Coding' | New Price: Rs 454.43
+2026-04-07 17:31:43,240 [INFO] [UPDATED] 'Learn Core PYTHON PROGRAMMING In 100 Hours' | New Price: Rs 306.25
+2026-04-07 17:31:43,254 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 842.4
+2026-04-07 17:31:43,259 [INFO] [UPDATED] 'Python' | New Price: Rs 442.98
+2026-04-07 17:31:43,259 [INFO] [CREATED] 'Programming the BBC micro:bit: Getting Started with MicroPython' by Simon Monk | Price: Rs 1913.29
+2026-04-07 17:31:43,259 [INFO] [UPDATED] 'Python Programming in a Day and C++ Programming Professional Made Easy' | New Price: Rs 377.42
+2026-04-07 17:31:43,274 [INFO] [UPDATED] 'Python Programming in a Day and MYSQL Programming Professional Made Easy' | New Price: Rs 776.54
+2026-04-07 17:31:43,274 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 824.2
+2026-04-07 17:31:43,274 [INFO] [UPDATED] 'Practical Python Programming for IoT' | New Price: Rs 3656.81
+2026-04-07 17:31:43,289 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 515.97
+2026-04-07 17:31:43,289 [INFO] [UPDATED] 'Python Network Programming' | New Price: Rs 554
+2026-04-07 17:31:43,289 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 371.45
+2026-04-07 17:31:43,303 [INFO] [UPDATED] 'LEARN PYTHON PROGRAMMING FOR BEGINNERS' | New Price: Rs 325.15
+2026-04-07 17:31:43,307 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 357.74
+2026-04-07 17:31:43,307 [INFO] [UPDATED] 'Python Programming Language' | New Price: Rs 438.58
+2026-04-07 17:31:43,307 [INFO] [UPDATED] 'Python Programming and Machine Learning' | New Price: Rs 309.33
+2026-04-07 17:31:43,322 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 334.48
+2026-04-07 17:31:43,322 [INFO] [UPDATED] 'Functional Python Programming' | New Price: Rs 2899.25
+2026-04-07 17:31:43,322 [INFO] [UPDATED] 'Python Programming Advanced' | New Price: Rs 835.97
+2026-04-07 17:31:43,337 [INFO] [UPDATED] 'Python Programming, Deep Learning' | New Price: Rs 455.3
+2026-04-07 17:31:43,339 [INFO] [UPDATED] 'Coding in Python' | New Price: Rs 711.77
+2026-04-07 17:31:43,339 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 388.17
+2026-04-07 17:31:43,339 [INFO] [UPDATED] 'Python Essential Reference' | New Price: Rs 614.26
+2026-04-07 17:31:43,355 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 362.96
+2026-04-07 17:31:43,355 [INFO] [UPDATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' | New Price: Rs 289
+2026-04-07 17:31:43,355 [INFO] [UPDATED] 'The Hitchhiker's Guide to Python' | New Price: Rs 628.75
+2026-04-07 17:31:43,371 [INFO] [UPDATED] 'Beginning Programming with Python For Dummies' | New Price: Rs 661.44
+2026-04-07 17:31:43,373 [INFO] [UPDATED] 'Python Made Easy' | New Price: Rs 244.3
+2026-04-07 17:31:43,373 [INFO] [UPDATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' | New Price: Rs 848.5
+2026-04-07 17:31:43,387 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 523.71
+2026-04-07 17:31:43,389 [INFO] [UPDATED] 'PYTHON 36 TUTORIAL' | New Price: Rs 478.39
+2026-04-07 17:31:43,389 [INFO] [UPDATED] 'Learn Python in 1 Day' | New Price: Rs 635.55
+2026-04-07 17:31:43,403 [INFO] [UPDATED] 'Learn Programming Python for Beginners' | New Price: Rs 687.96
+2026-04-07 17:31:43,406 [INFO] [UPDATED] 'Fluent Python' | New Price: Rs 969.44
+2026-04-07 17:31:43,406 [INFO] [UPDATED] 'Learn to Program Using Python' | New Price: Rs 857.98
+2026-04-07 17:31:43,414 [INFO] [UPDATED] 'Red HatRPM Guide' | New Price: Rs 588.1
+2026-04-07 17:31:43,424 [INFO] [UPDATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' | New Price: Rs 235
+2026-04-07 17:31:43,426 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 632.92
+2026-04-07 17:31:43,435 [INFO] [UPDATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' | New Price: Rs 214.66
+2026-04-07 17:31:43,439 [INFO] [UPDATED] 'Python Tutorial 3.11.3' | New Price: Rs 983.09
+2026-04-07 17:31:43,439 [INFO] [UPDATED] 'Natural Language Processing in Action, Second Edition' | New Price: Rs 4643.3
+2026-04-07 17:31:43,447 [INFO] [UPDATED] 'Hands-on Python' | New Price: Rs 624.76
+2026-04-07 17:31:43,457 [INFO] [UPDATED] 'Non-Programmers Tutorial For Python 2 and 3' | New Price: Rs 883.93
+2026-04-07 17:31:43,458 [INFO] [CREATED] 'GeoServer Beginner's Guide' by Stefano Iacovella, Brian Youngblood | Price: Rs 289.09
+2026-04-07 17:31:43,464 [INFO] [CREATED] 'WebSphere Application Server Administration Using Jython' by Robert A. Gibson, Arthur Kevin McGrath, Noel Bergman | Price: Rs 460.66
+2026-04-07 17:31:43,472 [INFO] [CREATED] 'Gray Hat Hacking The Ethical Hacker's Handbook, Fourth Edition' by Daniel Regalado, Shon Harris, Allen Harper, Chris Eagle, Jonathan Ness, Branko Spasojevic, Ryan Linn, Stephen Sims | Price: Rs 6041.37
+2026-04-07 17:31:43,474 [INFO] [CREATED] 'Tarbell's Teachers' Guide to the International Sunday-school Lessons for ...' by Unknown Author | Price: Rs 742.78
+2026-04-07 17:31:43,474 [INFO] [UPDATED] 'Guide to the Gardens of the Zoological Society of London' | New Price: Rs 892.8
+2026-04-07 17:31:43,485 [INFO] [UPDATED] 'Guide to the Gardens of the Zoological Society of London' | New Price: Rs 658.92
+2026-04-07 17:31:43,490 [INFO] [UPDATED] 'GIS Tutorial II' | New Price: Rs 726.17
+2026-04-07 17:31:43,490 [INFO] [UPDATED] 'The B. C. Mining Exchange and Investor's Guide and Mining Tit-bits' | New Price: Rs 855.75
+2026-04-07 17:31:43,490 [INFO] [UPDATED] 'The Lesson Commentary on the International Sunday-school Lessons...' | New Price: Rs 986.56
+2026-04-07 17:31:43,505 [INFO] [UPDATED] 'Encyclopedia of Genetics, Genomics, Proteomics and Bioinformatics, 8 Volume Set' | New Price: Rs 705.99
+2026-04-07 17:31:43,505 [INFO] [UPDATED] 'A Practical Guide to Fedora and Red Hat Enterprise Linux' | New Price: Rs 5081.09
+2026-04-07 17:31:43,505 [INFO] [CREATED] 'UNIX: The Complete Reference, Second Edition' by Kenneth Rosen, Douglas Host, Rachel Klee, Richard Rosinski | Price: Rs 405.51
+2026-04-07 17:31:43,521 [INFO] [UPDATED] 'A Student's Guide to Python for Physical Modeling' | New Price: Rs 545.89
+2026-04-07 17:31:43,524 [INFO] [UPDATED] 'Object lessons in elementary science' | New Price: Rs 763.7
+2026-04-07 17:31:43,524 [INFO] [UPDATED] 'ACL Proceedings' | New Price: Rs 799.13
+2026-04-07 17:31:43,536 [INFO] [UPDATED] 'CERN Courier' | New Price: Rs 908.17
+2026-04-07 17:31:43,540 [INFO] [UPDATED] 'Beyond the Basic Stuff with Python' | New Price: Rs 262.07
+2026-04-07 17:31:43,540 [INFO] [UPDATED] 'XIV Brazilian Symposium on Computer Graphics and Image Processing' | New Price: Rs 822.11
+2026-04-07 17:31:43,540 [INFO] 
+Summary -> Created: 13 | Updated: 174 | Total: 187
+2026-04-07 17:31:43,540 [INFO] Job finished.
+
+2026-04-07 17:38:35,695 [INFO] =======================================================
+2026-04-07 17:38:35,730 [INFO] Job started at: 2026-04-07 17:38:35
+2026-04-07 17:38:35,763 [INFO] =======================================================
+2026-04-07 17:38:35,781 [INFO] Fetching books from Google Books API...
+2026-04-07 17:38:36,895 [ERROR] No internet connection. Could not reach Google Books API.
+2026-04-07 17:38:36,977 [WARNING] No book data to update.
+2026-04-07 17:38:37,074 [INFO] Job finished.
+
+2026-04-07 17:45:26,387 [INFO] =======================================================
+2026-04-07 17:45:26,387 [INFO] Job started at: 2026-04-07 17:45:26
+2026-04-07 17:45:26,387 [INFO] =======================================================
+2026-04-07 17:45:26,387 [INFO] Fetching books for query: 'python'
+2026-04-07 17:45:26,387 [INFO] Fetching page 1 for query 'python'
+2026-04-07 17:45:27,503 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:45:28,516 [INFO] Fetching page 2 for query 'python'
+2026-04-07 17:45:29,860 [INFO] Fetched 20 books for query 'python' (page 2)
+2026-04-07 17:45:30,865 [INFO] Fetching page 3 for query 'python'
+2026-04-07 17:45:32,929 [INFO] Fetched 20 books for query 'python' (page 3)
+2026-04-07 17:45:33,936 [INFO] Fetching page 4 for query 'python'
+2026-04-07 17:45:35,286 [INFO] Fetched 20 books for query 'python' (page 4)
+2026-04-07 17:45:36,299 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:45:36,299 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:45:38,307 [INFO] Fetching page 1 for query 'python programming'
+2026-04-07 17:45:39,794 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:45:40,795 [INFO] Fetching page 2 for query 'python programming'
+2026-04-07 17:45:42,349 [INFO] Fetched 20 books for query 'python programming' (page 2)
+2026-04-07 17:45:43,350 [INFO] Fetching page 3 for query 'python programming'
+2026-04-07 17:45:46,447 [INFO] Fetched 20 books for query 'python programming' (page 3)
+2026-04-07 17:45:47,451 [INFO] Fetching page 4 for query 'python programming'
+2026-04-07 17:45:49,880 [INFO] Fetched 20 books for query 'python programming' (page 4)
+2026-04-07 17:45:50,894 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:45:50,894 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:45:52,895 [INFO] Fetching page 1 for query 'python tutorial'
+2026-04-07 17:45:54,326 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:45:55,340 [INFO] Fetching page 2 for query 'python tutorial'
+2026-04-07 17:45:57,815 [INFO] Fetched 20 books for query 'python tutorial' (page 2)
+2026-04-07 17:45:57,817 [INFO] Total unique books fetched: 190
+2026-04-07 17:45:57,854 [INFO] [UPDATED] 'The Power of Python' | New Price: Rs 825.47
+2026-04-07 17:45:57,863 [INFO] [UPDATED] 'Mastering Python Programming in Hindi' | New Price: Rs 99
+2026-04-07 17:45:57,871 [INFO] [UPDATED] 'Programming in Python 3' | New Price: Rs 272.3
+2026-04-07 17:45:57,881 [INFO] [UPDATED] 'Python Programming: Basic to Advanced' | New Price: Rs 4237.8
+2026-04-07 17:45:57,888 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 289.1
+2026-04-07 17:45:57,888 [INFO] [UPDATED] 'Python Programming Unleashed in Hindi' | New Price: Rs 99
+2026-04-07 17:45:57,905 [INFO] [UPDATED] 'Taming PYTHON By Programming' | New Price: Rs 276.71
+2026-04-07 17:45:57,916 [INFO] [UPDATED] '1000 Python Interview Questions and Answers' | New Price: Rs 144.55
+2026-04-07 17:45:57,925 [INFO] [UPDATED] 'Python with Machine Learning' | New Price: Rs 516.25
+2026-04-07 17:45:57,933 [INFO] [UPDATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' | New Price: Rs 329.57
+2026-04-07 17:45:57,941 [INFO] [UPDATED] 'A Book about the Film Monty Python's The Meaning of Life' | New Price: Rs 5683
+2026-04-07 17:45:57,950 [INFO] [UPDATED] 'Complete Python Programming' | New Price: Rs 289.1
+2026-04-07 17:45:57,957 [INFO] [UPDATED] 'A Book about the Film Monty Python's Life of Brian' | New Price: Rs 2749
+2026-04-07 17:45:57,962 [INFO] [UPDATED] 'Python for Data Analysis' | New Price: Rs 719.46
+2026-04-07 17:45:57,970 [INFO] [UPDATED] 'Monty Python's Flying Circus' | New Price: Rs 8262
+2026-04-07 17:45:57,982 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 407.59
+2026-04-07 17:45:57,984 [INFO] [UPDATED] 'Core Python Programming' | New Price: Rs 831.3
+2026-04-07 17:45:57,997 [INFO] [UPDATED] 'Expert Python Programming' | New Price: Rs 429.71
+2026-04-07 17:45:58,005 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 204.16
+2026-04-07 17:45:58,012 [INFO] [UPDATED] 'Python Programming Patterns' | New Price: Rs 825.58
+2026-04-07 17:45:58,018 [INFO] [UPDATED] 'The Snakes of Ceylon' | New Price: Rs 734.5
+2026-04-07 17:45:58,026 [INFO] [UPDATED] 'Africana' | New Price: Rs 955.12
+2026-04-07 17:45:58,037 [INFO] [UPDATED] 'The Living Age' | New Price: Rs 894.06
+2026-04-07 17:45:58,046 [INFO] [UPDATED] 'Littell's Living Age' | New Price: Rs 831.4
+2026-04-07 17:45:58,055 [INFO] [UPDATED] 'The Wide World Magazine' | New Price: Rs 357.49
+2026-04-07 17:45:58,063 [INFO] [UPDATED] 'The Century Dictionary' | New Price: Rs 688.28
+2026-04-07 17:45:58,072 [INFO] [UPDATED] 'The Collected Scientific Papers of the Late William Alexander Forbes' | New Price: Rs 703.19
+2026-04-07 17:45:58,079 [INFO] [UPDATED] 'The Selborne Magazine and "Nature Notes,"' | New Price: Rs 990.95
+2026-04-07 17:45:58,088 [INFO] [UPDATED] 'Nature Notes' | New Price: Rs 663.72
+2026-04-07 17:45:58,088 [INFO] [UPDATED] 'Advanced Python 3 Programming Techniques' | New Price: Rs 986.62
+2026-04-07 17:45:58,100 [INFO] [UPDATED] 'Burma' | New Price: Rs 617.77
+2026-04-07 17:45:58,106 [INFO] [UPDATED] 'List of the Vertebrated Animals Now Or Lately Living in the Gardens of the Zoological Society of London' | New Price: Rs 308.23
+2026-04-07 17:45:58,121 [INFO] [UPDATED] 'Eastern Uganda, an Ethnological Survey' | New Price: Rs 318.88
+2026-04-07 17:45:58,124 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: Dictionary' | New Price: Rs 246.87
+2026-04-07 17:45:58,136 [INFO] [UPDATED] 'Mission Python' | New Price: Rs 279.22
+2026-04-07 17:45:58,143 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: The Century dictionary ... prepared under the superintendence of William Dwight Whitney' | New Price: Rs 817.1
+2026-04-07 17:45:58,151 [INFO] [UPDATED] 'Intelligent Projects Using Python' | New Price: Rs 984.63
+2026-04-07 17:45:58,159 [INFO] [UPDATED] 'Ball Pythons' | New Price: Rs 918.44
+2026-04-07 17:45:58,167 [INFO] [UPDATED] 'The New Testament of our Lord and Saviour Jesus Christ' | New Price: Rs 590.4
+2026-04-07 17:45:58,175 [INFO] [UPDATED] 'Let Us Python' | New Price: Rs 549
+2026-04-07 17:45:58,184 [INFO] [UPDATED] 'Dr. Dobb's Journal' | New Price: Rs 311.73
+2026-04-07 17:45:58,193 [INFO] [UPDATED] 'Lycos Personal Internet Guide' | New Price: Rs 287.1
+2026-04-07 17:45:58,200 [INFO] [UPDATED] 'Contemporary Theatre, Film and Television' | New Price: Rs 409.48
+2026-04-07 17:45:58,209 [INFO] [UPDATED] 'Python Power: A Practical Guide to Programming Through Hands-On Projects' | New Price: Rs 289
+2026-04-07 17:45:58,218 [INFO] [UPDATED] 'Getting Started with Python' | New Price: Rs 554
+2026-04-07 17:45:58,224 [INFO] [UPDATED] 'Python Programming Techniques' | New Price: Rs 242.91
+2026-04-07 17:45:58,231 [INFO] [UPDATED] 'Python in a Nutshell' | New Price: Rs 355.18
+2026-04-07 17:45:58,238 [INFO] [UPDATED] 'Python' | New Price: Rs 245
+2026-04-07 17:45:58,253 [INFO] [UPDATED] 'Lean Python' | New Price: Rs 765.37
+2026-04-07 17:45:58,261 [INFO] [UPDATED] 'The Chemistry and Technology of Novelty Leathers' | New Price: Rs 278.12
+2026-04-07 17:45:58,269 [INFO] [UPDATED] 'The American Natural History' | New Price: Rs 939.68
+2026-04-07 17:45:58,269 [INFO] [UPDATED] 'Beginning Python' | New Price: Rs 5463.4
+2026-04-07 17:45:58,285 [INFO] [UPDATED] 'Technology of Object-oriented Languages and Systems : TOOLS 23' | New Price: Rs 227.12
+2026-04-07 17:45:58,292 [INFO] [UPDATED] 'The Proceedings of the 2002 Summer Computer Simulation Conference' | New Price: Rs 693.58
+2026-04-07 17:45:58,301 [INFO] [UPDATED] 'Pro Python Best Practices' | New Price: Rs 2360
+2026-04-07 17:45:58,304 [INFO] [UPDATED] 'Proceedings of the Zoological Society of London' | New Price: Rs 553.2
+2026-04-07 17:45:58,316 [INFO] [UPDATED] 'The new Popular encyclopedia. Under the gen. ed. of C. Annandale' | New Price: Rs 385.78
+2026-04-07 17:45:58,322 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 477.9
+2026-04-07 17:45:58,331 [INFO] [UPDATED] 'The Vivarium' | New Price: Rs 913.35
+2026-04-07 17:45:58,335 [INFO] [UPDATED] 'Reptiles' | New Price: Rs 393.04
+2026-04-07 17:45:58,356 [INFO] [UPDATED] 'Longman's Magazine' | New Price: Rs 963.66
+2026-04-07 17:45:58,364 [INFO] [CREATED] 'Python for Electrical and Electronics Engineering' by Abhijit Bora, Papul Changmai | Price: Rs 5057.69
+2026-04-07 17:45:58,373 [INFO] [UPDATED] 'The New Testament of our Lord and Saviour Jesus Christ' | New Price: Rs 349.64
+2026-04-07 17:45:58,373 [INFO] [UPDATED] 'Artificial Intelligence With Python' | New Price: Rs 123.07
+2026-04-07 17:45:58,389 [INFO] [UPDATED] 'Occasional Paper' | New Price: Rs 826.85
+2026-04-07 17:45:58,400 [INFO] [UPDATED] 'Occasional Publication - Royal Anthropological Institute of Great Britain and Ireland' | New Price: Rs 695.45
+2026-04-07 17:45:58,407 [INFO] [UPDATED] 'Ikom Folk Stories from Southern Nigeria' | New Price: Rs 587.16
+2026-04-07 17:45:58,417 [INFO] [UPDATED] 'Educamus' | New Price: Rs 229.54
+2026-04-07 17:45:58,425 [INFO] [UPDATED] 'Astronomical Data Analysis Software and Systems VIII' | New Price: Rs 398.84
+2026-04-07 17:45:58,433 [INFO] [UPDATED] 'Description of the Test Specimen of the Rostro-carinate Industry Found Beneath the Norwich Crag' | New Price: Rs 932.52
+2026-04-07 17:45:58,440 [INFO] [UPDATED] 'Sys Admin' | New Price: Rs 838.98
+2026-04-07 17:45:58,446 [INFO] [UPDATED] 'Index-catalogue of Medical and Veterinary Zoology. Supplement 1-' | New Price: Rs 635.85
+2026-04-07 17:45:58,460 [INFO] [UPDATED] 'Scientific American' | New Price: Rs 252.42
+2026-04-07 17:45:58,462 [INFO] [CREATED] 'Cassell's popular natural history' by Cassell, ltd | Price: Rs 589.66
+2026-04-07 17:45:58,462 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 253.2
+2026-04-07 17:45:58,479 [INFO] [UPDATED] 'The Tank' | New Price: Rs 729.18
+2026-04-07 17:45:58,479 [INFO] [UPDATED] 'The Hong Kong Naturalist' | New Price: Rs 517.93
+2026-04-07 17:45:58,493 [INFO] [UPDATED] 'Proceedings of the Section of Sciences' | New Price: Rs 739.53
+2026-04-07 17:45:58,493 [INFO] [UPDATED] 'Australian Reptiles & Frogs' | New Price: Rs 199.31
+2026-04-07 17:45:58,509 [INFO] [UPDATED] 'Proceedings of the Koninklijke Nederlandse Akademie Van Wetenschappen' | New Price: Rs 208.28
+2026-04-07 17:45:58,509 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 549.52
+2026-04-07 17:45:58,525 [INFO] [UPDATED] 'Python Programming (Basic to Advance Programs with Solution)' | New Price: Rs 56
+2026-04-07 17:45:58,525 [INFO] [UPDATED] 'Python Programming for Machine Learning' | New Price: Rs 425
+2026-04-07 17:45:58,545 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 589.41
+2026-04-07 17:45:58,556 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 246.97
+2026-04-07 17:45:58,560 [INFO] [UPDATED] 'Introduction to Python Programming' | New Price: Rs 487.44
+2026-04-07 17:45:58,565 [INFO] [UPDATED] 'Introduction to Python Programming for Business and Social Science Applications' | New Price: Rs 8726.42
+2026-04-07 17:45:58,573 [INFO] [UPDATED] 'Python Programming Recipes for IoT Applications' | New Price: Rs 10926.8
+2026-04-07 17:45:58,587 [INFO] [UPDATED] 'Basic And Advance : Python Programming' | New Price: Rs 570.65
+2026-04-07 17:45:58,594 [INFO] [UPDATED] 'Mathematics and Python Programming' | New Price: Rs 414.42
+2026-04-07 17:45:58,600 [INFO] [UPDATED] 'Python Programming Guide. Exploring Computer Programming' | New Price: Rs 3971.43
+2026-04-07 17:45:58,605 [INFO] [UPDATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' | New Price: Rs 850.96
+2026-04-07 17:45:58,619 [INFO] [UPDATED] 'Learning Python' | New Price: Rs 980.1
+2026-04-07 17:45:58,625 [INFO] [UPDATED] 'Python Programming for Arduino' | New Price: Rs 2899.25
+2026-04-07 17:45:58,627 [INFO] [UPDATED] 'Coding' | New Price: Rs 715.91
+2026-04-07 17:45:58,641 [INFO] [UPDATED] 'Learn Python Programming Masterclass' | New Price: Rs 219
+2026-04-07 17:45:58,650 [INFO] [UPDATED] 'Learn Web Development with Python' | New Price: Rs 554
+2026-04-07 17:45:58,653 [INFO] [UPDATED] 'Python Programming Simplified in Hindi' | New Price: Rs 99
+2026-04-07 17:45:58,660 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 103.84
+2026-04-07 17:45:58,672 [INFO] [CREATED] 'Python for Programmers' by Paul Deitel, Harvey Deitel | Price: Rs 4587.33
+2026-04-07 17:45:58,679 [INFO] [UPDATED] 'Introduction to Computing and Programming in Python' | New Price: Rs 914.51
+2026-04-07 17:45:58,688 [INFO] [UPDATED] 'Learn Python' | New Price: Rs 613.52
+2026-04-07 17:45:58,695 [INFO] [UPDATED] 'Python Programming Projects & Practical for CBSE Class XI & XII' | New Price: Rs 285
+2026-04-07 17:45:58,702 [INFO] [UPDATED] 'Programming in Python' | New Price: Rs 549
+2026-04-07 17:45:58,706 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 248.46
+2026-04-07 17:45:58,715 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 606.84
+2026-04-07 17:45:58,725 [INFO] [UPDATED] 'Gray Hat Python' | New Price: Rs 916.53
+2026-04-07 17:45:58,734 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 123.9
+2026-04-07 17:45:58,741 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 655.99
+2026-04-07 17:45:58,752 [INFO] [CREATED] 'Promoting Computer Literacy Through Programming Python' by John Alexander Miller | Price: Rs 536.09
+2026-04-07 17:45:58,759 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 410.05
+2026-04-07 17:45:58,763 [INFO] [CREATED] 'Programming the Raspberry Pi, Second Edition: Getting Started with Python' by Simon Monk | Price: Rs 1510.34
+2026-04-07 17:45:58,774 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 792.59
+2026-04-07 17:45:58,779 [INFO] [UPDATED] 'Clean Python' | New Price: Rs 3787.8
+2026-04-07 17:45:58,787 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 952.85
+2026-04-07 17:45:58,797 [INFO] [UPDATED] 'Python Programming in Context' | New Price: Rs 204.83
+2026-04-07 17:45:58,803 [INFO] [UPDATED] 'Qt5 Python GUI Programming Cookbook' | New Price: Rs 484.38
+2026-04-07 17:45:58,807 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 648.42
+2026-04-07 17:45:58,819 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 234.11
+2026-04-07 17:45:58,823 [INFO] [UPDATED] 'Tiny Python Projects' | New Price: Rs 2758.84
+2026-04-07 17:45:58,836 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 216.74
+2026-04-07 17:45:58,843 [INFO] [UPDATED] 'Python Programming in a Day and C Programming Success in a Day and C Programming Professional Made Easy' | New Price: Rs 463.25
+2026-04-07 17:45:58,851 [INFO] [UPDATED] 'Core Python Applications Programming' | New Price: Rs 624.17
+2026-04-07 17:45:58,851 [INFO] [UPDATED] 'Python for Professionals' | New Price: Rs 549
+2026-04-07 17:45:58,866 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 959.68
+2026-04-07 17:45:58,868 [INFO] [UPDATED] 'Coding' | New Price: Rs 745.4
+2026-04-07 17:45:58,882 [INFO] [UPDATED] 'Learn Core PYTHON PROGRAMMING In 100 Hours' | New Price: Rs 335.87
+2026-04-07 17:45:58,891 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 308.32
+2026-04-07 17:45:58,898 [INFO] [UPDATED] 'Python' | New Price: Rs 672.83
+2026-04-07 17:45:58,898 [INFO] [UPDATED] 'Programming and Problem Solving using Python' | New Price: Rs 341.1
+2026-04-07 17:45:58,915 [INFO] [UPDATED] 'Fundamentals of Python Programming' | New Price: Rs 7133.1
+2026-04-07 17:45:58,923 [INFO] [UPDATED] 'Python' | New Price: Rs 463.56
+2026-04-07 17:45:58,930 [INFO] [UPDATED] 'Python Programming in a Day and C++ Programming Professional Made Easy' | New Price: Rs 401.21
+2026-04-07 17:45:58,938 [INFO] [UPDATED] 'Python Programming in a Day and MYSQL Programming Professional Made Easy' | New Price: Rs 805.01
+2026-04-07 17:45:58,947 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 602.59
+2026-04-07 17:45:58,954 [INFO] [UPDATED] 'Practical Python Programming for IoT' | New Price: Rs 3656.81
+2026-04-07 17:45:58,962 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 784.34
+2026-04-07 17:45:58,970 [INFO] [UPDATED] 'Python Network Programming' | New Price: Rs 554
+2026-04-07 17:45:58,970 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 720.96
+2026-04-07 17:45:58,986 [INFO] [UPDATED] 'LEARN PYTHON PROGRAMMING FOR BEGINNERS' | New Price: Rs 667.31
+2026-04-07 17:45:58,986 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 354.09
+2026-04-07 17:45:58,995 [INFO] [UPDATED] 'Python Programming Language' | New Price: Rs 835.22
+2026-04-07 17:45:59,008 [INFO] [UPDATED] 'Python Programming and Machine Learning' | New Price: Rs 936.59
+2026-04-07 17:45:59,014 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 262.19
+2026-04-07 17:45:59,023 [INFO] [UPDATED] 'Functional Python Programming' | New Price: Rs 2899.25
+2026-04-07 17:45:59,025 [INFO] [UPDATED] 'Python Programming Advanced' | New Price: Rs 211.65
+2026-04-07 17:45:59,036 [INFO] [UPDATED] 'Python Programming, Deep Learning' | New Price: Rs 636.6
+2026-04-07 17:45:59,045 [INFO] [UPDATED] 'Coding in Python' | New Price: Rs 539.27
+2026-04-07 17:45:59,054 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 630.9
+2026-04-07 17:45:59,055 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 985.56
+2026-04-07 17:45:59,065 [INFO] [UPDATED] 'Complete Guide for Python Programming' | New Price: Rs 502.99
+2026-04-07 17:45:59,076 [INFO] [UPDATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' | New Price: Rs 289
+2026-04-07 17:45:59,084 [INFO] [UPDATED] 'The Hitchhiker's Guide to Python' | New Price: Rs 950.37
+2026-04-07 17:45:59,091 [INFO] [UPDATED] 'Beginning Programming with Python For Dummies' | New Price: Rs 578.61
+2026-04-07 17:45:59,097 [INFO] [UPDATED] 'Python Made Easy' | New Price: Rs 244.3
+2026-04-07 17:45:59,101 [INFO] [UPDATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' | New Price: Rs 341.63
+2026-04-07 17:45:59,115 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 380.15
+2026-04-07 17:45:59,118 [INFO] [UPDATED] 'PYTHON 36 TUTORIAL' | New Price: Rs 574.13
+2026-04-07 17:45:59,129 [INFO] [UPDATED] 'Learn Python in 1 Day' | New Price: Rs 208.06
+2026-04-07 17:45:59,139 [INFO] [UPDATED] 'Learn Programming Python for Beginners' | New Price: Rs 300.6
+2026-04-07 17:45:59,144 [INFO] [UPDATED] 'Fluent Python' | New Price: Rs 412.27
+2026-04-07 17:45:59,150 [INFO] [UPDATED] 'Learn to Program Using Python' | New Price: Rs 682.23
+2026-04-07 17:45:59,161 [INFO] [UPDATED] 'Red HatRPM Guide' | New Price: Rs 894.32
+2026-04-07 17:45:59,170 [INFO] [UPDATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' | New Price: Rs 235
+2026-04-07 17:45:59,176 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 670.09
+2026-04-07 17:45:59,182 [INFO] [UPDATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' | New Price: Rs 565.95
+2026-04-07 17:45:59,193 [INFO] [UPDATED] 'Python Tutorial 3.11.3' | New Price: Rs 263.63
+2026-04-07 17:45:59,199 [INFO] [UPDATED] 'Natural Language Processing in Action, Second Edition' | New Price: Rs 4643.3
+2026-04-07 17:45:59,209 [INFO] [UPDATED] 'Hands-on Python' | New Price: Rs 906.11
+2026-04-07 17:45:59,218 [INFO] [UPDATED] 'Non-Programmers Tutorial For Python 2 and 3' | New Price: Rs 973.81
+2026-04-07 17:45:59,225 [INFO] [UPDATED] 'CompTIA PenTest+ Certification All-in-One Exam Guide, Second Edition (Exam PT0-002)' | New Price: Rs 6712.63
+2026-04-07 17:45:59,233 [INFO] [UPDATED] 'Guide to the Gardens of the Zoological Society of London' | New Price: Rs 205.3
+2026-04-07 17:45:59,241 [INFO] [UPDATED] 'Guide to the Gardens of the Zoological Society of London' | New Price: Rs 370.03
+2026-04-07 17:45:59,249 [INFO] [UPDATED] 'GIS Tutorial II' | New Price: Rs 669.68
+2026-04-07 17:45:59,255 [INFO] [UPDATED] 'The B. C. Mining Exchange and Investor's Guide and Mining Tit-bits' | New Price: Rs 416.71
+2026-04-07 17:45:59,265 [INFO] [UPDATED] 'Gray Hat Hacking: The Ethical Hacker's Handbook, Fifth Edition' | New Price: Rs 6041.37
+2026-04-07 17:45:59,273 [INFO] [UPDATED] 'The Lesson Commentary on the International Sunday-school Lessons...' | New Price: Rs 934.75
+2026-04-07 17:45:59,281 [INFO] [UPDATED] 'Encyclopedia of Genetics, Genomics, Proteomics and Bioinformatics, 8 Volume Set' | New Price: Rs 551.1
+2026-04-07 17:45:59,290 [INFO] [UPDATED] 'Debian GNU/Linux Bible' | New Price: Rs 573.06
+2026-04-07 17:45:59,298 [INFO] [UPDATED] 'A Practical Guide to Fedora and Red Hat Enterprise Linux' | New Price: Rs 5081.09
+2026-04-07 17:45:59,305 [INFO] [UPDATED] 'Python Essential Reference' | New Price: Rs 434.47
+2026-04-07 17:45:59,313 [INFO] [UPDATED] 'A Student's Guide to Python for Physical Modeling' | New Price: Rs 243.21
+2026-04-07 17:45:59,321 [INFO] [UPDATED] 'Object lessons in elementary science' | New Price: Rs 306.83
+2026-04-07 17:45:59,325 [INFO] [UPDATED] 'ACL Proceedings' | New Price: Rs 202.76
+2026-04-07 17:45:59,329 [INFO] [UPDATED] 'CERN Courier' | New Price: Rs 700.67
+2026-04-07 17:45:59,339 [INFO] [UPDATED] 'Beyond the Basic Stuff with Python' | New Price: Rs 814.14
+2026-04-07 17:45:59,349 [INFO] [UPDATED] 'XIV Brazilian Symposium on Computer Graphics and Image Processing' | New Price: Rs 623.25
+2026-04-07 17:45:59,356 [INFO] [UPDATED] 'Command Language Cookbook for Mainframes, Minicomputers, and PC's' | New Price: Rs 684.63
+2026-04-07 17:45:59,367 [INFO] [UPDATED] 'The Secret Guide to Computers, 2001' | New Price: Rs 652.4
+2026-04-07 17:45:59,374 [INFO] [UPDATED] 'Python Programming with the Java Class Libraries' | New Price: Rs 326.65
+2026-04-07 17:45:59,374 [INFO] 
+Summary -> Created: 5 | Updated: 185 | Total: 190
+2026-04-07 17:45:59,374 [INFO] Job finished.
+
+2026-04-07 17:47:27,593 [INFO] =======================================================
+2026-04-07 17:47:27,593 [INFO] Job started at: 2026-04-07 17:47:27
+2026-04-07 17:47:27,593 [INFO] =======================================================
+2026-04-07 17:47:27,593 [INFO] Fetching books for query: 'python'
+2026-04-07 17:47:27,593 [INFO] Fetching page 1 for query 'python'
+2026-04-07 17:47:29,146 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:47:30,158 [INFO] Fetching page 2 for query 'python'
+2026-04-07 17:47:31,404 [INFO] Fetched 20 books for query 'python' (page 2)
+2026-04-07 17:47:32,408 [INFO] Fetching page 3 for query 'python'
+2026-04-07 17:47:33,669 [INFO] Fetched 20 books for query 'python' (page 3)
+2026-04-07 17:47:34,677 [INFO] Fetching page 4 for query 'python'
+2026-04-07 17:47:35,642 [INFO] Fetched 20 books for query 'python' (page 4)
+2026-04-07 17:47:36,647 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:47:36,647 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:47:38,648 [INFO] Fetching page 1 for query 'python programming'
+2026-04-07 17:47:40,021 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:47:41,031 [INFO] Fetching page 2 for query 'python programming'
+2026-04-07 17:47:43,188 [INFO] Fetched 20 books for query 'python programming' (page 2)
+2026-04-07 17:47:44,193 [INFO] Fetching page 3 for query 'python programming'
+2026-04-07 17:47:45,842 [INFO] Fetched 20 books for query 'python programming' (page 3)
+2026-04-07 17:47:46,850 [INFO] Fetching page 4 for query 'python programming'
+2026-04-07 17:47:48,398 [INFO] Fetched 20 books for query 'python programming' (page 4)
+2026-04-07 17:47:49,404 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:47:49,404 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:47:51,419 [INFO] Fetching page 1 for query 'python tutorial'
+2026-04-07 17:47:53,010 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:47:54,020 [INFO] Fetching page 2 for query 'python tutorial'
+2026-04-07 17:47:55,575 [INFO] Fetched 20 books for query 'python tutorial' (page 2)
+2026-04-07 17:47:55,577 [INFO] Total unique books fetched: 188
+2026-04-07 17:47:55,623 [INFO] [UPDATED] 'The Power of Python' | New Price: Rs 748.88
+2026-04-07 17:47:55,632 [INFO] [UPDATED] 'Mastering Python Programming in Hindi' | New Price: Rs 99
+2026-04-07 17:47:55,638 [INFO] [UPDATED] 'Programming in Python 3' | New Price: Rs 789.52
+2026-04-07 17:47:55,648 [INFO] [UPDATED] 'Python Programming: Basic to Advanced' | New Price: Rs 4237.8
+2026-04-07 17:47:55,659 [INFO] [CREATED] 'Programming With Python' by Vaibhav Gondaliya | Price: Rs 289.1
+2026-04-07 17:47:55,670 [INFO] [UPDATED] 'Python Programming Unleashed in Hindi' | New Price: Rs 99
+2026-04-07 17:47:55,675 [INFO] [UPDATED] 'Taming PYTHON By Programming' | New Price: Rs 276.71
+2026-04-07 17:47:55,688 [INFO] [UPDATED] '1000 Python Interview Questions and Answers' | New Price: Rs 144.55
+2026-04-07 17:47:55,688 [INFO] [UPDATED] 'Python with Machine Learning' | New Price: Rs 516.25
+2026-04-07 17:47:55,706 [INFO] [UPDATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' | New Price: Rs 329.57
+2026-04-07 17:47:55,709 [INFO] [UPDATED] 'A Book about the Film Monty Python's The Meaning of Life' | New Price: Rs 5683
+2026-04-07 17:47:55,726 [INFO] [UPDATED] 'Complete Python Programming' | New Price: Rs 289.1
+2026-04-07 17:47:55,734 [INFO] [UPDATED] 'A Book about the Film Monty Python's Life of Brian' | New Price: Rs 2749
+2026-04-07 17:47:55,745 [INFO] [UPDATED] 'Python for Data Analysis' | New Price: Rs 268.99
+2026-04-07 17:47:55,754 [INFO] [UPDATED] 'Monty Python's Flying Circus' | New Price: Rs 8262
+2026-04-07 17:47:55,767 [INFO] [CREATED] 'Programming Python' by Mark Lutz | Price: Rs 331.46
+2026-04-07 17:47:55,779 [INFO] [UPDATED] 'Core Python Programming' | New Price: Rs 323.17
+2026-04-07 17:47:55,787 [INFO] [UPDATED] 'Expert Python Programming' | New Price: Rs 690.3
+2026-04-07 17:47:55,798 [INFO] [CREATED] 'Python for Beginners' by Nathan Metzler | Price: Rs 204.16
+2026-04-07 17:47:55,806 [INFO] [UPDATED] 'Python Programming Patterns' | New Price: Rs 414.93
+2026-04-07 17:47:55,816 [INFO] [UPDATED] 'The Snakes of Ceylon' | New Price: Rs 778.87
+2026-04-07 17:47:55,828 [INFO] [UPDATED] 'Africana' | New Price: Rs 206.73
+2026-04-07 17:47:55,837 [INFO] [UPDATED] 'The Living Age' | New Price: Rs 560.52
+2026-04-07 17:47:55,847 [INFO] [UPDATED] 'Littell's Living Age' | New Price: Rs 516.81
+2026-04-07 17:47:55,854 [INFO] [UPDATED] 'Zoologica' | New Price: Rs 912.81
+2026-04-07 17:47:55,854 [INFO] [CREATED] 'The Century Dictionary and Cyclopedia: Dictionary' by Unknown Author | Price: Rs 682.89
+2026-04-07 17:47:55,877 [INFO] [UPDATED] 'The Wide World Magazine' | New Price: Rs 741.52
+2026-04-07 17:47:55,892 [INFO] [UPDATED] 'The Century Dictionary' | New Price: Rs 753.68
+2026-04-07 17:47:55,901 [INFO] [UPDATED] 'The Collected Scientific Papers of the Late William Alexander Forbes' | New Price: Rs 910.54
+2026-04-07 17:47:55,908 [INFO] [UPDATED] 'Pagan Races of the Malay Peninsula: Preface. Introduction. pt. 1. Race. pt. 2. Manners and customs. Appendix. Place and personal names' | New Price: Rs 266.06
+2026-04-07 17:47:55,920 [INFO] [UPDATED] 'The Selborne Magazine and "Nature Notes,"' | New Price: Rs 257.56
+2026-04-07 17:47:55,924 [INFO] [UPDATED] 'Nature Notes' | New Price: Rs 211.82
+2026-04-07 17:47:55,940 [INFO] [UPDATED] 'Burma' | New Price: Rs 959.09
+2026-04-07 17:47:55,949 [INFO] [UPDATED] 'Advanced Python 3 Programming Techniques' | New Price: Rs 917.98
+2026-04-07 17:47:55,957 [INFO] [UPDATED] 'List of the Vertebrated Animals Now Or Lately Living in the Gardens of the Zoological Society of London' | New Price: Rs 563.56
+2026-04-07 17:47:55,965 [INFO] [UPDATED] 'Pagan Races of the Malay Peninsula' | New Price: Rs 387.73
+2026-04-07 17:47:55,979 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: Dictionary' | New Price: Rs 284.56
+2026-04-07 17:47:55,989 [INFO] [UPDATED] 'Mission Python' | New Price: Rs 279.22
+2026-04-07 17:47:55,999 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: The Century dictionary ... prepared under the superintendence of William Dwight Whitney' | New Price: Rs 672.62
+2026-04-07 17:47:56,010 [INFO] [UPDATED] 'Intelligent Projects Using Python' | New Price: Rs 214.68
+2026-04-07 17:47:56,017 [INFO] [UPDATED] 'Dr. Dobb's Journal' | New Price: Rs 588.57
+2026-04-07 17:47:56,028 [INFO] [UPDATED] 'Lycos Personal Internet Guide' | New Price: Rs 878.93
+2026-04-07 17:47:56,037 [INFO] [UPDATED] 'Contemporary Theatre, Film and Television' | New Price: Rs 511.04
+2026-04-07 17:47:56,046 [INFO] [UPDATED] 'Python Power: A Practical Guide to Programming Through Hands-On Projects' | New Price: Rs 289
+2026-04-07 17:47:56,056 [INFO] [UPDATED] 'Getting Started with Python' | New Price: Rs 554
+2026-04-07 17:47:56,066 [INFO] [UPDATED] 'Python Programming Techniques' | New Price: Rs 607.47
+2026-04-07 17:47:56,074 [INFO] [UPDATED] 'Python in a Nutshell' | New Price: Rs 590.65
+2026-04-07 17:47:56,091 [INFO] [CREATED] 'Python' by Charlie Masterson | Price: Rs 245
+2026-04-07 17:47:56,095 [INFO] [UPDATED] 'Lean Python' | New Price: Rs 699.27
+2026-04-07 17:47:56,108 [INFO] [UPDATED] 'The Chemistry and Technology of Novelty Leathers' | New Price: Rs 677.97
+2026-04-07 17:47:56,117 [INFO] [UPDATED] 'The American Natural History' | New Price: Rs 293.86
+2026-04-07 17:47:56,128 [INFO] [UPDATED] 'Beginning Python' | New Price: Rs 5463.4
+2026-04-07 17:47:56,137 [INFO] [UPDATED] 'Technology of Object-oriented Languages and Systems : TOOLS 23' | New Price: Rs 754.12
+2026-04-07 17:47:56,142 [INFO] [UPDATED] 'The Proceedings of the 2002 Summer Computer Simulation Conference' | New Price: Rs 903.87
+2026-04-07 17:47:56,157 [INFO] [UPDATED] 'Pro Python Best Practices' | New Price: Rs 2360
+2026-04-07 17:47:56,165 [INFO] [UPDATED] 'Proceedings of the Zoological Society of London' | New Price: Rs 339.34
+2026-04-07 17:47:56,173 [INFO] [UPDATED] 'The new Popular encyclopedia. Under the gen. ed. of C. Annandale' | New Price: Rs 351.27
+2026-04-07 17:47:56,185 [INFO] [CREATED] 'PYTHON PROGRAMMING' by Mrs. E. SRIVIDHYA, Dr. J. PREETHA, Dr. S. DEEPAJOTHI | Price: Rs 477.9
+2026-04-07 17:47:56,196 [INFO] [UPDATED] 'The Vivarium' | New Price: Rs 679.13
+2026-04-07 17:47:56,204 [INFO] [UPDATED] 'Reptiles' | New Price: Rs 839.41
+2026-04-07 17:47:56,214 [INFO] [UPDATED] 'Artificial Intelligence With Python' | New Price: Rs 123.07
+2026-04-07 17:47:56,224 [INFO] [UPDATED] 'Totemism and Exogamy' | New Price: Rs 374.23
+2026-04-07 17:47:56,226 [INFO] [UPDATED] 'Occasional Paper' | New Price: Rs 836.45
+2026-04-07 17:47:56,242 [INFO] [UPDATED] 'Occasional Publication - Royal Anthropological Institute of Great Britain and Ireland' | New Price: Rs 555.77
+2026-04-07 17:47:56,251 [INFO] [UPDATED] 'Ikom Folk Stories from Southern Nigeria' | New Price: Rs 633.04
+2026-04-07 17:47:56,261 [INFO] [UPDATED] 'Educamus' | New Price: Rs 976.11
+2026-04-07 17:47:56,270 [INFO] [UPDATED] 'Astronomical Data Analysis Software and Systems VIII' | New Price: Rs 750.08
+2026-04-07 17:47:56,275 [INFO] [UPDATED] 'Description of the Test Specimen of the Rostro-carinate Industry Found Beneath the Norwich Crag' | New Price: Rs 891.14
+2026-04-07 17:47:56,287 [INFO] [UPDATED] 'Sys Admin' | New Price: Rs 949.7
+2026-04-07 17:47:56,292 [INFO] [UPDATED] 'Index-catalogue of Medical and Veterinary Zoology. Supplement 1-' | New Price: Rs 623.44
+2026-04-07 17:47:56,303 [INFO] [UPDATED] 'Primary Plans' | New Price: Rs 587.83
+2026-04-07 17:47:56,314 [INFO] [UPDATED] 'Scientific American' | New Price: Rs 280.9
+2026-04-07 17:47:56,326 [INFO] [CREATED] 'Python Programming' by Clive Campbell | Price: Rs 306.02
+2026-04-07 17:47:56,335 [INFO] [UPDATED] 'Australian Reptiles & Frogs' | New Price: Rs 478.59
+2026-04-07 17:47:56,346 [INFO] [UPDATED] 'Proceedings of the Koninklijke Nederlandse Akademie Van Wetenschappen' | New Price: Rs 722.45
+2026-04-07 17:47:56,354 [INFO] [UPDATED] 'The Tank' | New Price: Rs 494.9
+2026-04-07 17:47:56,365 [INFO] [UPDATED] 'Hacking RSS and Atom' | New Price: Rs 242.22
+2026-04-07 17:47:56,372 [INFO] [UPDATED] 'The Hong Kong Naturalist' | New Price: Rs 231.79
+2026-04-07 17:47:56,381 [INFO] [UPDATED] 'Proceedings of the Section of Sciences' | New Price: Rs 760.08
+2026-04-07 17:47:56,390 [INFO] [UPDATED] 'Computer Programming: Python' | New Price: Rs 5900
+2026-04-07 17:47:56,405 [INFO] [CREATED] 'Python Programming' by John M. Zelle | Price: Rs 981.46
+2026-04-07 17:47:56,408 [INFO] [UPDATED] 'Python Programming for Machine Learning' | New Price: Rs 425
+2026-04-07 17:47:56,424 [INFO] [CREATED] 'PYTHON PROGRAMMING' by Dr.M Sirish Kumar, G.Radhika, A.Basi Reddy | Price: Rs 589.41
+2026-04-07 17:47:56,432 [INFO] [UPDATED] 'Python Programming (Basic to Advance Programs with Solution)' | New Price: Rs 56
+2026-04-07 17:47:56,446 [INFO] [CREATED] 'Learn Python Programming' by NK Chaurasiya | Price: Rs 246.97
+2026-04-07 17:47:56,457 [INFO] [UPDATED] 'Introduction to Python Programming' | New Price: Rs 262.56
+2026-04-07 17:47:56,464 [INFO] [UPDATED] 'Introduction to Python Programming for Business and Social Science Applications' | New Price: Rs 8726.42
+2026-04-07 17:47:56,472 [INFO] [UPDATED] 'Basic And Advance : Python Programming' | New Price: Rs 837.11
+2026-04-07 17:47:56,487 [INFO] [UPDATED] 'Python Programming Recipes for IoT Applications' | New Price: Rs 10926.8
+2026-04-07 17:47:56,497 [INFO] [UPDATED] 'Python Programming Guide. Exploring Computer Programming' | New Price: Rs 3971.43
+2026-04-07 17:47:56,509 [INFO] [UPDATED] 'Mathematics and Python Programming' | New Price: Rs 236.4
+2026-04-07 17:47:56,519 [INFO] [UPDATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' | New Price: Rs 394.81
+2026-04-07 17:47:56,529 [INFO] [UPDATED] 'Learning Python' | New Price: Rs 841.05
+2026-04-07 17:47:56,541 [INFO] [UPDATED] 'Python Programming for Arduino' | New Price: Rs 2899.25
+2026-04-07 17:47:56,551 [INFO] [CREATED] 'Coding' by Michael Clark, Michael Learn | Price: Rs 816.53
+2026-04-07 17:47:56,557 [INFO] [UPDATED] 'Learn Python Programming Masterclass' | New Price: Rs 219
+2026-04-07 17:47:56,574 [INFO] [UPDATED] 'Learn Web Development with Python' | New Price: Rs 554
+2026-04-07 17:47:56,584 [INFO] [UPDATED] 'Python Programming Simplified in Hindi' | New Price: Rs 99
+2026-04-07 17:47:56,593 [INFO] [CREATED] 'Python Programming for Beginners' by Saurav Sau | Price: Rs 103.84
+2026-04-07 17:47:56,607 [INFO] [UPDATED] 'Introduction to Computing and Programming in Python' | New Price: Rs 818.61
+2026-04-07 17:47:56,617 [INFO] [UPDATED] 'Learn Python' | New Price: Rs 498.14
+2026-04-07 17:47:56,627 [INFO] [CREATED] 'Programming with Python' by Tim Altom | Price: Rs 725.93
+2026-04-07 17:47:56,640 [INFO] [UPDATED] 'Python Programming Projects & Practical for CBSE Class XI & XII' | New Price: Rs 285
+2026-04-07 17:47:56,647 [INFO] [UPDATED] 'Programming in Python' | New Price: Rs 549
+2026-04-07 17:47:56,660 [INFO] [CREATED] 'Learn Python Programming' by Russel R Russo | Price: Rs 538.05
+2026-04-07 17:47:56,670 [INFO] [CREATED] 'Core Python Applications Programming' by Wesley J Chun | Price: Rs 899.31
+2026-04-07 17:47:56,678 [INFO] [CREATED] 'Python for Beginners' by Denny Novikov | Price: Rs 826.54
+2026-04-07 17:47:56,690 [INFO] [UPDATED] 'Gray Hat Python' | New Price: Rs 836.81
+2026-04-07 17:47:56,702 [INFO] [CREATED] 'Problem Solving and Python Programming' by N Dhasarathan, Mrs K Saraswathi, R Reka, S R Boselin Prabhu | Price: Rs 123.9
+2026-04-07 17:47:56,713 [INFO] [CREATED] 'Learn Python Programming' by Phil J Hack | Price: Rs 224.62
+2026-04-07 17:47:56,724 [INFO] [CREATED] 'PYTHON PROGRAMMING' by GHURIANI, VEENA, GAUTAM, AKANSHA, CHAWLA, VAISHALI | Price: Rs 410.05
+2026-04-07 17:47:56,735 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 451.72
+2026-04-07 17:47:56,743 [INFO] [UPDATED] 'Clean Python' | New Price: Rs 3787.8
+2026-04-07 17:47:56,756 [INFO] [CREATED] 'Python Programming' by Jason Crash | Price: Rs 504.45
+2026-04-07 17:47:56,764 [INFO] [UPDATED] 'Python Programming in Context' | New Price: Rs 395.26
+2026-04-07 17:47:56,772 [INFO] [UPDATED] 'Qt5 Python GUI Programming Cookbook' | New Price: Rs 484.38
+2026-04-07 17:47:56,785 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 715.64
+2026-04-07 17:47:56,792 [INFO] [CREATED] 'Python Programming' by Anthony Brun | Price: Rs 810.96
+2026-04-07 17:47:56,805 [INFO] [UPDATED] 'Tiny Python Projects' | New Price: Rs 2758.84
+2026-04-07 17:47:56,815 [INFO] [CREATED] 'Python Programming For Beginners' by James Tudor | Price: Rs 645.83
+2026-04-07 17:47:56,827 [INFO] [UPDATED] 'Python Programming in a Day and C Programming Success in a Day and C Programming Professional Made Easy' | New Price: Rs 481.34
+2026-04-07 17:47:56,840 [INFO] [UPDATED] 'Core Python Applications Programming' | New Price: Rs 469.34
+2026-04-07 17:47:56,842 [INFO] [UPDATED] 'Python for Professionals' | New Price: Rs 549
+2026-04-07 17:47:56,859 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 291.99
+2026-04-07 17:47:56,872 [INFO] [UPDATED] 'Coding' | New Price: Rs 861.96
+2026-04-07 17:47:56,881 [INFO] [UPDATED] 'Learn Core PYTHON PROGRAMMING In 100 Hours' | New Price: Rs 565.49
+2026-04-07 17:47:56,887 [INFO] [CREATED] 'Python Programming' by Samuel Hack | Price: Rs 261.72
+2026-04-07 17:47:56,903 [INFO] [CREATED] 'Python' by Maurice J Thompson | Price: Rs 973.4
+2026-04-07 17:47:56,914 [INFO] [UPDATED] 'Programming and Problem Solving using Python' | New Price: Rs 384.94
+2026-04-07 17:47:56,923 [INFO] [UPDATED] 'Fundamentals of Python Programming' | New Price: Rs 7133.1
+2026-04-07 17:47:56,932 [INFO] [UPDATED] 'Python' | New Price: Rs 966.6
+2026-04-07 17:47:56,942 [INFO] [UPDATED] 'Python Programming in a Day and MYSQL Programming Professional Made Easy' | New Price: Rs 888.46
+2026-04-07 17:47:56,954 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 756.95
+2026-04-07 17:47:56,961 [INFO] [UPDATED] 'Practical Python Programming for IoT' | New Price: Rs 3656.81
+2026-04-07 17:47:56,971 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 406.48
+2026-04-07 17:47:56,971 [INFO] [UPDATED] 'Python Network Programming' | New Price: Rs 554
+2026-04-07 17:47:56,992 [INFO] [CREATED] 'Python Programming' by Andrew Park | Price: Rs 413.32
+2026-04-07 17:47:57,005 [INFO] [UPDATED] 'LEARN PYTHON PROGRAMMING FOR BEGINNERS' | New Price: Rs 789.97
+2026-04-07 17:47:57,015 [INFO] [CREATED] 'Python Programming' by Reema Thareja, Reema (Assistant Professor Thareja, Department of Computer Science Assistant Professor Department of Computer Science Shyama Prasad Mukherji College for Women University of Delhi) | Price: Rs 339.0
+2026-04-07 17:47:57,026 [INFO] [UPDATED] 'Python Programming Language' | New Price: Rs 809.0
+2026-04-07 17:47:57,037 [INFO] [UPDATED] 'Python Programming and Machine Learning' | New Price: Rs 368.04
+2026-04-07 17:47:57,037 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 527.94
+2026-04-07 17:47:57,058 [INFO] [UPDATED] 'Functional Python Programming' | New Price: Rs 2899.25
+2026-04-07 17:47:57,064 [INFO] [UPDATED] 'Python Programming Advanced' | New Price: Rs 629.26
+2026-04-07 17:47:57,074 [INFO] [UPDATED] 'Python Programming, Deep Learning' | New Price: Rs 561.76
+2026-04-07 17:47:57,087 [INFO] [UPDATED] 'Coding in Python' | New Price: Rs 959.93
+2026-04-07 17:47:57,097 [INFO] [CREATED] 'Python Programming for Beginners' by David Files | Price: Rs 829.31
+2026-04-07 17:47:57,105 [INFO] [UPDATED] 'Python Essential Reference' | New Price: Rs 509.46
+2026-04-07 17:47:57,115 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 491.36
+2026-04-07 17:47:57,122 [INFO] [UPDATED] 'Complete Guide for Python Programming' | New Price: Rs 996.06
+2026-04-07 17:47:57,127 [INFO] [UPDATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' | New Price: Rs 289
+2026-04-07 17:47:57,142 [INFO] [UPDATED] 'The Hitchhiker's Guide to Python' | New Price: Rs 990.39
+2026-04-07 17:47:57,151 [INFO] [UPDATED] 'Beginning Programming with Python For Dummies' | New Price: Rs 469.13
+2026-04-07 17:47:57,157 [INFO] [UPDATED] 'Python Made Easy' | New Price: Rs 244.3
+2026-04-07 17:47:57,169 [INFO] [UPDATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' | New Price: Rs 590.69
+2026-04-07 17:47:57,178 [INFO] [CREATED] 'Python Tutorial' by Guido van Rossum | Price: Rs 797.5
+2026-04-07 17:47:57,186 [INFO] [UPDATED] 'PYTHON 36 TUTORIAL' | New Price: Rs 785.63
+2026-04-07 17:47:57,199 [INFO] [UPDATED] 'Learn Python in 1 Day' | New Price: Rs 851.58
+2026-04-07 17:47:57,208 [INFO] [UPDATED] 'Learn Programming Python for Beginners' | New Price: Rs 927.82
+2026-04-07 17:47:57,215 [INFO] [UPDATED] 'Fluent Python' | New Price: Rs 735.31
+2026-04-07 17:47:57,226 [INFO] [UPDATED] 'Learn to Program Using Python' | New Price: Rs 817.64
+2026-04-07 17:47:57,235 [INFO] [UPDATED] 'Red HatRPM Guide' | New Price: Rs 243.18
+2026-04-07 17:47:57,241 [INFO] [UPDATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' | New Price: Rs 235
+2026-04-07 17:47:57,252 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 204.84
+2026-04-07 17:47:57,263 [INFO] [UPDATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' | New Price: Rs 264.85
+2026-04-07 17:47:57,272 [INFO] [UPDATED] 'Python Tutorial 3.11.3' | New Price: Rs 848.78
+2026-04-07 17:47:57,278 [INFO] [UPDATED] 'Natural Language Processing in Action, Second Edition' | New Price: Rs 4643.3
+2026-04-07 17:47:57,290 [INFO] [UPDATED] 'Hands-on Python' | New Price: Rs 210.63
+2026-04-07 17:47:57,293 [INFO] [UPDATED] 'Non-Programmers Tutorial For Python 2 and 3' | New Price: Rs 376.49
+2026-04-07 17:47:57,303 [INFO] [UPDATED] 'CompTIA PenTest+ Certification All-in-One Exam Guide, Second Edition (Exam PT0-002)' | New Price: Rs 6712.63
+2026-04-07 17:47:57,303 [INFO] [CREATED] 'Guide to the Gardens of the Zoological Society of London' by London Zoo (London, England) | Price: Rs 417.59
+2026-04-07 17:47:57,319 [INFO] [UPDATED] 'Guide to the Gardens of the Zoological Society of London' | New Price: Rs 685.93
+2026-04-07 17:47:57,334 [INFO] [UPDATED] 'GIS Tutorial II' | New Price: Rs 941.03
+2026-04-07 17:47:57,343 [INFO] [UPDATED] 'The B. C. Mining Exchange and Investor's Guide and Mining Tit-bits' | New Price: Rs 602.88
+2026-04-07 17:47:57,352 [INFO] [UPDATED] 'Gray Hat Hacking: The Ethical Hacker's Handbook, Fifth Edition' | New Price: Rs 6041.37
+2026-04-07 17:47:57,352 [INFO] [UPDATED] 'The Lesson Commentary on the International Sunday-school Lessons...' | New Price: Rs 686.42
+2026-04-07 17:47:57,369 [INFO] [UPDATED] 'Encyclopedia of Genetics, Genomics, Proteomics and Bioinformatics, 8 Volume Set' | New Price: Rs 440.01
+2026-04-07 17:47:57,382 [INFO] [UPDATED] 'Debian GNU/Linux Bible' | New Price: Rs 432.4
+2026-04-07 17:47:57,386 [INFO] [UPDATED] 'A Practical Guide to Fedora and Red Hat Enterprise Linux' | New Price: Rs 5081.09
+2026-04-07 17:47:57,401 [INFO] [UPDATED] 'A Student's Guide to Python for Physical Modeling' | New Price: Rs 611.15
+2026-04-07 17:47:57,411 [INFO] [UPDATED] 'Object lessons in elementary science' | New Price: Rs 887.45
+2026-04-07 17:47:57,419 [INFO] [UPDATED] 'ACL Proceedings' | New Price: Rs 902.2
+2026-04-07 17:47:57,428 [INFO] [UPDATED] 'CERN Courier' | New Price: Rs 333.06
+2026-04-07 17:47:57,438 [INFO] [UPDATED] 'Beyond the Basic Stuff with Python' | New Price: Rs 366.07
+2026-04-07 17:47:57,446 [INFO] [UPDATED] 'XIV Brazilian Symposium on Computer Graphics and Image Processing' | New Price: Rs 618.06
+2026-04-07 17:47:57,452 [INFO] [UPDATED] 'Command Language Cookbook for Mainframes, Minicomputers, and PC's' | New Price: Rs 931.25
+2026-04-07 17:47:57,458 [INFO] [UPDATED] 'The Secret Guide to Computers, 2001' | New Price: Rs 519.26
+2026-04-07 17:47:57,469 [INFO] [UPDATED] 'Python Programming with the Java Class Libraries' | New Price: Rs 278.03
+2026-04-07 17:47:57,469 [INFO] 
+Summary -> Created: 29 | Updated: 159 | Total: 188
+2026-04-07 17:47:57,469 [INFO] Job finished.
+
+2026-04-07 17:48:37,270 [INFO] =======================================================
+2026-04-07 17:48:37,273 [INFO] Job started at: 2026-04-07 17:48:37
+2026-04-07 17:48:37,273 [INFO] =======================================================
+2026-04-07 17:48:37,275 [INFO] Fetching books from Google Books API...
+2026-04-07 17:48:38,201 [INFO] Total books fetched: 20
+2026-04-07 17:48:38,291 [ERROR] DB error for 'Programming With Python': get() returned more than one Book -- it returned 3!
+2026-04-07 17:48:38,421 [ERROR] DB error for 'Programming Python': get() returned more than one Book -- it returned 2!
+2026-04-07 17:48:38,466 [ERROR] DB error for 'Python for Beginners': get() returned more than one Book -- it returned 3!
+2026-04-07 17:48:38,483 [INFO] Job finished.
+
+2026-04-07 17:52:18,170 [INFO] =======================================================
+2026-04-07 17:52:18,170 [INFO] Job started at: 2026-04-07 17:52:18
+2026-04-07 17:52:18,170 [INFO] =======================================================
+2026-04-07 17:52:18,170 [INFO] Fetching books for query: 'python'
+2026-04-07 17:52:18,170 [INFO] Fetching page 1 for query 'python'
+2026-04-07 17:52:19,456 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:52:20,469 [INFO] Fetching page 2 for query 'python'
+2026-04-07 17:52:21,707 [INFO] Fetched 20 books for query 'python' (page 2)
+2026-04-07 17:52:22,714 [INFO] Fetching page 3 for query 'python'
+2026-04-07 17:52:23,872 [INFO] Fetched 20 books for query 'python' (page 3)
+2026-04-07 17:52:24,878 [INFO] Fetching page 4 for query 'python'
+2026-04-07 17:52:26,000 [INFO] Fetched 20 books for query 'python' (page 4)
+2026-04-07 17:52:27,010 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:52:27,010 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:52:29,012 [INFO] Fetching page 1 for query 'python programming'
+2026-04-07 17:52:31,030 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:52:32,042 [INFO] Fetching page 2 for query 'python programming'
+2026-04-07 17:52:34,197 [INFO] Fetched 20 books for query 'python programming' (page 2)
+2026-04-07 17:52:35,203 [INFO] Fetching page 3 for query 'python programming'
+2026-04-07 17:52:38,173 [INFO] Fetched 20 books for query 'python programming' (page 3)
+2026-04-07 17:52:39,186 [INFO] Fetching page 4 for query 'python programming'
+2026-04-07 17:52:41,836 [INFO] Fetched 20 books for query 'python programming' (page 4)
+2026-04-07 17:52:42,844 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:52:42,844 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:52:44,860 [INFO] Fetching page 1 for query 'python tutorial'
+2026-04-07 17:52:46,801 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:52:47,805 [INFO] Fetching page 2 for query 'python tutorial'
+2026-04-07 17:52:49,117 [INFO] Fetched 20 books for query 'python tutorial' (page 2)
+2026-04-07 17:52:49,117 [INFO] Total unique books fetched: 187
+2026-04-07 17:52:49,155 [INFO] [UPDATED] 'The Power of Python' | New Price: Rs 792.63
+2026-04-07 17:52:49,165 [INFO] [UPDATED] 'Mastering Python Programming in Hindi' | New Price: Rs 99
+2026-04-07 17:52:49,174 [INFO] [UPDATED] 'Programming in Python 3' | New Price: Rs 477.01
+2026-04-07 17:52:49,180 [INFO] [UPDATED] 'Python Programming: Basic to Advanced' | New Price: Rs 4237.8
+2026-04-07 17:52:49,196 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 289.1
+2026-04-07 17:52:49,200 [INFO] [UPDATED] 'Python Programming Unleashed in Hindi' | New Price: Rs 99
+2026-04-07 17:52:49,217 [INFO] [UPDATED] 'Taming PYTHON By Programming' | New Price: Rs 276.71
+2026-04-07 17:52:49,225 [INFO] [UPDATED] '1000 Python Interview Questions and Answers' | New Price: Rs 144.55
+2026-04-07 17:52:49,237 [INFO] [UPDATED] 'Python with Machine Learning' | New Price: Rs 516.25
+2026-04-07 17:52:49,246 [INFO] [UPDATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' | New Price: Rs 329.57
+2026-04-07 17:52:49,257 [INFO] [UPDATED] 'A Book about the Film Monty Python's The Meaning of Life' | New Price: Rs 5683
+2026-04-07 17:52:49,263 [INFO] [UPDATED] 'Complete Python Programming' | New Price: Rs 289.1
+2026-04-07 17:52:49,278 [INFO] [UPDATED] 'A Book about the Film Monty Python's Life of Brian' | New Price: Rs 2749
+2026-04-07 17:52:49,282 [INFO] [UPDATED] 'Python for Data Analysis' | New Price: Rs 853.34
+2026-04-07 17:52:49,296 [INFO] [UPDATED] 'Monty Python's Flying Circus' | New Price: Rs 8262
+2026-04-07 17:52:49,304 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 897.83
+2026-04-07 17:52:49,313 [INFO] [UPDATED] 'Core Python Programming' | New Price: Rs 735.25
+2026-04-07 17:52:49,323 [INFO] [UPDATED] 'Expert Python Programming' | New Price: Rs 527.51
+2026-04-07 17:52:49,335 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 204.16
+2026-04-07 17:52:49,346 [INFO] [UPDATED] 'Python Programming Patterns' | New Price: Rs 256.27
+2026-04-07 17:52:49,355 [INFO] [UPDATED] 'The Snakes of Ceylon' | New Price: Rs 589.81
+2026-04-07 17:52:49,363 [INFO] [UPDATED] 'Africana' | New Price: Rs 327.21
+2026-04-07 17:52:49,374 [INFO] [UPDATED] 'The Living Age' | New Price: Rs 764.48
+2026-04-07 17:52:49,385 [INFO] [UPDATED] 'Littell's Living Age' | New Price: Rs 844.58
+2026-04-07 17:52:49,396 [INFO] [UPDATED] 'Zoologica' | New Price: Rs 345.16
+2026-04-07 17:52:49,404 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: Dictionary' | New Price: Rs 732.16
+2026-04-07 17:52:49,416 [INFO] [UPDATED] 'The Wide World Magazine' | New Price: Rs 229.2
+2026-04-07 17:52:49,424 [INFO] [UPDATED] 'The Century Dictionary' | New Price: Rs 249.18
+2026-04-07 17:52:49,435 [INFO] [UPDATED] 'The Collected Scientific Papers of the Late William Alexander Forbes' | New Price: Rs 450.92
+2026-04-07 17:52:49,442 [INFO] [UPDATED] 'Pagan Races of the Malay Peninsula: Preface. Introduction. pt. 1. Race. pt. 2. Manners and customs. Appendix. Place and personal names' | New Price: Rs 969.05
+2026-04-07 17:52:49,454 [INFO] [UPDATED] 'The Selborne Magazine and "Nature Notes,"' | New Price: Rs 809.04
+2026-04-07 17:52:49,463 [INFO] [UPDATED] 'Nature Notes' | New Price: Rs 892.19
+2026-04-07 17:52:49,474 [INFO] [UPDATED] 'Burma' | New Price: Rs 789.49
+2026-04-07 17:52:49,487 [INFO] [UPDATED] 'Advanced Python 3 Programming Techniques' | New Price: Rs 943.91
+2026-04-07 17:52:49,496 [INFO] [UPDATED] 'List of the Vertebrated Animals Now Or Lately Living in the Gardens of the Zoological Society of London' | New Price: Rs 682.04
+2026-04-07 17:52:49,505 [INFO] [UPDATED] 'Pagan Races of the Malay Peninsula' | New Price: Rs 322.86
+2026-04-07 17:52:49,516 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: Dictionary' | New Price: Rs 522.45
+2026-04-07 17:52:49,525 [INFO] [UPDATED] 'Mission Python' | New Price: Rs 279.22
+2026-04-07 17:52:49,532 [INFO] [UPDATED] 'The Century Dictionary and Cyclopedia: The Century dictionary ... prepared under the superintendence of William Dwight Whitney' | New Price: Rs 258.7
+2026-04-07 17:52:49,545 [INFO] [UPDATED] 'Intelligent Projects Using Python' | New Price: Rs 254.84
+2026-04-07 17:52:49,553 [INFO] [UPDATED] 'Python Power: A Practical Guide to Programming Through Hands-On Projects' | New Price: Rs 289
+2026-04-07 17:52:49,565 [INFO] [UPDATED] 'Getting Started with Python' | New Price: Rs 554
+2026-04-07 17:52:49,574 [INFO] [UPDATED] 'Python Programming Techniques' | New Price: Rs 210.7
+2026-04-07 17:52:49,579 [INFO] [UPDATED] 'Python in a Nutshell' | New Price: Rs 418.32
+2026-04-07 17:52:49,591 [INFO] [UPDATED] 'Python' | New Price: Rs 245
+2026-04-07 17:52:49,601 [INFO] [UPDATED] 'Lean Python' | New Price: Rs 487.9
+2026-04-07 17:52:49,613 [INFO] [UPDATED] 'The Chemistry and Technology of Novelty Leathers' | New Price: Rs 632.9
+2026-04-07 17:52:49,617 [INFO] [UPDATED] 'The American Natural History' | New Price: Rs 560.42
+2026-04-07 17:52:49,629 [INFO] [CREATED] 'Burma, Its People and Productions, Or, Notes on the Fauna, Flora, and Minerals of Tenasserim, Pegu, and Burma: Geology, mineralogy, and zoology' by Francis Mason, William Theobald | Price: Rs 248.0
+2026-04-07 17:52:49,640 [INFO] [UPDATED] 'Beginning Python' | New Price: Rs 5463.4
+2026-04-07 17:52:49,647 [INFO] [UPDATED] 'Technology of Object-oriented Languages and Systems : TOOLS 23' | New Price: Rs 348.83
+2026-04-07 17:52:49,661 [INFO] [UPDATED] 'The Proceedings of the 2002 Summer Computer Simulation Conference' | New Price: Rs 958.8
+2026-04-07 17:52:49,666 [INFO] [UPDATED] 'Pro Python Best Practices' | New Price: Rs 2360
+2026-04-07 17:52:49,681 [INFO] [CREATED] 'Journal of Tropical Medicine and Hygiene' by Unknown Author | Price: Rs 664.14
+2026-04-07 17:52:49,689 [INFO] [UPDATED] 'The new Popular encyclopedia. Under the gen. ed. of C. Annandale' | New Price: Rs 762.25
+2026-04-07 17:52:49,695 [INFO] [UPDATED] 'The Vivarium' | New Price: Rs 250.08
+2026-04-07 17:52:49,705 [INFO] [UPDATED] 'Reptiles' | New Price: Rs 357.91
+2026-04-07 17:52:49,715 [INFO] [CREATED] 'Pagan Races of the Malay Peninsula: pt. 3. Religion. pt. 4. Language. Appendix. Comparative vocabulary of aboriginal dialects. Index of subjects. Index of proper names. Index of native words' by Walter William Skeat | Price: Rs 777.74
+2026-04-07 17:52:49,723 [INFO] [CREATED] 'Python Data Science Essentials' by Alberto Boschetti, Luca Massaron | Price: Rs 3515.21
+2026-04-07 17:52:49,728 [INFO] [UPDATED] 'Python for Electrical and Electronics Engineering' | New Price: Rs 5057.69
+2026-04-07 17:52:49,745 [INFO] [UPDATED] 'The New Testament of our Lord and Saviour Jesus Christ' | New Price: Rs 205.59
+2026-04-07 17:52:49,755 [INFO] [UPDATED] 'Artificial Intelligence With Python' | New Price: Rs 123.07
+2026-04-07 17:52:49,766 [INFO] [UPDATED] 'Occasional Paper' | New Price: Rs 535.6
+2026-04-07 17:52:49,773 [INFO] [UPDATED] 'Occasional Publication - Royal Anthropological Institute of Great Britain and Ireland' | New Price: Rs 965.79
+2026-04-07 17:52:49,780 [INFO] [UPDATED] 'Ikom Folk Stories from Southern Nigeria' | New Price: Rs 826.37
+2026-04-07 17:52:49,791 [INFO] [UPDATED] 'Educamus' | New Price: Rs 676.25
+2026-04-07 17:52:49,801 [INFO] [UPDATED] 'Astronomical Data Analysis Software and Systems VIII' | New Price: Rs 639.44
+2026-04-07 17:52:49,808 [INFO] [UPDATED] 'Description of the Test Specimen of the Rostro-carinate Industry Found Beneath the Norwich Crag' | New Price: Rs 852.09
+2026-04-07 17:52:49,813 [INFO] [UPDATED] 'Sys Admin' | New Price: Rs 237.33
+2026-04-07 17:52:49,826 [INFO] [UPDATED] 'Index-catalogue of Medical and Veterinary Zoology. Supplement 1-' | New Price: Rs 364.51
+2026-04-07 17:52:49,830 [INFO] [UPDATED] 'Scientific American' | New Price: Rs 206.14
+2026-04-07 17:52:49,844 [INFO] [UPDATED] 'Cassell's popular natural history' | New Price: Rs 910.36
+2026-04-07 17:52:49,851 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 758.96
+2026-04-07 17:52:49,861 [INFO] [UPDATED] 'The Tank' | New Price: Rs 483.45
+2026-04-07 17:52:49,867 [INFO] [UPDATED] 'Hacking RSS and Atom' | New Price: Rs 246.76
+2026-04-07 17:52:49,882 [INFO] [UPDATED] 'The Hong Kong Naturalist' | New Price: Rs 359.4
+2026-04-07 17:52:49,883 [INFO] [UPDATED] 'Proceedings of the Section of Sciences' | New Price: Rs 640.99
+2026-04-07 17:52:49,900 [INFO] [UPDATED] 'Australian Reptiles & Frogs' | New Price: Rs 454.54
+2026-04-07 17:52:49,907 [INFO] [UPDATED] 'Proceedings of the Koninklijke Nederlandse Akademie Van Wetenschappen' | New Price: Rs 211.61
+2026-04-07 17:52:49,916 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 860.33
+2026-04-07 17:52:49,925 [INFO] [UPDATED] 'Python Programming (Basic to Advance Programs with Solution)' | New Price: Rs 56
+2026-04-07 17:52:49,934 [INFO] [UPDATED] 'Python Programming for Machine Learning' | New Price: Rs 425
+2026-04-07 17:52:49,943 [INFO] [UPDATED] 'PYTHON PROGRAMMING' | New Price: Rs 589.41
+2026-04-07 17:52:49,952 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 246.97
+2026-04-07 17:52:49,961 [INFO] [UPDATED] 'Introduction to Python Programming' | New Price: Rs 701.93
+2026-04-07 17:52:49,961 [INFO] [UPDATED] 'Introduction to Python Programming for Business and Social Science Applications' | New Price: Rs 8726.42
+2026-04-07 17:52:49,977 [INFO] [UPDATED] 'Python Programming Recipes for IoT Applications' | New Price: Rs 10926.8
+2026-04-07 17:52:49,987 [INFO] [UPDATED] 'Basic And Advance : Python Programming' | New Price: Rs 215.55
+2026-04-07 17:52:49,997 [INFO] [UPDATED] 'Mathematics and Python Programming' | New Price: Rs 757.93
+2026-04-07 17:52:50,004 [INFO] [UPDATED] 'Python Programming Guide. Exploring Computer Programming' | New Price: Rs 3971.43
+2026-04-07 17:52:50,011 [INFO] [UPDATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' | New Price: Rs 494.82
+2026-04-07 17:52:50,024 [INFO] [UPDATED] 'Learning Python' | New Price: Rs 978.04
+2026-04-07 17:52:50,029 [INFO] [UPDATED] 'Python Programming for Arduino' | New Price: Rs 2899.25
+2026-04-07 17:52:50,044 [INFO] [UPDATED] 'Coding' | New Price: Rs 787.53
+2026-04-07 17:52:50,047 [INFO] [UPDATED] 'Learn Python Programming Masterclass' | New Price: Rs 219
+2026-04-07 17:52:50,061 [INFO] [UPDATED] 'Learn Web Development with Python' | New Price: Rs 554
+2026-04-07 17:52:50,070 [INFO] [UPDATED] 'Python Programming Simplified in Hindi' | New Price: Rs 99
+2026-04-07 17:52:50,080 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 103.84
+2026-04-07 17:52:50,089 [INFO] [UPDATED] 'Python for Programmers' | New Price: Rs 4587.33
+2026-04-07 17:52:50,098 [INFO] [UPDATED] 'Introduction to Computing and Programming in Python' | New Price: Rs 375.08
+2026-04-07 17:52:50,098 [INFO] [UPDATED] 'Learn Python' | New Price: Rs 993.98
+2026-04-07 17:52:50,113 [INFO] [UPDATED] 'Python Programming Projects & Practical for CBSE Class XI & XII' | New Price: Rs 285
+2026-04-07 17:52:50,123 [INFO] [UPDATED] 'Programming in Python' | New Price: Rs 549
+2026-04-07 17:52:50,129 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 337.63
+2026-04-07 17:52:50,139 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 437.7
+2026-04-07 17:52:50,148 [INFO] [UPDATED] 'Gray Hat Python' | New Price: Rs 705.98
+2026-04-07 17:52:50,156 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 123.9
+2026-04-07 17:52:50,167 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 656.96
+2026-04-07 17:52:50,172 [INFO] [UPDATED] 'Promoting Computer Literacy Through Programming Python' | New Price: Rs 362.62
+2026-04-07 17:52:50,185 [INFO] [UPDATED] 'PYTHON PROGRAMMING' | New Price: Rs 410.05
+2026-04-07 17:52:50,194 [INFO] [UPDATED] 'Programming the Raspberry Pi, Second Edition: Getting Started with Python' | New Price: Rs 1510.34
+2026-04-07 17:52:50,194 [INFO] [UPDATED] 'Problem Solving and Python Programming' | New Price: Rs 913.5
+2026-04-07 17:52:50,210 [INFO] [UPDATED] 'Clean Python' | New Price: Rs 3787.8
+2026-04-07 17:52:50,220 [INFO] [UPDATED] 'Python Programming in Context' | New Price: Rs 648.46
+2026-04-07 17:52:50,227 [INFO] [UPDATED] 'Qt5 Python GUI Programming Cookbook' | New Price: Rs 484.38
+2026-04-07 17:52:50,237 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 573.66
+2026-04-07 17:52:50,244 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 343.84
+2026-04-07 17:52:50,249 [INFO] [UPDATED] 'Tiny Python Projects' | New Price: Rs 2758.84
+2026-04-07 17:52:50,260 [INFO] [UPDATED] 'Python Programming For Beginners' | New Price: Rs 646.42
+2026-04-07 17:52:50,271 [INFO] [UPDATED] 'Python Programming in a Day and C Programming Success in a Day and C Programming Professional Made Easy' | New Price: Rs 894.41
+2026-04-07 17:52:50,279 [INFO] [UPDATED] 'Core Python Applications Programming' | New Price: Rs 555.59
+2026-04-07 17:52:50,289 [INFO] [UPDATED] 'Python for Professionals' | New Price: Rs 549
+2026-04-07 17:52:50,299 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 655.13
+2026-04-07 17:52:50,306 [INFO] [UPDATED] 'Coding' | New Price: Rs 452.67
+2026-04-07 17:52:50,313 [INFO] [UPDATED] 'Learn Core PYTHON PROGRAMMING In 100 Hours' | New Price: Rs 664.26
+2026-04-07 17:52:50,321 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 828.72
+2026-04-07 17:52:50,333 [INFO] [UPDATED] 'Python' | New Price: Rs 557.07
+2026-04-07 17:52:50,341 [INFO] [UPDATED] 'Programming and Problem Solving using Python' | New Price: Rs 269.3
+2026-04-07 17:52:50,344 [INFO] [UPDATED] 'Fundamentals of Python Programming' | New Price: Rs 7133.1
+2026-04-07 17:52:50,360 [INFO] [UPDATED] 'Python' | New Price: Rs 450.1
+2026-04-07 17:52:50,369 [INFO] [CREATED] 'Learning Python' by Jason Greg | Price: Rs 238.67
+2026-04-07 17:52:50,377 [INFO] [UPDATED] 'Python Programming in a Day and MYSQL Programming Professional Made Easy' | New Price: Rs 345.21
+2026-04-07 17:52:50,385 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 598.36
+2026-04-07 17:52:50,393 [INFO] [UPDATED] 'Practical Python Programming for IoT' | New Price: Rs 3656.81
+2026-04-07 17:52:50,393 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 868.41
+2026-04-07 17:52:50,411 [INFO] [UPDATED] 'Python Network Programming' | New Price: Rs 554
+2026-04-07 17:52:50,420 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 831.85
+2026-04-07 17:52:50,428 [INFO] [UPDATED] 'LEARN PYTHON PROGRAMMING FOR BEGINNERS' | New Price: Rs 497.64
+2026-04-07 17:52:50,438 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 466.58
+2026-04-07 17:52:50,447 [INFO] [UPDATED] 'Python Programming Language' | New Price: Rs 544.95
+2026-04-07 17:52:50,450 [INFO] [UPDATED] 'Python Programming and Machine Learning' | New Price: Rs 405.3
+2026-04-07 17:52:50,463 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 333.95
+2026-04-07 17:52:50,468 [INFO] [UPDATED] 'Functional Python Programming' | New Price: Rs 2899.25
+2026-04-07 17:52:50,483 [INFO] [UPDATED] 'Python Programming Advanced' | New Price: Rs 900.94
+2026-04-07 17:52:50,492 [INFO] [UPDATED] 'Python Programming, Deep Learning' | New Price: Rs 860.83
+2026-04-07 17:52:50,502 [INFO] [UPDATED] 'Coding in Python' | New Price: Rs 749.51
+2026-04-07 17:52:50,510 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 222.84
+2026-04-07 17:52:50,519 [INFO] [UPDATED] 'Python Essential Reference' | New Price: Rs 607.05
+2026-04-07 17:52:50,527 [INFO] [UPDATED] 'Python Programming for Beginners' | New Price: Rs 580.03
+2026-04-07 17:52:50,537 [INFO] [UPDATED] 'Complete Guide for Python Programming' | New Price: Rs 305.38
+2026-04-07 17:52:50,547 [INFO] [UPDATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' | New Price: Rs 289
+2026-04-07 17:52:50,555 [INFO] [UPDATED] 'Python Made Easy' | New Price: Rs 244.3
+2026-04-07 17:52:50,563 [INFO] [UPDATED] 'Beginning Programming with Python For Dummies' | New Price: Rs 498.31
+2026-04-07 17:52:50,572 [INFO] [UPDATED] 'The Hitchhiker's Guide to Python' | New Price: Rs 351.16
+2026-04-07 17:52:50,583 [INFO] [UPDATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' | New Price: Rs 7574.42
+2026-04-07 17:52:50,585 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 789.43
+2026-04-07 17:52:50,595 [INFO] [UPDATED] 'PYTHON 36 TUTORIAL' | New Price: Rs 839.13
+2026-04-07 17:52:50,609 [INFO] [UPDATED] 'Learn Python in 1 Day' | New Price: Rs 742.6
+2026-04-07 17:52:50,613 [INFO] [UPDATED] 'Red HatRPM Guide' | New Price: Rs 241.81
+2026-04-07 17:52:50,625 [INFO] [UPDATED] 'Learn Programming Python for Beginners' | New Price: Rs 833.61
+2026-04-07 17:52:50,629 [INFO] [UPDATED] 'Learn to Program Using Python' | New Price: Rs 714.97
+2026-04-07 17:52:50,643 [INFO] [UPDATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' | New Price: Rs 235
+2026-04-07 17:52:50,651 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 998.92
+2026-04-07 17:52:50,660 [INFO] [UPDATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' | New Price: Rs 774.08
+2026-04-07 17:52:50,662 [INFO] [UPDATED] 'Python Tutorial 3.11.3' | New Price: Rs 655.01
+2026-04-07 17:52:50,672 [INFO] [UPDATED] 'Natural Language Processing in Action, Second Edition' | New Price: Rs 4643.3
+2026-04-07 17:52:50,679 [INFO] [UPDATED] 'Fluent Python' | New Price: Rs 223.65
+2026-04-07 17:52:50,688 [INFO] [UPDATED] 'Polyglotpython:' | New Price: Rs 2872.82
+2026-04-07 17:52:50,695 [INFO] [UPDATED] 'Hands-on Python' | New Price: Rs 281.07
+2026-04-07 17:52:50,704 [INFO] [UPDATED] 'Guide to the Gardens of the Zoological Society of London' | New Price: Rs 550.99
+2026-04-07 17:52:50,710 [INFO] [UPDATED] 'GIS Tutorial II' | New Price: Rs 336.18
+2026-04-07 17:52:50,712 [INFO] [UPDATED] 'The B. C. Mining Exchange and Investor's Guide and Mining Tit-bits' | New Price: Rs 360.13
+2026-04-07 17:52:50,726 [INFO] [UPDATED] 'The Lesson Commentary on the International Sunday-school Lessons...' | New Price: Rs 376.28
+2026-04-07 17:52:50,726 [INFO] [UPDATED] 'Encyclopedia of Genetics, Genomics, Proteomics and Bioinformatics, 8 Volume Set' | New Price: Rs 417.54
+2026-04-07 17:52:50,735 [INFO] [CREATED] 'MSDN Magazine' by Unknown Author | Price: Rs 948.58
+2026-04-07 17:52:50,745 [INFO] [UPDATED] 'A Practical Guide to Fedora and Red Hat Enterprise Linux' | New Price: Rs 5081.09
+2026-04-07 17:52:50,751 [INFO] [UPDATED] 'A Student's Guide to Python for Physical Modeling' | New Price: Rs 819.17
+2026-04-07 17:52:50,762 [INFO] [UPDATED] 'Object lessons in elementary science' | New Price: Rs 733.77
+2026-04-07 17:52:50,762 [INFO] [CREATED] 'World Wide Web Journal' by Unknown Author | Price: Rs 343.1
+2026-04-07 17:52:50,776 [INFO] [UPDATED] 'ACL Proceedings' | New Price: Rs 345.24
+2026-04-07 17:52:50,780 [INFO] [UPDATED] 'CERN Courier' | New Price: Rs 353.01
+2026-04-07 17:52:50,780 [INFO] [UPDATED] 'CompTIA PenTest+ Certification All-in-One Exam Guide, Second Edition (Exam PT0-002)' | New Price: Rs 6712.63
+2026-04-07 17:52:50,796 [INFO] [UPDATED] 'Beyond the Basic Stuff with Python' | New Price: Rs 520.82
+2026-04-07 17:52:50,796 [INFO] [UPDATED] 'XIV Brazilian Symposium on Computer Graphics and Image Processing' | New Price: Rs 807.17
+2026-04-07 17:52:50,811 [INFO] [UPDATED] 'Command Language Cookbook for Mainframes, Minicomputers, and PC's' | New Price: Rs 212.1
+2026-04-07 17:52:50,811 [INFO] [UPDATED] 'The Secret Guide to Computers, 2001' | New Price: Rs 390.9
+2026-04-07 17:52:50,829 [INFO] [UPDATED] 'Python Programming with the Java Class Libraries' | New Price: Rs 738.24
+2026-04-07 17:52:50,829 [INFO] 
+Summary -> Created: 7 | Updated: 180 | Total: 187
+2026-04-07 17:52:50,829 [INFO] Job finished.
+
+2026-04-07 17:58:39,353 [INFO] =======================================================
+2026-04-07 17:58:39,353 [INFO] Job started at: 2026-04-07 17:58:39
+2026-04-07 17:58:39,354 [INFO] =======================================================
+2026-04-07 17:58:39,355 [INFO] Fetching books from Google Books API...
+2026-04-07 17:58:41,490 [ERROR] HTTP error: 503 Server Error: Service Unavailable for url: https://www.googleapis.com/books/v1/volumes?q=python&startIndex=0&maxResults=40
+2026-04-07 17:58:41,493 [WARNING] No book data to update.
+2026-04-07 17:58:41,493 [INFO] Job finished.
+
+2026-04-07 18:08:03,975 [INFO] Price Updater Script Started.
+2026-04-07 18:08:03,975 [INFO] Schedule: Every 10 minutes
+
+2026-04-07 18:08:04,006 [INFO] Table 'books_book' already exists.
+2026-04-07 18:08:04,006 [INFO] =======================================================
+2026-04-07 18:08:04,006 [INFO] Job started at: 2026-04-07 18:08:04
+2026-04-07 18:08:04,009 [INFO] =======================================================
+2026-04-07 18:08:04,009 [INFO] Fetching books for query: 'python'
+2026-04-07 18:08:04,009 [INFO] Fetching page 1 for query 'python'
+2026-04-07 18:08:06,423 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 18:08:07,429 [INFO] Fetching page 2 for query 'python'
+2026-04-07 18:08:10,031 [INFO] Fetched 20 books for query 'python' (page 2)
+2026-04-07 18:08:11,040 [INFO] Fetching page 3 for query 'python'
+2026-04-07 18:08:12,332 [INFO] Fetched 20 books for query 'python' (page 3)
+2026-04-07 18:08:13,342 [INFO] Fetching page 4 for query 'python'
+2026-04-07 18:08:16,691 [INFO] Fetched 20 books for query 'python' (page 4)
+2026-04-07 18:08:17,707 [INFO] Fetching books for query: 'python programming'
+2026-04-07 18:08:17,707 [INFO] Waiting 2 seconds before next query...
+2026-04-07 18:08:19,717 [INFO] Fetching page 1 for query 'python programming'
+2026-04-07 18:08:20,952 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 18:08:21,959 [INFO] Fetching page 2 for query 'python programming'
+2026-04-07 18:08:23,955 [INFO] Fetched 20 books for query 'python programming' (page 2)
+2026-04-07 18:08:24,963 [INFO] Fetching page 3 for query 'python programming'
+2026-04-07 18:08:28,153 [INFO] Fetched 20 books for query 'python programming' (page 3)
+2026-04-07 18:08:29,156 [INFO] Fetching page 4 for query 'python programming'
+2026-04-07 18:08:32,043 [INFO] Fetched 20 books for query 'python programming' (page 4)
+2026-04-07 18:08:33,053 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 18:08:33,053 [INFO] Waiting 2 seconds before next query...
+2026-04-07 18:08:35,063 [INFO] Fetching page 1 for query 'python tutorial'
+2026-04-07 18:08:45,152 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 18:08:46,166 [INFO] Fetching page 2 for query 'python tutorial'
+2026-04-07 18:08:48,732 [INFO] Fetched 20 books for query 'python tutorial' (page 2)
+2026-04-07 18:08:48,732 [INFO] Total unique books fetched: 188
+2026-04-07 18:08:48,761 [INFO] [CREATED] 'The Power of Python' by Rachel Keranen | Price: Rs 751.5
+2026-04-07 18:08:48,773 [INFO] [CREATED] 'Mastering Python Programming in Hindi' by S. Steven | Price: Rs 99
+2026-04-07 18:08:48,781 [INFO] [CREATED] 'Programming in Python 3' by Mark Summerfield | Price: Rs 813.93
+2026-04-07 18:08:48,792 [INFO] [CREATED] 'Python Programming: Basic to Advanced' by Puja S. Gholap | Price: Rs 4237.8
+2026-04-07 18:08:48,792 [INFO] [CREATED] 'Programming With Python' by Vaibhav Gondaliya | Price: Rs 289.1
+2026-04-07 18:08:48,805 [INFO] [CREATED] 'Python Programming Unleashed in Hindi' by I. Dave | Price: Rs 99
+2026-04-07 18:08:48,814 [INFO] [CREATED] 'Taming PYTHON By Programming' by Jeeva Jose | Price: Rs 276.71
+2026-04-07 18:08:48,823 [INFO] [CREATED] '1000 Python Interview Questions and Answers' by Vamsee Puligadda | Price: Rs 144.55
+2026-04-07 18:08:48,837 [INFO] [CREATED] 'Python with Machine Learning' by A Krishna Mohan et al. | Price: Rs 516.25
+2026-04-07 18:08:48,847 [INFO] [CREATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' by Dr. Poornima G. Naik | Price: Rs 329.57
+2026-04-07 18:08:48,855 [INFO] [CREATED] 'A Book about the Film Monty Python's The Meaning of Life' by Darl Larsen | Price: Rs 5683
+2026-04-07 18:08:48,865 [INFO] [CREATED] 'Complete Python Programming' by Akkem Yaganteeswarudu | Price: Rs 289.1
+2026-04-07 18:08:48,874 [INFO] [CREATED] 'A Book about the Film Monty Python's Life of Brian' by Darl Larsen | Price: Rs 2749
+2026-04-07 18:08:48,884 [INFO] [CREATED] 'Python for Data Analysis' by Wes McKinney | Price: Rs 307.19
+2026-04-07 18:08:48,894 [INFO] [CREATED] 'Monty Python's Flying Circus' by Darl Larsen | Price: Rs 8262
+2026-04-07 18:08:48,903 [INFO] [CREATED] 'Programming Python' by Mark Lutz | Price: Rs 330.02
+2026-04-07 18:08:48,911 [INFO] [CREATED] 'Core Python Programming' by Wesley Chun | Price: Rs 662.47
+2026-04-07 18:08:48,919 [INFO] [CREATED] 'Expert Python Programming' by Michal Jaworski, Tarek Ziadé | Price: Rs 726.95
+2026-04-07 18:08:48,926 [INFO] [CREATED] 'Python for Beginners' by Nathan Metzler | Price: Rs 204.16
+2026-04-07 18:08:48,941 [INFO] [CREATED] 'Python Programming Patterns' by Thomas W. Christopher | Price: Rs 623.74
+2026-04-07 18:08:48,951 [INFO] [CREATED] 'The Snakes of Ceylon' by A. F. Abercromby | Price: Rs 806.0
+2026-04-07 18:08:48,961 [INFO] [CREATED] 'Africana' by Duff Macdonald | Price: Rs 351.23
+2026-04-07 18:08:48,970 [INFO] [CREATED] 'The Living Age' by Unknown Author | Price: Rs 315.55
+2026-04-07 18:08:48,980 [INFO] [CREATED] 'Littell's Living Age' by Unknown Author | Price: Rs 860.52
+2026-04-07 18:08:48,986 [INFO] [CREATED] 'Zoologica' by Unknown Author | Price: Rs 569.72
+2026-04-07 18:08:48,991 [INFO] [CREATED] 'The Century Dictionary and Cyclopedia: Dictionary' by Unknown Author | Price: Rs 649.68
+2026-04-07 18:08:49,007 [INFO] [CREATED] 'The Wide World Magazine' by Unknown Author | Price: Rs 592.93
+2026-04-07 18:08:49,017 [INFO] [CREATED] 'The Century Dictionary' by Unknown Author | Price: Rs 676.56
+2026-04-07 18:08:49,026 [INFO] [CREATED] 'The Collected Scientific Papers of the Late William Alexander Forbes' by Forbes | Price: Rs 986.63
+2026-04-07 18:08:49,036 [INFO] [CREATED] 'Pagan Races of the Malay Peninsula: Preface. Introduction. pt. 1. Race. pt. 2. Manners and customs. Appendix. Place and personal names' by Walter William Skeat, Charles Otto Blagden | Price: Rs 527.7
+2026-04-07 18:08:49,042 [INFO] [CREATED] 'The Selborne Magazine and "Nature Notes,"' by Unknown Author | Price: Rs 857.44
+2026-04-07 18:08:49,049 [INFO] [CREATED] 'Nature Notes' by Unknown Author | Price: Rs 922.43
+2026-04-07 18:08:49,060 [INFO] [CREATED] 'Burma' by Albert Fytche | Price: Rs 278.63
+2026-04-07 18:08:49,070 [INFO] [CREATED] 'Advanced Python 3 Programming Techniques' by Mark Summerfield | Price: Rs 496.43
+2026-04-07 18:08:49,077 [INFO] [CREATED] 'List of the Vertebrated Animals Now Or Lately Living in the Gardens of the Zoological Society of London' by Zoological Society of London | Price: Rs 660.21
+2026-04-07 18:08:49,093 [INFO] [CREATED] 'Pagan Races of the Malay Peninsula' by Walter William Skeat, Charles Otto Blagden | Price: Rs 449.82
+2026-04-07 18:08:49,101 [INFO] [CREATED] 'The Century Dictionary and Cyclopedia: Dictionary' by William Dwight Whitney, Benjamin Eli Smith | Price: Rs 296.6
+2026-04-07 18:08:49,111 [INFO] [CREATED] 'Mission Python' by Sheela Preuitt | Price: Rs 279.22
+2026-04-07 18:08:49,119 [INFO] [CREATED] 'The Century Dictionary and Cyclopedia: The Century dictionary ... prepared under the superintendence of William Dwight Whitney' by William Dwight Whitney, Benjamin Eli Smith | Price: Rs 876.48
+2026-04-07 18:08:49,127 [INFO] [CREATED] 'Intelligent Projects Using Python' by Santanu Pattanayak | Price: Rs 826.79
+2026-04-07 18:08:49,141 [INFO] [CREATED] 'Python Power: A Practical Guide to Programming Through Hands-On Projects' by Jefferey Rangel | Price: Rs 289
+2026-04-07 18:08:49,149 [INFO] [CREATED] 'Burma, Its People and Productions, Or, Notes on the Fauna, Flora, and Minerals of Tenasserim, Pegu, and Burma: Geology, mineralogy, and zoology' by Francis Mason, William Theobald | Price: Rs 640.25
+2026-04-07 18:08:49,157 [INFO] [CREATED] 'Getting Started with Python' by Fabrizio Romano, Benjamin Baka, Dusty Phillips | Price: Rs 554
+2026-04-07 18:08:49,169 [INFO] [CREATED] 'Python Programming Techniques' by Lance Gifford | Price: Rs 831.11
+2026-04-07 18:08:49,176 [INFO] [CREATED] 'Python in a Nutshell' by Alex Martelli | Price: Rs 468.69
+2026-04-07 18:08:49,189 [INFO] [CREATED] 'Python' by Charlie Masterson | Price: Rs 245
+2026-04-07 18:08:49,192 [INFO] [CREATED] 'Lean Python' by Paul Gerrard | Price: Rs 463.94
+2026-04-07 18:08:49,208 [INFO] [CREATED] 'The Chemistry and Technology of Novelty Leathers' by Karlheinz Fuchs | Price: Rs 400.96
+2026-04-07 18:08:49,218 [INFO] [CREATED] 'The American Natural History' by William Temple Hornaday | Price: Rs 440.33
+2026-04-07 18:08:49,226 [INFO] [CREATED] 'Beginning Python' by Magnus Lie Hetland | Price: Rs 5463.4
+2026-04-07 18:08:49,235 [INFO] [CREATED] 'Technology of Object-oriented Languages and Systems : TOOLS 23' by Raimund K. Ege, Madhu Singh, Bertrand Meyer | Price: Rs 978.73
+2026-04-07 18:08:49,247 [INFO] [CREATED] 'The Proceedings of the 2002 Summer Computer Simulation Conference' by Jeffrey Wallace | Price: Rs 861.54
+2026-04-07 18:08:49,259 [INFO] [CREATED] 'Pro Python Best Practices' by Kristian Rother | Price: Rs 2360
+2026-04-07 18:08:49,267 [INFO] [CREATED] 'Journal of Tropical Medicine and Hygiene' by Unknown Author | Price: Rs 763.37
+2026-04-07 18:08:49,279 [INFO] [CREATED] 'The new Popular encyclopedia. Under the gen. ed. of C. Annandale' by Charles Annandale | Price: Rs 842.01
+2026-04-07 18:08:49,284 [INFO] [CREATED] 'Proceedings of the Zoological Society of London' by Zoological Society of London | Price: Rs 941.36
+2026-04-07 18:08:49,298 [INFO] [CREATED] 'The Vivarium' by Unknown Author | Price: Rs 833.85
+2026-04-07 18:08:49,307 [INFO] [CREATED] 'Reptiles' by James B. Murphy | Price: Rs 322.69
+2026-04-07 18:08:49,315 [INFO] [CREATED] 'Python Data Science Essentials' by Alberto Boschetti, Luca Massaron | Price: Rs 3515.21
+2026-04-07 18:08:49,327 [INFO] [CREATED] 'Python for Electrical and Electronics Engineering' by Abhijit Bora, Papul Changmai | Price: Rs 5057.69
+2026-04-07 18:08:49,336 [INFO] [CREATED] 'The new testament of our Lord and Saviour Jesus Christ' by Unknown Author | Price: Rs 538.36
+2026-04-07 18:08:49,347 [INFO] [CREATED] 'Artificial Intelligence With Python' by Dr. Ishaan Tamhankar, Ms. Krupa Patel & Dr. Sindhu S Pandya | Price: Rs 123.07
+2026-04-07 18:08:49,355 [INFO] [CREATED] 'Occasional Paper' by Unknown Author | Price: Rs 216.44
+2026-04-07 18:08:49,366 [INFO] [CREATED] 'Occasional Publication - Royal Anthropological Institute of Great Britain and Ireland' by Royal Anthropological Institute of Great Britain and Ireland | Price: Rs 661.54
+2026-04-07 18:08:49,375 [INFO] [CREATED] 'Ikom Folk Stories from Southern Nigeria' by Elphinstone Dayrell | Price: Rs 645.76
+2026-04-07 18:08:49,381 [INFO] [CREATED] 'Educamus' by Unknown Author | Price: Rs 639.41
+2026-04-07 18:08:49,392 [INFO] [CREATED] 'Astronomical Data Analysis Software and Systems VIII' by David M. Mehringer, Raymond L. Plante, Douglas A. Roberts | Price: Rs 431.02
+2026-04-07 18:08:49,403 [INFO] [CREATED] 'Description of the Test Specimen of the Rostro-carinate Industry Found Beneath the Norwich Crag' by Elphinstone Dayrell, Sir Edwin Ray Lankester | Price: Rs 968.52
+2026-04-07 18:08:49,414 [INFO] [CREATED] 'Sys Admin' by Unknown Author | Price: Rs 201.86
+2026-04-07 18:08:49,416 [INFO] [CREATED] 'Index-catalogue of Medical and Veterinary Zoology. Supplement 1-' by United States. Bureau of Animal Industry. Zoological Division | Price: Rs 233.74
+2026-04-07 18:08:49,432 [INFO] [CREATED] 'Scientific American' by Unknown Author | Price: Rs 212.23
+2026-04-07 18:08:49,442 [INFO] [CREATED] 'Cassell's popular natural history' by Cassell, ltd | Price: Rs 891.07
+2026-04-07 18:08:49,449 [INFO] [CREATED] 'Python Programming' by Clive Campbell | Price: Rs 860.17
+2026-04-07 18:08:49,463 [INFO] [CREATED] 'The Tank' by Unknown Author | Price: Rs 925.19
+2026-04-07 18:08:49,464 [INFO] [CREATED] 'Hacking RSS and Atom' by Leslie Michael Orchard | Price: Rs 976.4
+2026-04-07 18:08:49,481 [INFO] [CREATED] 'The Hong Kong Naturalist' by Unknown Author | Price: Rs 785.74
+2026-04-07 18:08:49,483 [INFO] [CREATED] 'Proceedings of the Section of Sciences' by Koninklijke Nederlandse Akademie van Wetenschappen. Afdeling Natuurkunde | Price: Rs 493.66
+2026-04-07 18:08:49,499 [INFO] [CREATED] 'Australian Reptiles & Frogs' by Raymond Terrence Hoser, Cathryn Game | Price: Rs 407.94
+2026-04-07 18:08:49,507 [INFO] [CREATED] 'Proceedings of the Koninklijke Nederlandse Akademie Van Wetenschappen' by Koninklijke Nederlandse Akademie van Wetenschappen. Afdeling Natuurkunde, Koninklijke Akademie van Wetenschappen (Netherlands). Afdeeling Natuurkunde | Price: Rs 321.7
+2026-04-07 18:08:49,517 [INFO] [CREATED] 'Python Programming' by John M. Zelle | Price: Rs 331.03
+2026-04-07 18:08:49,525 [INFO] [CREATED] 'Python Programming for Machine Learning' by Dr.A.Kalpana, Mrs.S.Sree Priya, Dr.K.Sivakami | Price: Rs 425
+2026-04-07 18:08:49,535 [INFO] [CREATED] 'PYTHON PROGRAMMING' by Dr.M Sirish Kumar, G.Radhika, A.Basi Reddy | Price: Rs 589.41
+2026-04-07 18:08:49,541 [INFO] [CREATED] 'Python Programming (Basic to Advance Programs with Solution)' by Dr. Jitendra Singh Kushwah, Mr. Shirish Mohan Dubey Mr. Mahendra Singh Yadav | Price: Rs 56
+2026-04-07 18:08:49,555 [INFO] [CREATED] 'Learn Python Programming' by NK Chaurasiya | Price: Rs 246.97
+2026-04-07 18:08:49,562 [INFO] [CREATED] 'Introduction to Python Programming' by Gowrishankar S, Veena A | Price: Rs 482.47
+2026-04-07 18:08:49,575 [INFO] [CREATED] 'Introduction to Python Programming for Business and Social Science Applications' by Frederick Kaefer, Paul Kaefer | Price: Rs 8726.42
+2026-04-07 18:08:49,580 [INFO] [CREATED] 'Basic And Advance : Python Programming' by Agya Ram Verma | Price: Rs 244.53
+2026-04-07 18:08:49,596 [INFO] [CREATED] 'Python Programming Recipes for IoT Applications' by Jivan S. Parab, Madhusudan Ganuji Lanjewar, Marlon Darius Sequeira, Gourish Naik, Arman Yusuf Shaikh | Price: Rs 10926.8
+2026-04-07 18:08:49,604 [INFO] [CREATED] 'Python Programming Guide. Exploring Computer Programming' by Sheetal Thakare | Price: Rs 3971.43
+2026-04-07 18:08:49,615 [INFO] [CREATED] 'Mathematics and Python Programming' by J.C. Bautista | Price: Rs 293.9
+2026-04-07 18:08:49,619 [INFO] [CREATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' by Richard Blum, Christine Bresnahan | Price: Rs 586.0
+2026-04-07 18:08:49,628 [INFO] [CREATED] 'Learning Python' by Mark Lutz | Price: Rs 602.18
+2026-04-07 18:08:49,644 [INFO] [CREATED] 'Python Programming for Arduino' by Pratik Desai | Price: Rs 2899.25
+2026-04-07 18:08:49,651 [INFO] [CREATED] 'Coding' by Michael Clark, Michael Learn | Price: Rs 919.88
+2026-04-07 18:08:49,660 [INFO] [CREATED] 'Learn Python Programming Masterclass' by Sure Academy | Price: Rs 219
+2026-04-07 18:08:49,673 [INFO] [CREATED] 'Learn Web Development with Python' by Fabrizio Romano, Gaston C. Hillar, Arun Ravindran | Price: Rs 554
+2026-04-07 18:08:49,685 [INFO] [CREATED] 'Python Programming Simplified in Hindi' by C. Campbell | Price: Rs 99
+2026-04-07 18:08:49,694 [INFO] [CREATED] 'Python Programming for Beginners' by Saurav Sau | Price: Rs 103.84
+2026-04-07 18:08:49,704 [INFO] [CREATED] 'Python for Programmers' by Paul Deitel, Harvey Deitel | Price: Rs 4587.33
+2026-04-07 18:08:49,710 [INFO] [CREATED] 'Introduction to Computing and Programming in Python' by Mark Guzdial | Price: Rs 500.17
+2026-04-07 18:08:49,721 [INFO] [CREATED] 'Learn Python' by Damon Parker | Price: Rs 523.92
+2026-04-07 18:08:49,734 [INFO] [CREATED] 'Python Programming Projects & Practical for CBSE Class XI & XII' by Vedant Bahel, Reema Thareja  | Price: Rs 285
+2026-04-07 18:08:49,743 [INFO] [CREATED] 'Programming in Python' by Pooja Sharma | Price: Rs 549
+2026-04-07 18:08:49,752 [INFO] [CREATED] 'Learn Python Programming' by Russel R Russo | Price: Rs 376.84
+2026-04-07 18:08:49,758 [INFO] [CREATED] 'Python for Beginners' by Denny Novikov | Price: Rs 239.35
+2026-04-07 18:08:49,770 [INFO] [CREATED] 'Gray Hat Python' by Justin Seitz | Price: Rs 556.17
+2026-04-07 18:08:49,779 [INFO] [CREATED] 'Problem Solving and Python Programming' by N Dhasarathan, Mrs K Saraswathi, R Reka, S R Boselin Prabhu | Price: Rs 123.9
+2026-04-07 18:08:49,786 [INFO] [CREATED] 'Learn Python Programming' by Phil J Hack | Price: Rs 422.78
+2026-04-07 18:08:49,801 [INFO] [CREATED] 'Promoting Computer Literacy Through Programming Python' by John Alexander Miller | Price: Rs 600.03
+2026-04-07 18:08:49,810 [INFO] [CREATED] 'PYTHON PROGRAMMING' by GHURIANI, VEENA, GAUTAM, AKANSHA, CHAWLA, VAISHALI | Price: Rs 410.05
+2026-04-07 18:08:49,815 [INFO] [CREATED] 'Programming the Raspberry Pi, Second Edition: Getting Started with Python' by Simon Monk | Price: Rs 1510.34
+2026-04-07 18:08:49,827 [INFO] [CREATED] 'PROBLEM SOLVING AND PYTHON PROGRAMMING' by Dr. MUTHU KUMAR B, Mr. VEERAPATHIRAN S | Price: Rs 841.34
+2026-04-07 18:08:49,836 [INFO] [CREATED] 'Clean Python' by Sunil Kapil | Price: Rs 3787.8
+2026-04-07 18:08:49,844 [INFO] [CREATED] 'Python Programming in Context' by Julie Anderson, Jon Anderson | Price: Rs 230.84
+2026-04-07 18:08:49,852 [INFO] [CREATED] 'Qt5 Python GUI Programming Cookbook' by B. M. Harwani | Price: Rs 484.38
+2026-04-07 18:08:49,866 [INFO] [CREATED] 'Programming Python' by Os Swift | Price: Rs 572.26
+2026-04-07 18:08:49,874 [INFO] [CREATED] 'Python Programming' by Anthony Brun | Price: Rs 659.0
+2026-04-07 18:08:49,882 [INFO] [CREATED] 'Tiny Python Projects' by Ken Youens-Clark | Price: Rs 2758.84
+2026-04-07 18:08:49,896 [INFO] [CREATED] 'Python Programming For Beginners' by James Tudor | Price: Rs 482.61
+2026-04-07 18:08:49,901 [INFO] [CREATED] 'Python Programming in a Day and C Programming Success in a Day and C Programming Professional Made Easy' by Sam Key | Price: Rs 746.2
+2026-04-07 18:08:49,916 [INFO] [CREATED] 'Core Python Applications Programming' by Wesley J. Chun | Price: Rs 574.08
+2026-04-07 18:08:49,924 [INFO] [CREATED] 'Python for Professionals' by Matt Telles | Price: Rs 549
+2026-04-07 18:08:49,932 [INFO] [CREATED] 'Learn Python Programming' by William Gray | Price: Rs 992.99
+2026-04-07 18:08:49,946 [INFO] [CREATED] 'Coding' by Michael Learn, Michael Clark | Price: Rs 620.14
+2026-04-07 18:08:49,949 [INFO] [CREATED] 'Learn Core PYTHON PROGRAMMING In 100 Hours' by Chennaiah Kate | Price: Rs 873.28
+2026-04-07 18:08:49,965 [INFO] [CREATED] 'Python Programming' by Samuel Hack | Price: Rs 683.82
+2026-04-07 18:08:49,968 [INFO] [CREATED] 'Python' by Maurice J Thompson | Price: Rs 793.95
+2026-04-07 18:08:49,984 [INFO] [CREATED] 'Programming and Problem Solving using Python' by Anuradha A. Puntambekar | Price: Rs 340.11
+2026-04-07 18:08:49,991 [INFO] [CREATED] 'Fundamentals of Python Programming' by Dr. Popuri Ramesh Babu , Dr. Prakash Krishna Shinde , Mr. T. Viswanath Kani, Namdeo Dada Kapale | Price: Rs 7133.1
+2026-04-07 18:08:49,998 [INFO] [CREATED] 'Python' by Paul Jones | Price: Rs 331.49
+2026-04-07 18:08:50,011 [INFO] [CREATED] 'Learning Python' by Jason Greg | Price: Rs 471.17
+2026-04-07 18:08:50,021 [INFO] [CREATED] 'Python Programming in a Day and MYSQL Programming Professional Made Easy' by Sam Key | Price: Rs 690.08
+2026-04-07 18:08:50,033 [INFO] [CREATED] 'Programming with Python' by Vaibhav a Gondaliya | Price: Rs 837.75
+2026-04-07 18:08:50,043 [INFO] [CREATED] 'Practical Python Programming for IoT' by Gary Smart | Price: Rs 3656.81
+2026-04-07 18:08:50,051 [INFO] [CREATED] 'Python for Beginners' by Joshua Welsh | Price: Rs 344.18
+2026-04-07 18:08:50,060 [INFO] [CREATED] 'Python Network Programming' by Abhishek Ratan, Eric Chou, Pradeeban Kathiravelu, Dr. M. O. Faruque Sarker | Price: Rs 554
+2026-04-07 18:08:50,069 [INFO] [CREATED] 'Python Programming' by Andrew Park | Price: Rs 784.65
+2026-04-07 18:08:50,078 [INFO] [CREATED] 'LEARN PYTHON PROGRAMMING FOR BEGINNERS' by Willard D. Sanders | Price: Rs 711.62
+2026-04-07 18:08:50,091 [INFO] [CREATED] 'Python Programming' by Reema Thareja, Reema (Assistant Professor Thareja, Department of Computer Science Assistant Professor Department of Computer Science Shyama Prasad Mukherji College for Women University of Delhi) | Price: Rs 598.46
+2026-04-07 18:08:50,101 [INFO] [CREATED] 'Python Programming Language' by Python Programming | Price: Rs 766.1
+2026-04-07 18:08:50,111 [INFO] [CREATED] 'Python Programming and Machine Learning' by John S Code | Price: Rs 915.52
+2026-04-07 18:08:50,115 [INFO] [CREATED] 'Python Programming' by Daniel Howard | Price: Rs 488.83
+2026-04-07 18:08:50,131 [INFO] [CREATED] 'Functional Python Programming' by Steven Lott | Price: Rs 2899.25
+2026-04-07 18:08:50,136 [INFO] [CREATED] 'Python Programming Advanced' by Adam Stewart | Price: Rs 479.48
+2026-04-07 18:08:50,141 [INFO] [CREATED] 'Python Programming, Deep Learning' by Anthony Adams | Price: Rs 840.99
+2026-04-07 18:08:50,159 [INFO] [CREATED] 'Coding in Python' by Robert C. Matthews | Price: Rs 638.75
+2026-04-07 18:08:50,170 [INFO] [CREATED] 'Python Programming for Beginners' by David Files | Price: Rs 477.13
+2026-04-07 18:08:50,178 [INFO] [CREATED] 'Python Programming for Beginners' by Jason Wes | Price: Rs 290.55
+2026-04-07 18:08:50,193 [INFO] [CREATED] 'Complete Guide for Python Programming' by James Long | Price: Rs 646.72
+2026-04-07 18:08:50,202 [INFO] [CREATED] 'Python Programming' by Coding Academy | Price: Rs 760.72
+2026-04-07 18:08:50,212 [INFO] [CREATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' by Rachel Boyle | Price: Rs 289
+2026-04-07 18:08:50,216 [INFO] [CREATED] 'Python Made Easy' by Nilabh Nishchhal | Price: Rs 244.3
+2026-04-07 18:08:50,234 [INFO] [CREATED] 'Beginning Programming with Python For Dummies' by John Paul Mueller | Price: Rs 260.85
+2026-04-07 18:08:50,244 [INFO] [CREATED] 'The Hitchhiker's Guide to Python' by Kenneth Reitz, Tanya Schlusser | Price: Rs 336.74
+2026-04-07 18:08:50,250 [INFO] [CREATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' by Sheng Xu | Price: Rs 7574.42
+2026-04-07 18:08:50,266 [INFO] [CREATED] 'Python Tutorial' by Guido van Rossum | Price: Rs 548.82
+2026-04-07 18:08:50,276 [INFO] [CREATED] 'PYTHON 36 TUTORIAL' by Guido Van Rossum, Python Dev Team | Price: Rs 308.52
+2026-04-07 18:08:50,287 [INFO] [CREATED] 'Learn Python in 1 Day' by Krishna Rungta | Price: Rs 495.16
+2026-04-07 18:08:50,293 [INFO] [CREATED] 'Red HatRPM Guide' by Eric Foster-Johnson | Price: Rs 696.87
+2026-04-07 18:08:50,310 [INFO] [CREATED] 'Learn Programming Python for Beginners' by Lewis Smith | Price: Rs 363.57
+2026-04-07 18:08:50,321 [INFO] [CREATED] 'Learn to Program Using Python' by Alan Gauld | Price: Rs 669.31
+2026-04-07 18:08:50,332 [INFO] [CREATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' by M.B. Chatfield | Price: Rs 235
+2026-04-07 18:08:50,343 [INFO] [CREATED] 'Python Tutorial' by Guido van Rossum, Python Development Team | Price: Rs 679.99
+2026-04-07 18:08:50,355 [INFO] [CREATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' by Life -Style | Price: Rs 964.74
+2026-04-07 18:08:50,361 [INFO] [CREATED] 'Python Tutorial 3.11.3' by Guido Van Rossum, Python Development Team | Price: Rs 214.93
+2026-04-07 18:08:50,374 [INFO] [CREATED] 'Natural Language Processing in Action, Second Edition' by Hobson Lane, Maria Dyshel | Price: Rs 4643.3
+2026-04-07 18:08:50,382 [INFO] [CREATED] 'Fluent Python' by Luciano Ramalho | Price: Rs 528.37
+2026-04-07 18:08:50,391 [INFO] [CREATED] 'Polyglotpython:' by Jimmy L. De Mello | Price: Rs 2872.82
+2026-04-07 18:08:50,408 [INFO] [CREATED] 'Hands-on Python' by Brian Jenkins | Price: Rs 882.78
+2026-04-07 18:08:50,418 [INFO] [CREATED] 'GeoServer Beginner's Guide' by Stefano Iacovella, Brian Youngblood | Price: Rs 465.53
+2026-04-07 18:08:50,425 [INFO] [CREATED] 'WebSphere Application Server Administration Using Jython' by Robert A. Gibson, Arthur Kevin McGrath, Noel Bergman | Price: Rs 736.57
+2026-04-07 18:08:50,436 [INFO] [CREATED] 'Gray Hat Hacking The Ethical Hacker's Handbook, Fourth Edition' by Daniel Regalado, Shon Harris, Allen Harper, Chris Eagle, Jonathan Ness, Branko Spasojevic, Ryan Linn, Stephen Sims | Price: Rs 6041.37
+2026-04-07 18:08:50,441 [INFO] [CREATED] 'Tarbell's Teachers' Guide to the International Sunday-school Lessons for ...' by Unknown Author | Price: Rs 252.31
+2026-04-07 18:08:50,459 [INFO] [CREATED] 'Guide to the Gardens of the Zoological Society of London' by Zoological Society of London | Price: Rs 836.87
+2026-04-07 18:08:50,469 [INFO] [CREATED] 'Guide to the Gardens of the Zoological Society of London' by London Zoo (London, England) | Price: Rs 797.81
+2026-04-07 18:08:50,481 [INFO] [CREATED] 'GIS Tutorial II' by David W. Allen | Price: Rs 500.38
+2026-04-07 18:08:50,485 [INFO] [CREATED] 'The B. C. Mining Exchange and Investor's Guide and Mining Tit-bits' by Unknown Author | Price: Rs 403.23
+2026-04-07 18:08:50,499 [INFO] [CREATED] 'The Lesson Commentary on the International Sunday-school Lessons...' by John Heyl Vincent | Price: Rs 520.09
+2026-04-07 18:08:50,508 [INFO] [CREATED] 'Encyclopedia of Genetics, Genomics, Proteomics and Bioinformatics, 8 Volume Set' by Michael J. Dunn, Lynn B. Jorde, Peter F. R. Little, Shankar Subramaniam | Price: Rs 816.96
+2026-04-07 18:08:50,520 [INFO] [CREATED] 'A Practical Guide to Fedora and Red Hat Enterprise Linux' by Mark G. Sobell | Price: Rs 5081.09
+2026-04-07 18:08:50,526 [INFO] [CREATED] 'UNIX: The Complete Reference, Second Edition' by Kenneth Rosen, Douglas Host, Rachel Klee, Richard Rosinski | Price: Rs 546.26
+2026-04-07 18:08:50,541 [INFO] [CREATED] 'Python Essential Reference' by David M. Beazley | Price: Rs 452.07
+2026-04-07 18:08:50,552 [INFO] [CREATED] 'A Student's Guide to Python for Physical Modeling' by Jesse M. Kinder, Philip Nelson | Price: Rs 477.27
+2026-04-07 18:08:50,557 [INFO] [CREATED] 'Object lessons in elementary science' by Vincent Thomas Murché | Price: Rs 776.78
+2026-04-07 18:08:50,570 [INFO] [CREATED] 'ACL Proceedings' by ACL | Price: Rs 860.49
+2026-04-07 18:08:50,585 [INFO] [CREATED] 'CERN Courier' by European Organization for Nuclear Research | Price: Rs 633.91
+2026-04-07 18:08:50,592 [INFO] [CREATED] 'Beyond the Basic Stuff with Python' by Al Sweigart | Price: Rs 907.47
+2026-04-07 18:08:50,603 [INFO] [CREATED] 'XIV Brazilian Symposium on Computer Graphics and Image Processing' by Díbio Leandro Borges, Shin-Ting Wu | Price: Rs 850.42
+2026-04-07 18:08:50,607 [INFO] 
+Summary -> Created: 188 | Updated: 0 | Total: 188
+2026-04-07 18:08:50,607 [INFO] Job finished.
+
