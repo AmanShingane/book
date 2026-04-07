@@ -1,0 +1,174 @@
+2026-04-07 16:11:53,683 [INFO] Price Updater Script Started.
+2026-04-07 16:11:53,683 [INFO] Schedule: Every 10 minutes
+
+2026-04-07 16:11:53,683 [INFO] =======================================================
+2026-04-07 16:11:53,683 [INFO] Job started at: 2026-04-07 16:11:53
+2026-04-07 16:11:53,683 [INFO] =======================================================
+2026-04-07 16:11:53,690 [INFO] Fetching books from Google Books API...
+2026-04-07 16:11:55,825 [INFO] Total books fetched: 20
+2026-04-07 16:11:56,169 [INFO] Job finished.
+
+2026-04-07 16:21:56,955 [INFO] =======================================================
+2026-04-07 16:21:56,962 [INFO] Job started at: 2026-04-07 16:21:56
+2026-04-07 16:21:56,962 [INFO] =======================================================
+2026-04-07 16:21:56,962 [INFO] Fetching books from Google Books API...
+2026-04-07 16:21:59,947 [INFO] Total books fetched: 20
+2026-04-07 16:22:00,246 [INFO] Job finished.
+
+2026-04-07 16:32:32,895 [INFO] Price Updater Script Started.
+2026-04-07 16:32:32,896 [INFO] Schedule: Every 10 minutes
+
+2026-04-07 16:32:32,896 [INFO] =======================================================
+2026-04-07 16:32:32,896 [INFO] Job started at: 2026-04-07 16:32:32
+2026-04-07 16:32:32,896 [INFO] =======================================================
+2026-04-07 16:32:32,898 [INFO] Fetching books from Google Books API...
+2026-04-07 16:32:34,020 [INFO] Total books fetched: 20
+2026-04-07 16:32:34,205 [INFO] Job finished.
+
+2026-04-07 16:42:34,982 [INFO] =======================================================
+2026-04-07 16:42:34,982 [INFO] Job started at: 2026-04-07 16:42:34
+2026-04-07 16:42:34,982 [INFO] =======================================================
+2026-04-07 16:42:34,982 [INFO] Fetching books from Google Books API...
+2026-04-07 16:42:37,581 [INFO] Total books fetched: 20
+2026-04-07 16:42:37,741 [INFO] Job finished.
+
+2026-04-07 16:53:47,924 [INFO] Price Updater Script Started.
+2026-04-07 16:53:47,926 [INFO] Schedule: Every 10 minutes
+
+2026-04-07 16:53:47,926 [INFO] =======================================================
+2026-04-07 16:53:47,926 [INFO] Job started at: 2026-04-07 16:53:47
+2026-04-07 16:53:47,926 [INFO] =======================================================
+2026-04-07 16:53:47,926 [INFO] Fetching books from Google Books API...
+2026-04-07 16:53:49,630 [INFO] Total books fetched: 20
+2026-04-07 16:53:49,778 [INFO] Job finished.
+
+2026-04-07 16:58:20,460 [INFO] Price Updater Script Started.
+2026-04-07 16:58:20,460 [INFO] Schedule: Every 10 minutes
+
+2026-04-07 16:58:20,460 [INFO] =======================================================
+2026-04-07 16:58:20,460 [INFO] Job started at: 2026-04-07 16:58:20
+2026-04-07 16:58:20,460 [INFO] =======================================================
+2026-04-07 16:58:20,460 [INFO] Fetching books from Google Books API...
+2026-04-07 16:58:22,241 [ERROR] HTTP error: 503 Server Error: Service Unavailable for url: https://www.googleapis.com/books/v1/volumes?q=python&startIndex=0&maxResults=40
+2026-04-07 16:58:22,241 [WARNING] No book data to update.
+2026-04-07 16:58:22,241 [INFO] Job finished.
+
+2026-04-07 17:03:50,232 [INFO] =======================================================
+2026-04-07 17:03:50,232 [INFO] Job started at: 2026-04-07 17:03:50
+2026-04-07 17:03:50,232 [INFO] =======================================================
+2026-04-07 17:03:50,232 [INFO] Fetching books from Google Books API...
+2026-04-07 17:03:52,083 [INFO] Total books fetched: 20
+2026-04-07 17:03:52,241 [INFO] Job finished.
+
+2026-04-07 17:08:23,139 [INFO] =======================================================
+2026-04-07 17:08:23,140 [INFO] Job started at: 2026-04-07 17:08:23
+2026-04-07 17:08:23,140 [INFO] =======================================================
+2026-04-07 17:08:23,140 [INFO] Fetching books from Google Books API...
+2026-04-07 17:08:25,790 [ERROR] HTTP error: 503 Server Error: Service Unavailable for url: https://www.googleapis.com/books/v1/volumes?q=python&startIndex=0&maxResults=40
+2026-04-07 17:08:25,790 [WARNING] No book data to update.
+2026-04-07 17:08:25,790 [INFO] Job finished.
+
+2026-04-07 17:12:33,209 [INFO] =======================================================
+2026-04-07 17:12:33,211 [INFO] Job started at: 2026-04-07 17:12:33
+2026-04-07 17:12:33,211 [INFO] =======================================================
+2026-04-07 17:12:33,211 [INFO] Fetching books for query: 'python'
+2026-04-07 17:12:33,211 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:12:34,545 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:12:35,557 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:12:35,558 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:12:37,570 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:12:39,039 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:12:40,053 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:12:40,053 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:12:42,066 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:12:43,900 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:12:44,914 [INFO] Fetching books for query: 'python book'
+2026-04-07 17:12:44,914 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:12:46,916 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:12:48,761 [INFO] Fetched 20 books for query 'python book' (page 1)
+2026-04-07 17:12:49,777 [INFO] Total unique books fetched: 62
+2026-04-07 17:12:50,157 [INFO] Job finished.
+
+2026-04-07 17:14:59,371 [INFO] =======================================================
+2026-04-07 17:14:59,371 [INFO] Job started at: 2026-04-07 17:14:59
+2026-04-07 17:14:59,371 [INFO] =======================================================
+2026-04-07 17:14:59,371 [INFO] Fetching books for query: 'python'
+2026-04-07 17:14:59,371 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:15:01,586 [INFO] Fetched 20 books for query 'python' (page 1)
+2026-04-07 17:15:02,598 [INFO] Fetching books for query: 'python programming'
+2026-04-07 17:15:02,598 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:15:04,604 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:15:06,828 [INFO] Fetched 20 books for query 'python programming' (page 1)
+2026-04-07 17:15:07,842 [INFO] Fetching books for query: 'python tutorial'
+2026-04-07 17:15:07,842 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:15:09,843 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:15:11,193 [INFO] Fetched 20 books for query 'python tutorial' (page 1)
+2026-04-07 17:15:12,194 [INFO] Fetching books for query: 'python book'
+2026-04-07 17:15:12,194 [INFO] Waiting 2 seconds before next query...
+2026-04-07 17:15:14,203 [INFO] Fetching page with startIndex: 0
+2026-04-07 17:15:17,090 [INFO] Fetched 20 books for query 'python book' (page 1)
+2026-04-07 17:15:18,100 [INFO] Total unique books fetched: 62
+2026-04-07 17:15:18,129 [INFO] [UPDATED] 'The Power of Python' | New Price: Rs 310.87
+2026-04-07 17:15:18,135 [INFO] [UPDATED] 'Mastering Python Programming in Hindi' | New Price: Rs 99
+2026-04-07 17:15:18,140 [INFO] [UPDATED] 'Programming in Python 3' | New Price: Rs 962.31
+2026-04-07 17:15:18,145 [INFO] [UPDATED] 'Python Programming: Basic to Advanced' | New Price: Rs 4237.8
+2026-04-07 17:15:18,150 [INFO] [UPDATED] 'Programming With Python' | New Price: Rs 289.1
+2026-04-07 17:15:18,158 [INFO] [UPDATED] 'Python Programming Unleashed in Hindi' | New Price: Rs 99
+2026-04-07 17:15:18,162 [INFO] [UPDATED] 'Taming PYTHON By Programming' | New Price: Rs 276.71
+2026-04-07 17:15:18,168 [INFO] [UPDATED] 'Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework' | New Price: Rs 329.57
+2026-04-07 17:15:18,174 [INFO] [UPDATED] '1000 Python Interview Questions and Answers' | New Price: Rs 144.55
+2026-04-07 17:15:18,179 [INFO] [UPDATED] 'Python with Machine Learning' | New Price: Rs 516.25
+2026-04-07 17:15:18,183 [INFO] [UPDATED] 'Complete Python Programming' | New Price: Rs 289.1
+2026-04-07 17:15:18,190 [INFO] [UPDATED] 'A Book about the Film Monty Python's The Meaning of Life' | New Price: Rs 5683
+2026-04-07 17:15:18,195 [INFO] [UPDATED] 'Python for Data Analysis' | New Price: Rs 284.9
+2026-04-07 17:15:18,199 [INFO] [UPDATED] 'Monty Python's Flying Circus' | New Price: Rs 8262
+2026-04-07 17:15:18,206 [INFO] [UPDATED] 'Programming Python' | New Price: Rs 833.15
+2026-04-07 17:15:18,211 [INFO] [UPDATED] 'Core Python Programming' | New Price: Rs 294.37
+2026-04-07 17:15:18,217 [INFO] [UPDATED] 'A Book about the Film Monty Python's Life of Brian' | New Price: Rs 2749
+2026-04-07 17:15:18,223 [INFO] [UPDATED] 'Expert Python Programming' | New Price: Rs 773.37
+2026-04-07 17:15:18,227 [INFO] [UPDATED] 'Python for Beginners' | New Price: Rs 204.16
+2026-04-07 17:15:18,234 [INFO] [UPDATED] 'Monty Python' | New Price: Rs 526.59
+2026-04-07 17:15:18,240 [INFO] [UPDATED] 'Python Programming' | New Price: Rs 861.69
+2026-04-07 17:15:18,244 [INFO] [UPDATED] 'Python Programming (Basic to Advance Programs with Solution)' | New Price: Rs 56
+2026-04-07 17:15:18,250 [INFO] [UPDATED] 'Python Programming Techniques' | New Price: Rs 263.2
+2026-04-07 17:15:18,256 [INFO] [UPDATED] 'Python Programming for Machine Learning' | New Price: Rs 425
+2026-04-07 17:15:18,261 [INFO] [UPDATED] 'Learn Python Programming' | New Price: Rs 246.97
+2026-04-07 17:15:18,266 [INFO] [UPDATED] 'Introduction to Python Programming' | New Price: Rs 491.74
+2026-04-07 17:15:18,272 [INFO] [UPDATED] 'Introduction to Python Programming for Business and Social Science Applications' | New Price: Rs 8726.42
+2026-04-07 17:15:18,277 [INFO] [UPDATED] 'Python Programming Recipes for IoT Applications' | New Price: Rs 10926.8
+2026-04-07 17:15:18,281 [INFO] [UPDATED] 'Basic And Advance : Python Programming' | New Price: Rs 724.54
+2026-04-07 17:15:18,288 [INFO] [UPDATED] 'Mathematics and Python Programming' | New Price: Rs 255.82
+2026-04-07 17:15:18,292 [INFO] [UPDATED] 'Python Programming Guide. Exploring Computer Programming' | New Price: Rs 3971.43
+2026-04-07 17:15:18,297 [INFO] [UPDATED] 'Python Programming for Raspberry Pi, Sams Teach Yourself in 24 Hours' | New Price: Rs 423.92
+2026-04-07 17:15:18,302 [INFO] [UPDATED] 'Learning Python' | New Price: Rs 451.49
+2026-04-07 17:15:18,307 [INFO] [UPDATED] 'Python Programming for Arduino' | New Price: Rs 2899.25
+2026-04-07 17:15:18,312 [INFO] [UPDATED] 'Coding' | New Price: Rs 405.48
+2026-04-07 17:15:18,316 [INFO] [UPDATED] 'Hands-On Python: The Ultimate Guide to Learning Programming Through Projects' | New Price: Rs 289
+2026-04-07 17:15:18,321 [INFO] [UPDATED] 'The Hitchhiker's Guide to Python' | New Price: Rs 614.18
+2026-04-07 17:15:18,326 [INFO] [UPDATED] 'Beginning Programming with Python For Dummies' | New Price: Rs 749.49
+2026-04-07 17:15:18,329 [INFO] [UPDATED] 'Python Made Easy' | New Price: Rs 244.3
+2026-04-07 17:15:18,336 [INFO] [UPDATED] 'An Introduction to Scientific Computing with MATLAB® and Python Tutorials' | New Price: Rs 898.2
+2026-04-07 17:15:18,341 [INFO] [UPDATED] 'Python Tutorial' | New Price: Rs 359.55
+2026-04-07 17:15:18,345 [INFO] [UPDATED] 'PYTHON 36 TUTORIAL' | New Price: Rs 265.34
+2026-04-07 17:15:18,350 [INFO] [UPDATED] 'Learn Python in 1 Day' | New Price: Rs 431.22
+2026-04-07 17:15:18,356 [INFO] [UPDATED] 'Learn Programming Python for Beginners' | New Price: Rs 668.51
+2026-04-07 17:15:18,361 [INFO] [UPDATED] 'Fluent Python' | New Price: Rs 531.2
+2026-04-07 17:15:18,365 [INFO] [UPDATED] 'Learn to Program Using Python' | New Price: Rs 501.42
+2026-04-07 17:15:18,371 [INFO] [UPDATED] 'Red HatRPM Guide' | New Price: Rs 574.66
+2026-04-07 17:15:18,376 [INFO] [UPDATED] 'Python Basics: A Step-by-Step Tutorial for Everyone' | New Price: Rs 235
+2026-04-07 17:15:18,380 [INFO] [UPDATED] 'Python: PYTHON TUTORIAL - Learn the Basics of Python Programming in 7 DAYS Or LESS!' | New Price: Rs 778.25
+2026-04-07 17:15:18,386 [INFO] [UPDATED] 'Python Tutorial 3.11.3' | New Price: Rs 701.44
+2026-04-07 17:15:18,390 [INFO] [UPDATED] 'Natural Language Processing in Action, Second Edition' | New Price: Rs 4643.3
+2026-04-07 17:15:18,394 [INFO] [UPDATED] 'Hands-on Python' | New Price: Rs 928.04
+2026-04-07 17:15:18,399 [INFO] [CREATED] 'Non-Programmers Tutorial For Python 2 and 3' by Josh Cogliati | Price: Rs 974.72
+2026-04-07 17:15:18,405 [INFO] [UPDATED] 'Python Book For Beginnners' | New Price: Rs 50
+2026-04-07 17:15:18,409 [INFO] [UPDATED] 'Python' | New Price: Rs 785.67
+2026-04-07 17:15:18,413 [INFO] [UPDATED] 'Python Scripting for Computational Science' | New Price: Rs 6726
+2026-04-07 17:15:18,416 [INFO] [UPDATED] 'Essential SQLAlchemy' | New Price: Rs 487.67
+2026-04-07 17:15:18,422 [INFO] [UPDATED] 'Mastering the Interview: 80 Essential Questions for Software Engineers' | New Price: Rs 29.5
+2026-04-07 17:15:18,426 [INFO] [UPDATED] 'Core Python for Everyone by Madhusudan Mothe' | New Price: Rs 312.5
+2026-04-07 17:15:18,431 [INFO] [UPDATED] 'A Python Book' | New Price: Rs 343.04
+2026-04-07 17:15:18,438 [INFO] [UPDATED] 'Notes from a Pigeon Farm' | New Price: Rs 886.59
+2026-04-07 17:15:18,442 [INFO] [CREATED] 'Machine Learning and Deep Learning Using Python and TensorFlow' by Venkata Reddy Konasani, Shailendra Kadre | Price: Rs 12082.74
+2026-04-07 17:15:18,444 [INFO] Job finished.
+

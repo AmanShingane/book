@@ -1,0 +1,15 @@
+Django==5.2.12
+requests==2.33.1
+schedule==1.2.2
+mysqlclient==2.2.8
+mysql-connector-python==9.6.0
+asgiref==3.11.1
+sqlparse==0.5.5
+certifi==2026.2.25
+charset-normalizer==3.4.7
+idna==3.11
+tzdata==2026.1
+typing_extensions==4.15.0
+urllib3==2.6.3
+setuptools==65.5.0
+pip==26.0.1
